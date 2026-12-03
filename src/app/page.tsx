@@ -185,6 +185,20 @@ export default function Home() {
 
   const editorialArticles: EditorialArticle[] = [
     {
+      id: "yeh-prem-mol-liya-recovers-budget-non-theatrical-deals",
+      anchorId: "yeh-prem-mol-liya-budget-story",
+      href: "/yeh-prem-mol-liya-recovers-budget-non-theatrical-deals",
+      title: "Yeh Prem Mol Liya Earns Back Its Full Budget Before Release: Here's How",
+      excerpt: "Ayushmann Khurrana's Yeh Prem Mol Liya earned about ₹70 crore from OTT, music and TV rights, beating its ₹61 crore cost. See the breakup.",
+      category: "Bollywood",
+      secondaryCategory: "Latest",
+      displayCategory: "BOLLYWOOD & BOX OFFICE",
+      badge: "115% Budget Recovered",
+      badgeType: "lime",
+      readTime: "4 MIN READ",
+      image: "/images/yeh-prem-mol-liya-recovers-budget-non-theatrical-deals.jpg",
+    },
+    {
       id: "the-vvaan-2-announced-ektaa-kapoor-chhath",
       anchorId: "the-vvaan-2-announcement-story",
       href: "/the-vvaan-2-announced-ektaa-kapoor-chhath",
@@ -1519,15 +1533,15 @@ export default function Home() {
         <section className="hero" id="featured">
           {/* 1. Main Featured Story (Commanding Top Story Presentation) */}
           <Link
-            href="/the-vvaan-2-announced-ektaa-kapoor-chhath"
+            href="/yeh-prem-mol-liya-recovers-budget-non-theatrical-deals"
             className="feature-card flex flex-col transition-all hover:border-[var(--lime)] focus-visible:ring-2 focus-visible:ring-[var(--lime)] group"
             style={{ textDecoration: "none", color: "inherit" }}
-            aria-label="Read full article: The Vvaan 2 Is Official: Ektaa Kapoor Announces Sequel on Chhath"
+            aria-label="Read full article: Yeh Prem Mol Liya Earns Back Its Full Budget Before Release: Here's How"
           >
             <div className="feature-media" style={{ overflow: "hidden", position: "relative" }}>
               <Image
-                src="/images/the-vvaan-2-announced-ektaa-kapoor-chhath.jpg"
-                alt="The Vvaan 2 Announced Ektaa Kapoor Reveals Sequel on Chhath"
+                src="/images/yeh-prem-mol-liya-recovers-budget-non-theatrical-deals.jpg"
+                alt="Yeh Prem Mol Liya Recovers ₹61 Cr Budget Before Release — Ayushmann Khurrana and Sharvari Wagh"
                 fill
                 priority
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 60vw, 750px"
@@ -1536,46 +1550,46 @@ export default function Home() {
               />
               <div className="noise" style={{ pointerEvents: "none" }}></div>
               <div className="feature-tag flex items-center gap-2">
-                <span className="badge lime">⚡ SEQUEL ANNOUNCED</span>
-                <span className="badge pink">Chhath Puja Reveal</span>
-                <span className="badge">The Vvaan 2</span>
-                <span className="badge">World of Vvaan</span>
+                <span className="badge lime">⚡ BOLLYWOOD BOX OFFICE</span>
+                <span className="badge pink">115% Budget Recovered</span>
+                <span className="badge">Yeh Prem Mol Liya</span>
+                <span className="badge">₹70 Cr Rights Deals</span>
               </div>
             </div>
             <div className="feature-body">
               <div className="flex items-center gap-2 mb-2 font-mono text-xs text-[var(--lime)] font-bold tracking-wider uppercase">
-                <span>★ TOP STORY · BOLLYWOOD SEQUELS &amp; FOLKLORE</span>
+                <span>★ TOP STORY · BOLLYWOOD &amp; BOX OFFICE</span>
               </div>
               <h1 className="disp" style={{ color: "#fff" }}>
-                The Vvaan 2 Is Official: Ektaa Kapoor Announces Sequel on Chhath
+                Yeh Prem Mol Liya Earns Back Its Full Budget Before Release: Here&apos;s How
               </h1>
               <p>
-                Ektaa Kapoor has announced The Vvaan 2 on Chhath. Know what the video shows, the World of Vvaan plan, and what is still unknown about the cast and release.
+                Ayushmann Khurrana&apos;s Yeh Prem Mol Liya earned about ₹70 crore from OTT, music and TV rights, beating its ₹61 crore cost. See the breakup.
               </p>
 
               {/* Editorial Highlights Box */}
               <div className="feature-highlights">
                 <div className="feature-highlights-header">
                   <span className="w-2 h-2 rounded-full bg-[var(--lime)] animate-pulse inline-block"></span>
-                  <span>Inside The Vvaan 2 Announcement — The Teaser Clues, Folklore Lore &amp; TVF Universe</span>
+                  <span>Inside the ₹70 Crore Non-Theatrical Recovery — OTT, Music &amp; Satellite Breakup</span>
                 </div>
                 <ul className="feature-highlights-list">
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">Chhath Announcement Video:</strong> Ektaa R Kapoor and Balaji Motion Pictures revealed the sequel clip with the caption: <em>“THE VVAAN ki kahaani abhi baaki hai…..”</em>
+                      <strong className="text-white font-medium">₹61 Cr Total Cost:</strong> ₹54 crore production budget plus ₹7 crore prints and advertising (P&amp;A), fully covered before release.
                     </span>
                   </li>
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">“The World of Vvaan” Universe:</strong> Balaji and TVF are expanding into a shared universe built on Indian folklore, old beliefs and supernatural stories.
+                      <strong className="text-white font-medium">₹70 Cr Rights Split:</strong> Amazon Prime Video paid ₹40 crore for OTT, while HR Music and Zee TV paid ₹15 crore each.
                     </span>
                   </li>
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">Writing Underway:</strong> Scripting has officially started following the red-eye cliffhanger ending of the September 2026 hit.
+                      <strong className="text-white font-medium">Box Office Status:</strong> Collected ₹18.25 crore India net (₹33.48 crore worldwide gross) across its first five days.
                     </span>
                   </li>
                 </ul>
@@ -1583,11 +1597,11 @@ export default function Home() {
 
               <div className="meta-row mt-auto pt-3 border-t border-white/[0.06] flex items-center justify-between">
                 <div className="flex items-center gap-3">
-                  <span>BOLLYWOOD &amp; SEQUELS</span>
+                  <span>BOLLYWOOD &amp; BOX OFFICE</span>
                   <span className="dot-sep">◆</span>
-                  <span>3 MIN READ</span>
+                  <span>4 MIN READ</span>
                   <span className="dot-sep">◆</span>
-                  <span style={{ color: "var(--lime)" }}>BREAKING SCOOP</span>
+                  <span style={{ color: "var(--lime)" }}>TOP STORY</span>
                 </div>
                 <span className="text-xs font-mono font-bold text-[var(--lime)] hidden sm:inline-flex items-center gap-1 group-hover:translate-x-1 transition-transform">
                   Read Full Story →
@@ -1606,6 +1620,18 @@ export default function Home() {
               <span className="trend-rank">01</span>
               <div className="trend-text">
                 <Link
+                  href="/yeh-prem-mol-liya-recovers-budget-non-theatrical-deals"
+                  style={{ color: "inherit" }}
+                >
+                  <h3>Yeh Prem Mol Liya recovers ₹61 cr budget with ₹70 cr OTT, music &amp; TV deals before release: Full breakup</h3>
+                  <span>BOLLYWOOD &amp; BOX OFFICE</span>
+                </Link>
+              </div>
+            </div>
+            <div className="trend-item">
+              <span className="trend-rank">02</span>
+              <div className="trend-text">
+                <Link
                   href="/the-vvaan-2-announced-ektaa-kapoor-chhath"
                   style={{ color: "inherit" }}
                 >
@@ -1615,7 +1641,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">02</span>
+              <span className="trend-rank">03</span>
               <div className="trend-text">
                 <Link
                   href="/raghu-ram-returns-roadies-rebirth-12-years"
@@ -1627,7 +1653,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">03</span>
+              <span className="trend-rank">04</span>
               <div className="trend-text">
                 <Link
                   href="/eisha-singh-unfollows-avinash-mishra"
@@ -1639,7 +1665,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">04</span>
+              <span className="trend-rank">05</span>
               <div className="trend-text">
                 <Link
                   href="/diljit-dosanjh-indore-concert-song-ban-rahat-indori"
@@ -1651,7 +1677,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">05</span>
+              <span className="trend-rank">06</span>
               <div className="trend-text">
                 <Link
                   href="/yogesh-rawat-justin-dcruz-roadies-rebirth-pi"
@@ -1663,7 +1689,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">06</span>
+              <span className="trend-rank">07</span>
               <div className="trend-text">
                 <Link
                   href="/shilpa-shetty-host-pyaar-ka-pressure-cooker"
@@ -1675,7 +1701,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">07</span>
+              <span className="trend-rank">08</span>
               <div className="trend-text">
                 <Link
                   href="/student-of-the-year-after-dark-review"
@@ -1687,7 +1713,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">08</span>
+              <span className="trend-rank">09</span>
               <div className="trend-text">
                 <Link
                   href="/amitabh-bachchan-jalsa-property-dispute"
@@ -1699,7 +1725,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">09</span>
+              <span className="trend-rank">10</span>
               <div className="trend-text">
                 <Link
                   href="/panchayat-season-5-not-releasing-2026"
@@ -1707,18 +1733,6 @@ export default function Home() {
                 >
                   <h3>Panchayat Season 5 will not release in 2026, Prime Video confirms: Phulera delay &amp; Season 4 recap</h3>
                   <span>WEB SERIES &amp; OTT</span>
-                </Link>
-              </div>
-            </div>
-            <div className="trend-item">
-              <span className="trend-rank">10</span>
-              <div className="trend-text">
-                <Link
-                  href="/sunny-deol-suryaa-ant-se-aarambh-tak-postponed-2027"
-                  style={{ color: "inherit" }}
-                >
-                  <h3>Sunny Deol’s Suryaa: Ant Se Aarambh Tak postponed to 2027 after IMA objection over teaser: Full scoop</h3>
-                  <span>BOLLYWOOD NEWS</span>
                 </Link>
               </div>
             </div>

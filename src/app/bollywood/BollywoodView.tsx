@@ -20,6 +20,16 @@ interface BollywoodArticle {
 
 const bollywoodArticles: BollywoodArticle[] = [
   {
+    id: "yeh-prem-mol-liya-recovers-budget-non-theatrical-deals",
+    category: "Box Office & Budget",
+    title: "Yeh Prem Mol Liya Earns Back Its Full Budget Before Release: Here's How",
+    badge: "⚡ 115% Budget Recovered",
+    badgeType: "lime",
+    image: "/images/yeh-prem-mol-liya-recovers-budget-non-theatrical-deals.jpg",
+    href: "/yeh-prem-mol-liya-recovers-budget-non-theatrical-deals",
+    readOrTime: "4 MIN READ",
+  },
+  {
     id: "the-vvaan-2-announced-ektaa-kapoor-chhath",
     category: "Sequel & Universe",
     title: "The Vvaan 2 Is Official: Ektaa Kapoor Announces Sequel on Chhath",
@@ -786,16 +796,16 @@ export default function BollywoodView() {
 
         {/* Lead Section: Latest Bollywood Published Article (Cover Story) + The Last 2-3 Blogs Uploaded Before It */}
         <section className="lead">
-          {/* Cover Story: Latest Published Bollywood Story (The Vvaan 2 Is Official) */}
+          {/* Cover Story: Latest Published Bollywood Story (Yeh Prem Mol Liya Budget Recovery) */}
           <Link
-            href="/the-vvaan-2-announced-ektaa-kapoor-chhath"
+            href="/yeh-prem-mol-liya-recovers-budget-non-theatrical-deals"
             className="feature-card group block"
-            aria-label="Read full cover story: The Vvaan 2 Is Official: Ektaa Kapoor Announces Sequel on Chhath"
+            aria-label="Read full cover story: Yeh Prem Mol Liya Earns Back Its Full Budget Before Release: Here's How"
           >
             <div className="feature-media relative overflow-hidden">
               <Image
-                src="/images/the-vvaan-2-announced-ektaa-kapoor-chhath.jpg"
-                alt="The Vvaan 2 Is Official: Ektaa Kapoor Announces Sequel on Chhath"
+                src="/images/yeh-prem-mol-liya-recovers-budget-non-theatrical-deals.jpg"
+                alt="Yeh Prem Mol Liya Recovers ₹61 Cr Budget Before Release — Ayushmann Khurrana and Sharvari Wagh"
                 fill
                 priority
                 className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
@@ -803,20 +813,20 @@ export default function BollywoodView() {
               />
               <div className="noise" />
               <span className="badge lime feature-tag z-10">
-                ⚡ SEQUEL ANNOUNCED
+                ⚡ 115% BUDGET RECOVERED
               </span>
             </div>
             <div className="feature-body">
               <h2 className="disp text-white group-hover:text-[var(--lime)] transition-colors">
-                The Vvaan 2 Is Official: Ektaa Kapoor Announces Sequel on Chhath
+                Yeh Prem Mol Liya Earns Back Its Full Budget Before Release: Here&apos;s How
               </h2>
               <p>
-                Producer Ektaa R Kapoor has announced The Vvaan 2 on Chhath Puja. Discover what the video shows, the World of Vvaan plans, and what lies ahead.
+                Ayushmann Khurrana&apos;s Yeh Prem Mol Liya earned about ₹70 crore from OTT, music and TV rights, beating its ₹61 crore cost. See the full breakup.
               </p>
               <div className="meta-row mt-3">
-                <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; SEQUELS</span>
+                <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; BOX OFFICE</span>
                 <span className="dot-sep">◆</span>
-                <span>3 MIN READ</span>
+                <span>4 MIN READ</span>
                 <span className="dot-sep">◆</span>
                 <span className="text-[var(--lime)] font-bold">JUST IN</span>
               </div>
@@ -825,7 +835,34 @@ export default function BollywoodView() {
 
           {/* Right Stack: The last 2-3 blogs uploaded before the latest one */}
           <div className="stack">
-            {/* Card 1: Diljit Dosanjh Answers Indore Song Ban */}
+            {/* Card 1: The Vvaan 2 Is Official */}
+            <Link
+              href="/the-vvaan-2-announced-ektaa-kapoor-chhath"
+              className="card m1 group block"
+            >
+              <div className="card-media relative overflow-hidden">
+                <Image
+                  src="/images/the-vvaan-2-announced-ektaa-kapoor-chhath.jpg"
+                  alt="The Vvaan 2 Is Official: Ektaa Kapoor Announces Sequel on Chhath"
+                  fill
+                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                  sizes="(max-width: 980px) 100vw, 35vw"
+                />
+                <span className="badge lime z-10 relative">⚡ SEQUEL ANNOUNCED</span>
+              </div>
+              <div className="card-body">
+                <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
+                  The Vvaan 2 Is Official: Ektaa Kapoor Announces Sequel on Chhath
+                </h3>
+                <div className="meta-row mt-2">
+                  <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; SEQUELS</span>
+                  <span className="dot-sep">◆</span>
+                  <span>3 MIN READ</span>
+                </div>
+              </div>
+            </Link>
+
+            {/* Card 2: Diljit Dosanjh Answers Indore Song Ban */}
             <Link
               href="/diljit-dosanjh-indore-concert-song-ban-rahat-indori"
               className="card m1 group block"
@@ -852,7 +889,7 @@ export default function BollywoodView() {
               </div>
             </Link>
 
-            {/* Card 2: Amitabh Bachchan Jalsa Property Dispute */}
+            {/* Card 3: Amitabh Bachchan Jalsa Property Dispute */}
             <Link
               href="/amitabh-bachchan-jalsa-property-dispute"
               className="card m1 group block"
@@ -875,33 +912,6 @@ export default function BollywoodView() {
                   <span className="text-[var(--magenta)] font-bold">BOLLYWOOD NEWS</span>
                   <span className="dot-sep">◆</span>
                   <span>4 MIN READ</span>
-                </div>
-              </div>
-            </Link>
-
-            {/* Card 3: Student of the Year After Dark Review */}
-            <Link
-              href="/student-of-the-year-after-dark-review"
-              className="card m1 group block"
-            >
-              <div className="card-media relative overflow-hidden">
-                <Image
-                  src="/images/student-of-the-year-after-dark-review.jpg"
-                  alt="Student of the Year After Dark Review Shanaya Kapoor JioHotstar"
-                  fill
-                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
-                  sizes="(max-width: 980px) 100vw, 35vw"
-                />
-                <span className="badge lime z-10 relative">⚡ 3 / 5 STARS</span>
-              </div>
-              <div className="card-body">
-                <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
-                  Student of the Year: After Dark Review – Shanaya Kapoor’s Thriller
-                </h3>
-                <div className="meta-row mt-2">
-                  <span className="text-[var(--magenta)] font-bold">SERIES REVIEW</span>
-                  <span className="dot-sep">◆</span>
-                  <span>5 MIN READ</span>
                 </div>
               </div>
             </Link>
