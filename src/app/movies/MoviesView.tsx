@@ -20,6 +20,16 @@ interface MovieArticle {
 
 const movieArticles: MovieArticle[] = [
   {
+    id: "kabhi-khushi-kabhie-gham-re-release-date",
+    category: "Bollywood & Classics",
+    title: "Kabhi Khushi Kabhie Gham Returns to Theatres on December 11 for Its 25th Anniversary",
+    badge: "⚡ Re-Release: Dec 11",
+    badgeType: "lime",
+    image: "/images/kabhi-khushi-kabhie-gham-re-release-date.jpg",
+    href: "/kabhi-khushi-kabhie-gham-re-release-date",
+    readOrTime: "3 MIN READ",
+  },
+  {
     id: "tedhi-hain-par-meri-hain-shooting-wrap",
     category: "Bollywood & Rom-Com",
     title: "Tedhi Hain Par Meri Hain: Jitendra Kumar and Mahvash Finish Shooting Their Romantic Comedy",
@@ -246,16 +256,16 @@ export default function MoviesView() {
 
         {/* Lead Section: Latest Movie Published Article (Cover Story) + The Last 2 Blogs Uploaded Before It */}
         <section className="lead">
-          {/* Featured Card: Tedhi Hain Par Meri Hain Shoot Wrap */}
+          {/* Featured Card: K3G 25th Anniversary Re-Release */}
           <Link
-            href="/tedhi-hain-par-meri-hain-shooting-wrap"
+            href="/kabhi-khushi-kabhie-gham-re-release-date"
             className="feature-card group block"
-            aria-label="Read full article: Tedhi Hain Par Meri Hain: Jitendra Kumar and Mahvash Finish Shooting Their Romantic Comedy"
+            aria-label="Read full article: Kabhi Khushi Kabhie Gham Returns to Theatres on December 11 for Its 25th Anniversary"
           >
             <div className="feature-media relative overflow-hidden">
               <Image
-                src="/images/tedhi-hain-par-meri-hain-shooting-wrap.jpg"
-                alt="Tedhi Hain Par Meri Hain Wraps Shoot — Jitendra Kumar and Mahvash"
+                src="/images/kabhi-khushi-kabhie-gham-re-release-date.jpg"
+                alt="K3G Re-Release on December 11 — Kabhi Khushi Kabhie Gham 25th Anniversary"
                 fill
                 priority
                 className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
@@ -263,29 +273,56 @@ export default function MoviesView() {
               />
               <div className="noise" />
               <span className="badge lime feature-tag z-10">
-                ⚡ Shooting Wrapped
+                ⚡ Re-Release: Dec 11
               </span>
             </div>
             <div className="feature-body">
               <h2 className="disp text-white group-hover:text-[var(--lime)] transition-colors">
-                Tedhi Hain Par Meri Hain: Jitendra Kumar and Mahvash Finish Shooting Their Romantic Comedy
+                Kabhi Khushi Kabhie Gham Returns to Theatres on December 11 for Its 25th Anniversary
               </h2>
               <p>
-                Jitendra Kumar and Mahvash have wrapped shooting for Tedhi Hain Par Meri Hain in Rajasthan. Check cast, story, crew and the mid-2027 release plan.
+                Kabhi Khushi Kabhie Gham is back in theatres on December 11 for its 25th anniversary. Check the cast, Karan Johar&apos;s message and what we know so far.
               </p>
               <div className="meta-row mt-3">
                 <span className="text-[var(--lime)] font-bold">BOLLYWOOD &amp; MOVIES</span>
                 <span className="dot-sep">·</span>
                 <span>3 MIN READ</span>
                 <span className="dot-sep">·</span>
-                <span className="text-[var(--magenta)] font-bold">MID-2027 RELEASE</span>
+                <span className="text-[var(--magenta)] font-bold">25TH ANNIVERSARY</span>
               </div>
             </div>
           </Link>
 
           {/* Right Stack: The last movie blogs uploaded before this one */}
           <div className="stack">
-            {/* Card 1: Maatrubhumi Trailer Cleared by CBFC */}
+            {/* Card 1: Tedhi Hain Par Meri Hain Shoot Wrap */}
+            <Link
+              href="/tedhi-hain-par-meri-hain-shooting-wrap"
+              className="card m1 group block"
+            >
+              <div className="card-media relative overflow-hidden">
+                <Image
+                  src="/images/tedhi-hain-par-meri-hain-shooting-wrap.jpg"
+                  alt="Tedhi Hain Par Meri Hain Wraps Shoot — Jitendra Kumar and Mahvash"
+                  fill
+                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                  sizes="(max-width: 980px) 100vw, 35vw"
+                />
+                <span className="badge lime z-10 relative">⚡ Shooting Wrapped</span>
+              </div>
+              <div className="card-body">
+                <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
+                  Tedhi Hain Par Meri Hain: Jitendra Kumar and Mahvash Finish Shooting Their Romantic Comedy
+                </h3>
+                <div className="meta-row mt-2">
+                  <span className="text-[var(--lime)] font-bold">BOLLYWOOD &amp; MOVIES</span>
+                  <span className="dot-sep">◆</span>
+                  <span>3 MIN READ</span>
+                </div>
+              </div>
+            </Link>
+
+            {/* Card 2: Maatrubhumi Trailer Cleared by CBFC */}
             <Link
               href="/maatrubhumi-trailer-release-date-salman-khan"
               className="card m1 group block"
@@ -312,7 +349,7 @@ export default function MoviesView() {
               </div>
             </Link>
 
-            {/* Card 2: Sai Pallavi Sita Fight Scene in Ramayana */}
+            {/* Card 3: Sai Pallavi Sita Fight Scene in Ramayana */}
             <Link
               href="/sai-pallavi-sita-fight-scene-ramayana-controversy"
               className="card m1 group block"
@@ -339,7 +376,7 @@ export default function MoviesView() {
               </div>
             </Link>
 
-            {/* Card 3: Robert Downey Jr. and Pedro Pascal */}
+            {/* Card 4: Robert Downey Jr. and Pedro Pascal */}
             <Link
               href="/robert-downey-jr-pedro-pascal-halloween-costume-swap"
               className="card m1 group block"
@@ -362,33 +399,6 @@ export default function MoviesView() {
                   <span className="text-[var(--lime)] font-bold">MOVIES &amp; MARVEL</span>
                   <span className="dot-sep">◆</span>
                   <span>3 MIN READ</span>
-                </div>
-              </div>
-            </Link>
-
-            {/* Card 4: IIFA 2026 Winners */}
-            <Link
-              href="/iifa-2026-winners-list"
-              className="card m1 group block"
-            >
-              <div className="card-media relative overflow-hidden">
-                <Image
-                  src="/images/iifa-2026-winners-list.jpg"
-                  alt="IIFA 2026 Winners List: Dhurandhar Wins Big"
-                  fill
-                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
-                  sizes="(max-width: 980px) 100vw, 35vw"
-                />
-                <span className="badge lime z-10 relative">🏆 IIFA 2026</span>
-              </div>
-              <div className="card-body">
-                <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
-                  IIFA 2026 Winners List: Dhurandhar Wins 12 Awards, Ranveer Singh &amp; Aneet Padda Win Big
-                </h3>
-                <div className="meta-row mt-2">
-                  <span className="text-[var(--lime)] font-bold">IIFA 2026</span>
-                  <span className="dot-sep">◆</span>
-                  <span>4 MIN READ</span>
                 </div>
               </div>
             </Link>

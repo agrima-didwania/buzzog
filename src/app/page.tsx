@@ -185,6 +185,20 @@ export default function Home() {
 
   const editorialArticles: EditorialArticle[] = [
     {
+      id: "kabhi-khushi-kabhie-gham-re-release-date",
+      anchorId: "k3g-re-release-story",
+      href: "/kabhi-khushi-kabhie-gham-re-release-date",
+      title: "Kabhi Khushi Kabhie Gham Returns to Theatres on December 11 for Its 25th Anniversary",
+      excerpt: "Kabhi Khushi Kabhie Gham is back in theatres on December 11 for its 25th anniversary. Check the cast, Karan Johar's message and what we know so far.",
+      category: "Bollywood",
+      secondaryCategory: "Latest",
+      displayCategory: "BOLLYWOOD & MOVIES",
+      badge: "Re-Release: Dec 11",
+      badgeType: "lime",
+      readTime: "3 MIN READ",
+      image: "/images/kabhi-khushi-kabhie-gham-re-release-date.jpg",
+    },
+    {
       id: "tedhi-hain-par-meri-hain-shooting-wrap",
       anchorId: "tedhi-hain-par-meri-hain-wrap-story",
       href: "/tedhi-hain-par-meri-hain-shooting-wrap",
@@ -1561,15 +1575,15 @@ export default function Home() {
         <section className="hero" id="featured">
           {/* 1. Main Featured Story (Commanding Top Story Presentation) */}
           <Link
-            href="/tedhi-hain-par-meri-hain-shooting-wrap"
+            href="/kabhi-khushi-kabhie-gham-re-release-date"
             className="feature-card flex flex-col transition-all hover:border-[var(--lime)] focus-visible:ring-2 focus-visible:ring-[var(--lime)] group"
             style={{ textDecoration: "none", color: "inherit" }}
-            aria-label="Read full article: Tedhi Hain Par Meri Hain: Jitendra Kumar and Mahvash Finish Shooting Their Romantic Comedy"
+            aria-label="Read full article: Kabhi Khushi Kabhie Gham Returns to Theatres on December 11 for Its 25th Anniversary"
           >
             <div className="feature-media" style={{ overflow: "hidden", position: "relative" }}>
               <Image
-                src="/images/tedhi-hain-par-meri-hain-shooting-wrap.jpg"
-                alt="Tedhi Hain Par Meri Hain Wraps Shoot — Jitendra Kumar and Mahvash in Rajasthan"
+                src="/images/kabhi-khushi-kabhie-gham-re-release-date.jpg"
+                alt="K3G Re-Release on December 11 — Kabhi Khushi Kabhie Gham 25th Anniversary"
                 fill
                 priority
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 60vw, 750px"
@@ -1578,10 +1592,10 @@ export default function Home() {
               />
               <div className="noise" style={{ pointerEvents: "none" }}></div>
               <div className="feature-tag flex items-center gap-2">
-                <span className="badge lime">⚡ SHOOTING WRAPPED</span>
-                <span className="badge pink">Mid-2027 Release</span>
-                <span className="badge">Jitendra Kumar</span>
-                <span className="badge">Mahvash</span>
+                <span className="badge lime">⚡ RE-RELEASE: DEC 11</span>
+                <span className="badge pink">25th Anniversary</span>
+                <span className="badge">K3G</span>
+                <span className="badge">Karan Johar</span>
               </div>
             </div>
             <div className="feature-body">
@@ -1589,35 +1603,35 @@ export default function Home() {
                 <span>★ TOP STORY · BOLLYWOOD &amp; MOVIES</span>
               </div>
               <h1 className="disp" style={{ color: "#fff" }}>
-                Tedhi Hain Par Meri Hain: Jitendra Kumar and Mahvash Finish Shooting Their Romantic Comedy
+                Kabhi Khushi Kabhie Gham Returns to Theatres on December 11 for Its 25th Anniversary
               </h1>
               <p>
-                Jitendra Kumar and Mahvash have wrapped shooting for Tedhi Hain Par Meri Hain in Rajasthan. Check cast, story, crew and the mid-2027 release plan.
+                Kabhi Khushi Kabhie Gham is back in theatres on December 11 for its 25th anniversary. Check the cast, Karan Johar&apos;s message and what we know so far.
               </p>
 
               {/* Editorial Highlights Box */}
               <div className="feature-highlights">
                 <div className="feature-highlights-header">
                   <span className="w-2 h-2 rounded-full bg-[var(--lime)] animate-pulse inline-block"></span>
-                  <span>Inside Tedhi Hain Par Meri Hain — Mandawa Shoot Wrap, Story &amp; Mid-2027 Plan</span>
+                  <span>Inside K3G&apos;s 25th Anniversary — Dec 11 Return, Karan Johar&apos;s Note &amp; Cast Reunion</span>
                 </div>
                 <ul className="feature-highlights-list">
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">Mandawa Schedule Complete:</strong> Directed by Jayesh Pradhaan and written by Pradeep Singh, the rom-com officially wrapped shooting in Rajasthan on December 1.
+                      <strong className="text-white font-medium">Theatrical Return on Dec 11:</strong> Dharma Productions confirmed the Friday re-release 25 years after the classic first arrived in December 2001.
                     </span>
                   </li>
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">What Leads Revealed:</strong> Jitendra Kumar praised the depth of writing, while Mahvash (who plays Nagma) called her role physically demanding and the story &ldquo;wonderfully chaotic.&rdquo;
+                      <strong className="text-white font-medium">Iconic Ensemble Cast:</strong> Revisit Amitabh Bachchan, Jaya Bachchan, Shah Rukh Khan, Kajol, Hrithik Roshan, Kareena Kapoor Khan, and Rani Mukerji.
                     </span>
                   </li>
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">Presented by Remo D&apos;Souza:</strong> Set for a mid-2027 theatrical release, the film celebrates imperfect, real relationships before heading into post-production.
+                      <strong className="text-white font-medium">Rohan &amp; Poo Reunion:</strong> Follows Hrithik and Kareena&apos;s November 2026 anniversary ad with Karan Johar while hopes for a sequel stay closed.
                     </span>
                   </li>
                 </ul>
@@ -1648,6 +1662,18 @@ export default function Home() {
               <span className="trend-rank">01</span>
               <div className="trend-text">
                 <Link
+                  href="/kabhi-khushi-kabhie-gham-re-release-date"
+                  style={{ color: "inherit" }}
+                >
+                  <h3>K3G re-releases on December 11 for 25th anniversary: Karan Johar&apos;s note, cast &amp; Hrithik–Kareena reunion</h3>
+                  <span>BOLLYWOOD &amp; MOVIES</span>
+                </Link>
+              </div>
+            </div>
+            <div className="trend-item">
+              <span className="trend-rank">02</span>
+              <div className="trend-text">
+                <Link
                   href="/tedhi-hain-par-meri-hain-shooting-wrap"
                   style={{ color: "inherit" }}
                 >
@@ -1657,7 +1683,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">02</span>
+              <span className="trend-rank">03</span>
               <div className="trend-text">
                 <Link
                   href="/panchayat-season-5-review"
@@ -1669,7 +1695,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">03</span>
+              <span className="trend-rank">04</span>
               <div className="trend-text">
                 <Link
                   href="/yeh-prem-mol-liya-recovers-budget-non-theatrical-deals"
@@ -1681,7 +1707,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">04</span>
+              <span className="trend-rank">05</span>
               <div className="trend-text">
                 <Link
                   href="/the-vvaan-2-announced-ektaa-kapoor-chhath"
@@ -1693,7 +1719,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">05</span>
+              <span className="trend-rank">06</span>
               <div className="trend-text">
                 <Link
                   href="/raghu-ram-returns-roadies-rebirth-12-years"
@@ -1705,7 +1731,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">06</span>
+              <span className="trend-rank">07</span>
               <div className="trend-text">
                 <Link
                   href="/eisha-singh-unfollows-avinash-mishra"
@@ -1717,7 +1743,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">07</span>
+              <span className="trend-rank">08</span>
               <div className="trend-text">
                 <Link
                   href="/diljit-dosanjh-indore-concert-song-ban-rahat-indori"
@@ -1729,7 +1755,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">08</span>
+              <span className="trend-rank">09</span>
               <div className="trend-text">
                 <Link
                   href="/yogesh-rawat-justin-dcruz-roadies-rebirth-pi"
@@ -1741,7 +1767,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">09</span>
+              <span className="trend-rank">10</span>
               <div className="trend-text">
                 <Link
                   href="/shilpa-shetty-host-pyaar-ka-pressure-cooker"
@@ -1749,18 +1775,6 @@ export default function Home() {
                 >
                   <h3>Shilpa Shetty to host Pyaar Ka Pressure Cooker on Colors: New relationship reality show &amp; Bigg Boss slot scoop</h3>
                   <span>REALITY SHOWS</span>
-                </Link>
-              </div>
-            </div>
-            <div className="trend-item">
-              <span className="trend-rank">10</span>
-              <div className="trend-text">
-                <Link
-                  href="/student-of-the-year-after-dark-review"
-                  style={{ color: "inherit" }}
-                >
-                  <h3>Student of the Year After Dark review: Shanaya Kapoor’s dark campus thriller gets mixed reactions: Worth watching?</h3>
-                  <span>WEB SERIES &amp; OTT</span>
                 </Link>
               </div>
             </div>

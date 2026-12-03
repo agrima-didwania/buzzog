@@ -6,6 +6,11 @@ export const metadata: Metadata = {
   description:
     "Movies coverage from Buzz Originals — raw, unfiltered, built for the group chat. Box office numbers, trailer breakdowns, clashes and spoiler-free verdicts.",
   keywords: [
+    "Kabhi Khushi Kabhie Gham re-release",
+    "K3G re-release date",
+    "K3G 25th anniversary",
+    "Karan Johar K3G",
+    "Bollywood re-release 2026",
     "Tedhi Hain Par Meri Hain",
     "Jitendra Kumar new movie",
     "Mahvash new movie",
@@ -116,27 +121,27 @@ export const metadata: Metadata = {
     canonical: "/movies",
   },
   openGraph: {
-    title: "Tedhi Hain Par Meri Hain Wraps Shoot: Jitendra, Mahvash | Buzz Originals",
+    title: "K3G Re-Release on December 11: Kabhi Khushi Kabhie Gham | Buzz Originals",
     description:
-      "Jitendra Kumar and Mahvash have wrapped shooting for Tedhi Hain Par Meri Hain in Rajasthan. Check cast, story, crew and the mid-2027 release plan.",
+      "Kabhi Khushi Kabhie Gham is back in theatres on December 11 for its 25th anniversary. Check the cast, Karan Johar's message and what we know so far.",
     url: "https://www.buzzoriginals.com/movies",
     siteName: "Buzz Originals",
     images: [
       {
-        url: "/images/tedhi-hain-par-meri-hain-shooting-wrap.jpg",
+        url: "/images/kabhi-khushi-kabhie-gham-re-release-date.jpg",
         width: 1024,
         height: 576,
-        alt: "Tedhi Hain Par Meri Hain Wraps Shoot — Jitendra Kumar and Mahvash",
+        alt: "K3G Re-Release on December 11 — Kabhi Khushi Kabhie Gham 25th Anniversary",
       },
     ],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Tedhi Hain Par Meri Hain Wraps Shoot: Jitendra, Mahvash",
+    title: "K3G Re-Release on December 11: Kabhi Khushi Kabhie Gham",
     description:
-      "Jitendra Kumar and Mahvash have wrapped shooting for Tedhi Hain Par Meri Hain in Rajasthan. Check cast, story, crew and the mid-2027 release plan.",
-    images: ["/images/tedhi-hain-par-meri-hain-shooting-wrap.jpg"],
+      "Kabhi Khushi Kabhie Gham is back in theatres on December 11 for its 25th anniversary. Check the cast, Karan Johar's message and what we know so far.",
+    images: ["/images/kabhi-khushi-kabhie-gham-re-release-date.jpg"],
   },
 };
 
@@ -163,18 +168,24 @@ export default function MoviesPage() {
         {
           "@type": "ListItem",
           position: 1,
+          name: "Kabhi Khushi Kabhie Gham Returns to Theatres on December 11 for Its 25th Anniversary",
+          url: "https://www.buzzoriginals.com/kabhi-khushi-kabhie-gham-re-release-date",
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
           name: "Tedhi Hain Par Meri Hain: Jitendra Kumar and Mahvash Finish Shooting Their Romantic Comedy",
           url: "https://www.buzzoriginals.com/tedhi-hain-par-meri-hain-shooting-wrap",
         },
         {
           "@type": "ListItem",
-          position: 2,
+          position: 3,
           name: "Maatrubhumi Trailer Gets CBFC Nod: Release Date Update",
           url: "https://www.buzzoriginals.com/maatrubhumi-trailer-release-date-salman-khan",
         },
         {
           "@type": "ListItem",
-          position: 3,
+          position: 4,
           name: "Sai Pallavi Sita Fight Scene in Ramayana Sparks Debate",
           url: "https://www.buzzoriginals.com/sai-pallavi-sita-fight-scene-ramayana-controversy",
         },
