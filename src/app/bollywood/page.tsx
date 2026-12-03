@@ -6,6 +6,13 @@ export const metadata: Metadata = {
   description:
     "Bollywood coverage from Buzz Originals — raw, unfiltered, built for the group chat. Red carpets, rumours, airport looks and exclusives.",
   keywords: [
+    "Tedhi Hain Par Meri Hain",
+    "Jitendra Kumar new movie",
+    "Mahvash new movie",
+    "Tedhi Hain Par Meri Hain release date",
+    "Tedhi Hain Par Meri Hain cast",
+    "Remo D'Souza presents",
+    "Jayesh Pradhaan",
     "The Vvaan 2",
     "The Vvaan 2 announcement",
     "The Vvaan sequel",
@@ -606,27 +613,27 @@ export const metadata: Metadata = {
     canonical: "/bollywood",
   },
   openGraph: {
-    title: "The Vvaan 2 Announced: Ektaa Kapoor Reveals Sequel on Chhath | Buzz Originals",
+    title: "Tedhi Hain Par Meri Hain Wraps Shoot: Jitendra, Mahvash | Buzz Originals",
     description:
-      "Ektaa Kapoor has announced The Vvaan 2 on Chhath. Know what the video shows, the World of Vvaan plan, and what is still unknown about the cast and release.",
+      "Jitendra Kumar and Mahvash have wrapped shooting for Tedhi Hain Par Meri Hain in Rajasthan. Check cast, story, crew and the mid-2027 release plan.",
     url: "https://www.buzzoriginals.com/bollywood",
     siteName: "Buzz Originals",
     images: [
       {
-        url: "/images/the-vvaan-2-announced-ektaa-kapoor-chhath.jpg",
+        url: "/images/tedhi-hain-par-meri-hain-shooting-wrap.jpg",
         width: 1024,
         height: 576,
-        alt: "The Vvaan 2 Announced Ektaa Kapoor Reveals Sequel on Chhath — Buzz Originals",
+        alt: "Tedhi Hain Par Meri Hain Wraps Shoot — Jitendra Kumar and Mahvash",
       },
     ],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "The Vvaan 2 Announced: Ektaa Kapoor Reveals Sequel on Chhath",
+    title: "Tedhi Hain Par Meri Hain Wraps Shoot: Jitendra, Mahvash",
     description:
-      "Ektaa Kapoor has announced The Vvaan 2 on Chhath. Know what the video shows, the World of Vvaan plan, and what is still unknown about the cast and release.",
-    images: ["/images/the-vvaan-2-announced-ektaa-kapoor-chhath.jpg"],
+      "Jitendra Kumar and Mahvash have wrapped shooting for Tedhi Hain Par Meri Hain in Rajasthan. Check cast, story, crew and the mid-2027 release plan.",
+    images: ["/images/tedhi-hain-par-meri-hain-shooting-wrap.jpg"],
   },
 };
 
@@ -653,12 +660,24 @@ export default function BollywoodPage() {
         {
           "@type": "ListItem",
           position: 1,
+          name: "Tedhi Hain Par Meri Hain: Jitendra Kumar and Mahvash Finish Shooting Their Romantic Comedy",
+          url: "https://www.buzzoriginals.com/tedhi-hain-par-meri-hain-shooting-wrap",
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
+          name: "Yeh Prem Mol Liya Earns Back Its Full Budget Before Release: Here's How",
+          url: "https://www.buzzoriginals.com/yeh-prem-mol-liya-recovers-budget-non-theatrical-deals",
+        },
+        {
+          "@type": "ListItem",
+          position: 3,
           name: "The Vvaan 2 Is Official: Ektaa Kapoor Announces Sequel on Chhath",
           url: "https://www.buzzoriginals.com/the-vvaan-2-announced-ektaa-kapoor-chhath",
         },
         {
           "@type": "ListItem",
-          position: 2,
+          position: 4,
           name: "Diljit Dosanjh Answers Indore Song Ban With Rahat Indori’s Famous Lines",
           url: "https://www.buzzoriginals.com/diljit-dosanjh-indore-concert-song-ban-rahat-indori",
         },

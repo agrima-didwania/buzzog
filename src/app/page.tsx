@@ -185,6 +185,20 @@ export default function Home() {
 
   const editorialArticles: EditorialArticle[] = [
     {
+      id: "tedhi-hain-par-meri-hain-shooting-wrap",
+      anchorId: "tedhi-hain-par-meri-hain-wrap-story",
+      href: "/tedhi-hain-par-meri-hain-shooting-wrap",
+      title: "Tedhi Hain Par Meri Hain: Jitendra Kumar and Mahvash Finish Shooting Their Romantic Comedy",
+      excerpt: "Jitendra Kumar and Mahvash have wrapped shooting for Tedhi Hain Par Meri Hain in Rajasthan. Check cast, story, crew and the mid-2027 release plan.",
+      category: "Bollywood",
+      secondaryCategory: "Latest",
+      displayCategory: "BOLLYWOOD & MOVIES",
+      badge: "Shooting Wrapped",
+      badgeType: "lime",
+      readTime: "3 MIN READ",
+      image: "/images/tedhi-hain-par-meri-hain-shooting-wrap.jpg",
+    },
+    {
       id: "panchayat-season-5-review",
       anchorId: "panchayat-5-review-story",
       href: "/panchayat-season-5-review",
@@ -1547,15 +1561,15 @@ export default function Home() {
         <section className="hero" id="featured">
           {/* 1. Main Featured Story (Commanding Top Story Presentation) */}
           <Link
-            href="/panchayat-season-5-review"
+            href="/tedhi-hain-par-meri-hain-shooting-wrap"
             className="feature-card flex flex-col transition-all hover:border-[var(--lime)] focus-visible:ring-2 focus-visible:ring-[var(--lime)] group"
             style={{ textDecoration: "none", color: "inherit" }}
-            aria-label="Read full article: Panchayat Season 5 Review: Story, Cast, Critic Ratings and Is It Worth Watching?"
+            aria-label="Read full article: Tedhi Hain Par Meri Hain: Jitendra Kumar and Mahvash Finish Shooting Their Romantic Comedy"
           >
             <div className="feature-media" style={{ overflow: "hidden", position: "relative" }}>
               <Image
-                src="/images/panchayat-season-5-review.jpg"
-                alt="Panchayat Season 5 Review — Story, Cast, Critic Ratings and Is It Worth Watching?"
+                src="/images/tedhi-hain-par-meri-hain-shooting-wrap.jpg"
+                alt="Tedhi Hain Par Meri Hain Wraps Shoot — Jitendra Kumar and Mahvash in Rajasthan"
                 fill
                 priority
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 60vw, 750px"
@@ -1564,46 +1578,46 @@ export default function Home() {
               />
               <div className="noise" style={{ pointerEvents: "none" }}></div>
               <div className="feature-tag flex items-center gap-2">
-                <span className="badge lime">⚡ SERIES REVIEW</span>
-                <span className="badge pink">2.5 – 3.5 / 5 Critics</span>
-                <span className="badge">Panchayat 5</span>
-                <span className="badge">Prime Video</span>
+                <span className="badge lime">⚡ SHOOTING WRAPPED</span>
+                <span className="badge pink">Mid-2027 Release</span>
+                <span className="badge">Jitendra Kumar</span>
+                <span className="badge">Mahvash</span>
               </div>
             </div>
             <div className="feature-body">
               <div className="flex items-center gap-2 mb-2 font-mono text-xs text-[var(--lime)] font-bold tracking-wider uppercase">
-                <span>★ TOP STORY · WEB SERIES REVIEW &amp; VERDICT</span>
+                <span>★ TOP STORY · BOLLYWOOD &amp; MOVIES</span>
               </div>
               <h1 className="disp" style={{ color: "#fff" }}>
-                Panchayat Season 5 Review: Story, Cast, Critic Ratings and Is It Worth Watching?
+                Tedhi Hain Par Meri Hain: Jitendra Kumar and Mahvash Finish Shooting Their Romantic Comedy
               </h1>
               <p>
-                Panchayat Season 5 review: story, cast, what works, what doesn&apos;t, critic ratings and whether the new Phulera season is worth your time. Read now.
+                Jitendra Kumar and Mahvash have wrapped shooting for Tedhi Hain Par Meri Hain in Rajasthan. Check cast, story, crew and the mid-2027 release plan.
               </p>
 
               {/* Editorial Highlights Box */}
               <div className="feature-highlights">
                 <div className="feature-highlights-header">
                   <span className="w-2 h-2 rounded-full bg-[var(--lime)] animate-pulse inline-block"></span>
-                  <span>Inside Panchayat Season 5 — Critics Split, Sachiv Ji &amp; Rinki Track &amp; Episode 3 Holi</span>
+                  <span>Inside Tedhi Hain Par Meri Hain — Mandawa Shoot Wrap, Story &amp; Mid-2027 Plan</span>
                 </div>
                 <ul className="feature-highlights-list">
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">Critics Ratings (2.5–3.5/5):</strong> India TV and NDTV award 3.5/5 for warm village moments, while Free Press Journal gives 2.5/5 citing slow pacing.
+                      <strong className="text-white font-medium">Mandawa Schedule Complete:</strong> Directed by Jayesh Pradhaan and written by Pradeep Singh, the rom-com officially wrapped shooting in Rajasthan on December 1.
                     </span>
                   </li>
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">What Works Best:</strong> Ensemble acting led by Jitendra Kumar and Faisal Malik, real locations, and Episode 3&apos;s standout Holi sequence.
+                      <strong className="text-white font-medium">What Leads Revealed:</strong> Jitendra Kumar praised the depth of writing, while Mahvash (who plays Nagma) called her role physically demanding and the story &ldquo;wonderfully chaotic.&rdquo;
                     </span>
                   </li>
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">Main Story Shift:</strong> Kranti Devi takes over as Pradhan after Season 4, while Sachiv Ji and Rinki&apos;s romance moves front and center across 8 episodes.
+                      <strong className="text-white font-medium">Presented by Remo D&apos;Souza:</strong> Set for a mid-2027 theatrical release, the film celebrates imperfect, real relationships before heading into post-production.
                     </span>
                   </li>
                 </ul>
@@ -1611,14 +1625,14 @@ export default function Home() {
 
               <div className="meta-row mt-auto pt-3 border-t border-white/[0.06] flex items-center justify-between">
                 <div className="flex items-center gap-3">
-                  <span>WEB SERIES REVIEW</span>
+                  <span>BOLLYWOOD &amp; MOVIES</span>
                   <span className="dot-sep">◆</span>
-                  <span>5 MIN READ</span>
+                  <span>3 MIN READ</span>
                   <span className="dot-sep">◆</span>
                   <span style={{ color: "var(--lime)" }}>TOP STORY</span>
                 </div>
                 <span className="text-xs font-mono font-bold text-[var(--lime)] hidden sm:inline-flex items-center gap-1 group-hover:translate-x-1 transition-transform">
-                  Read Full Review →
+                  Read Full Story →
                 </span>
               </div>
             </div>
@@ -1634,6 +1648,18 @@ export default function Home() {
               <span className="trend-rank">01</span>
               <div className="trend-text">
                 <Link
+                  href="/tedhi-hain-par-meri-hain-shooting-wrap"
+                  style={{ color: "inherit" }}
+                >
+                  <h3>Tedhi Hain Par Meri Hain wraps shoot in Rajasthan: Jitendra Kumar, Mahvash, story, crew &amp; mid-2027 plan</h3>
+                  <span>BOLLYWOOD &amp; MOVIES</span>
+                </Link>
+              </div>
+            </div>
+            <div className="trend-item">
+              <span className="trend-rank">02</span>
+              <div className="trend-text">
+                <Link
                   href="/panchayat-season-5-review"
                   style={{ color: "inherit" }}
                 >
@@ -1643,7 +1669,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">02</span>
+              <span className="trend-rank">03</span>
               <div className="trend-text">
                 <Link
                   href="/yeh-prem-mol-liya-recovers-budget-non-theatrical-deals"
@@ -1655,7 +1681,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">03</span>
+              <span className="trend-rank">04</span>
               <div className="trend-text">
                 <Link
                   href="/the-vvaan-2-announced-ektaa-kapoor-chhath"
@@ -1667,7 +1693,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">04</span>
+              <span className="trend-rank">05</span>
               <div className="trend-text">
                 <Link
                   href="/raghu-ram-returns-roadies-rebirth-12-years"
@@ -1679,7 +1705,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">05</span>
+              <span className="trend-rank">06</span>
               <div className="trend-text">
                 <Link
                   href="/eisha-singh-unfollows-avinash-mishra"
@@ -1691,7 +1717,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">06</span>
+              <span className="trend-rank">07</span>
               <div className="trend-text">
                 <Link
                   href="/diljit-dosanjh-indore-concert-song-ban-rahat-indori"
@@ -1703,7 +1729,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">07</span>
+              <span className="trend-rank">08</span>
               <div className="trend-text">
                 <Link
                   href="/yogesh-rawat-justin-dcruz-roadies-rebirth-pi"
@@ -1715,7 +1741,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">08</span>
+              <span className="trend-rank">09</span>
               <div className="trend-text">
                 <Link
                   href="/shilpa-shetty-host-pyaar-ka-pressure-cooker"
@@ -1727,25 +1753,13 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">09</span>
+              <span className="trend-rank">10</span>
               <div className="trend-text">
                 <Link
                   href="/student-of-the-year-after-dark-review"
                   style={{ color: "inherit" }}
                 >
                   <h3>Student of the Year After Dark review: Shanaya Kapoor’s dark campus thriller gets mixed reactions: Worth watching?</h3>
-                  <span>WEB SERIES &amp; OTT</span>
-                </Link>
-              </div>
-            </div>
-            <div className="trend-item">
-              <span className="trend-rank">10</span>
-              <div className="trend-text">
-                <Link
-                  href="/panchayat-season-5-release-date-3-december"
-                  style={{ color: "inherit" }}
-                >
-                  <h3>Panchayat Season 5 streams today (3 Dec) on Prime Video: Release details, cast, Season 4 recap &amp; Banrakas prank</h3>
                   <span>WEB SERIES &amp; OTT</span>
                 </Link>
               </div>

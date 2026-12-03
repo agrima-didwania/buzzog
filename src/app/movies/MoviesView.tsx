@@ -20,6 +20,16 @@ interface MovieArticle {
 
 const movieArticles: MovieArticle[] = [
   {
+    id: "tedhi-hain-par-meri-hain-shooting-wrap",
+    category: "Bollywood & Rom-Com",
+    title: "Tedhi Hain Par Meri Hain: Jitendra Kumar and Mahvash Finish Shooting Their Romantic Comedy",
+    badge: "⚡ Shooting Wrapped",
+    badgeType: "lime",
+    image: "/images/tedhi-hain-par-meri-hain-shooting-wrap.jpg",
+    href: "/tedhi-hain-par-meri-hain-shooting-wrap",
+    readOrTime: "3 MIN READ",
+  },
+  {
     id: "maatrubhumi-trailer-release-date-salman-khan",
     category: "War Drama",
     title: "Maatrubhumi Trailer Gets CBFC Nod: Salman Khan Fans, Get Ready",
@@ -236,16 +246,16 @@ export default function MoviesView() {
 
         {/* Lead Section: Latest Movie Published Article (Cover Story) + The Last 2 Blogs Uploaded Before It */}
         <section className="lead">
-          {/* Featured Card: Maatrubhumi Trailer Cleared by CBFC */}
+          {/* Featured Card: Tedhi Hain Par Meri Hain Shoot Wrap */}
           <Link
-            href="/maatrubhumi-trailer-release-date-salman-khan"
+            href="/tedhi-hain-par-meri-hain-shooting-wrap"
             className="feature-card group block"
-            aria-label="Read full article: Maatrubhumi Trailer Gets CBFC Nod: Salman Khan Fans, Get Ready"
+            aria-label="Read full article: Tedhi Hain Par Meri Hain: Jitendra Kumar and Mahvash Finish Shooting Their Romantic Comedy"
           >
             <div className="feature-media relative overflow-hidden">
               <Image
-                src="/images/maatrubhumi-trailer-release-date-salman-khan.jpg"
-                alt="Maatrubhumi Trailer Cleared by CBFC — Salman Khan Release Date Update"
+                src="/images/tedhi-hain-par-meri-hain-shooting-wrap.jpg"
+                alt="Tedhi Hain Par Meri Hain Wraps Shoot — Jitendra Kumar and Mahvash"
                 fill
                 priority
                 className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
@@ -253,29 +263,56 @@ export default function MoviesView() {
               />
               <div className="noise" />
               <span className="badge lime feature-tag z-10">
-                ⚡ CBFC Cleared
+                ⚡ Shooting Wrapped
               </span>
             </div>
             <div className="feature-body">
               <h2 className="disp text-white group-hover:text-[var(--lime)] transition-colors">
-                Maatrubhumi Trailer Gets CBFC Nod: Salman Khan Fans, Get Ready
+                Tedhi Hain Par Meri Hain: Jitendra Kumar and Mahvash Finish Shooting Their Romantic Comedy
               </h2>
               <p>
-                Salman Khan’s war drama trailer cleared with U/A 16+ rating and 4m 43s runtime. Expected Nov 6 release as theatrical date buzz shifts to late November.
+                Jitendra Kumar and Mahvash have wrapped shooting for Tedhi Hain Par Meri Hain in Rajasthan. Check cast, story, crew and the mid-2027 release plan.
               </p>
               <div className="meta-row mt-3">
-                <span className="text-[var(--lime)] font-bold">MOVIES &amp; WAR DRAMA</span>
+                <span className="text-[var(--lime)] font-bold">BOLLYWOOD &amp; MOVIES</span>
                 <span className="dot-sep">·</span>
-                <span>4 MIN READ</span>
+                <span>3 MIN READ</span>
                 <span className="dot-sep">·</span>
-                <span className="text-[var(--magenta)] font-bold">TRAILER CLEARED</span>
+                <span className="text-[var(--magenta)] font-bold">MID-2027 RELEASE</span>
               </div>
             </div>
           </Link>
 
-          {/* Right Stack: The last 2-3 movie blogs uploaded before this one */}
+          {/* Right Stack: The last movie blogs uploaded before this one */}
           <div className="stack">
-            {/* Card 1: Sai Pallavi Sita Fight Scene in Ramayana */}
+            {/* Card 1: Maatrubhumi Trailer Cleared by CBFC */}
+            <Link
+              href="/maatrubhumi-trailer-release-date-salman-khan"
+              className="card m1 group block"
+            >
+              <div className="card-media relative overflow-hidden">
+                <Image
+                  src="/images/maatrubhumi-trailer-release-date-salman-khan.jpg"
+                  alt="Maatrubhumi Trailer Cleared by CBFC — Salman Khan Release Date Update"
+                  fill
+                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                  sizes="(max-width: 980px) 100vw, 35vw"
+                />
+                <span className="badge lime z-10 relative">⚡ CBFC Cleared</span>
+              </div>
+              <div className="card-body">
+                <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
+                  Maatrubhumi Trailer Gets CBFC Nod: Salman Khan Fans, Get Ready
+                </h3>
+                <div className="meta-row mt-2">
+                  <span className="text-[var(--lime)] font-bold">MOVIES &amp; WAR DRAMA</span>
+                  <span className="dot-sep">◆</span>
+                  <span>4 MIN READ</span>
+                </div>
+              </div>
+            </Link>
+
+            {/* Card 2: Sai Pallavi Sita Fight Scene in Ramayana */}
             <Link
               href="/sai-pallavi-sita-fight-scene-ramayana-controversy"
               className="card m1 group block"
@@ -302,7 +339,7 @@ export default function MoviesView() {
               </div>
             </Link>
 
-            {/* Card 2: Robert Downey Jr. and Pedro Pascal */}
+            {/* Card 3: Robert Downey Jr. and Pedro Pascal */}
             <Link
               href="/robert-downey-jr-pedro-pascal-halloween-costume-swap"
               className="card m1 group block"
@@ -329,7 +366,7 @@ export default function MoviesView() {
               </div>
             </Link>
 
-            {/* Card 3: IIFA 2026 Winners */}
+            {/* Card 4: IIFA 2026 Winners */}
             <Link
               href="/iifa-2026-winners-list"
               className="card m1 group block"
@@ -352,33 +389,6 @@ export default function MoviesView() {
                   <span className="text-[var(--lime)] font-bold">IIFA 2026</span>
                   <span className="dot-sep">◆</span>
                   <span>4 MIN READ</span>
-                </div>
-              </div>
-            </Link>
-
-            {/* Card 2: Parivarik ManuRanjan */}
-            <Link
-              href="/parivarik-manuranjan-ott-release-date-sony-liv"
-              className="card m1 group block"
-            >
-              <div className="card-media relative overflow-hidden">
-                <Image
-                  src="/images/parivarik-manuranjan-ott-release-date-sony-liv.jpg"
-                  alt="Parivarik ManuRanjan OTT Release Date: Sony LIV"
-                  fill
-                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
-                  sizes="(max-width: 980px) 100vw, 35vw"
-                />
-                <span className="badge lime z-10 relative">OTT Premiere</span>
-              </div>
-              <div className="card-body">
-                <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
-                  Parivarik ManuRanjan: Pankaj Tripathi &amp; Aditi Rao Hydari Film on Sony LIV
-                </h3>
-                <div className="meta-row mt-2">
-                  <span className="text-[var(--lime)] font-bold">OTT PREMIERE</span>
-                  <span className="dot-sep">◆</span>
-                  <span>3 MIN READ</span>
                 </div>
               </div>
             </Link>

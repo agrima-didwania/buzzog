@@ -6,6 +6,14 @@ export const metadata: Metadata = {
   description:
     "Movies coverage from Buzz Originals — raw, unfiltered, built for the group chat. Box office numbers, trailer breakdowns, clashes and spoiler-free verdicts.",
   keywords: [
+    "Tedhi Hain Par Meri Hain",
+    "Jitendra Kumar new movie",
+    "Mahvash new movie",
+    "Tedhi Hain Par Meri Hain release date",
+    "Tedhi Hain Par Meri Hain cast",
+    "upcoming romantic comedy 2027",
+    "Remo D'Souza presents",
+    "Jayesh Pradhaan",
     "Maatrubhumi trailer",
     "Maatrubhumi release date",
     "Salman Khan new movie",
@@ -108,27 +116,27 @@ export const metadata: Metadata = {
     canonical: "/movies",
   },
   openGraph: {
-    title: "Movies — Buzz Originals | Box Office, Reviews & Big Screen Clashes",
+    title: "Tedhi Hain Par Meri Hain Wraps Shoot: Jitendra, Mahvash | Buzz Originals",
     description:
-      "Movies coverage from Buzz Originals — raw, unfiltered, built for the group chat. Box office numbers, trailer breakdowns, clashes and spoiler-free verdicts.",
+      "Jitendra Kumar and Mahvash have wrapped shooting for Tedhi Hain Par Meri Hain in Rajasthan. Check cast, story, crew and the mid-2027 release plan.",
     url: "https://www.buzzoriginals.com/movies",
     siteName: "Buzz Originals",
     images: [
       {
-        url: "/images/maatrubhumi-trailer-release-date-salman-khan.jpg",
-        width: 1200,
-        height: 675,
-        alt: "Maatrubhumi Trailer Cleared by CBFC — Salman Khan Release Date Update",
+        url: "/images/tedhi-hain-par-meri-hain-shooting-wrap.jpg",
+        width: 1024,
+        height: 576,
+        alt: "Tedhi Hain Par Meri Hain Wraps Shoot — Jitendra Kumar and Mahvash",
       },
     ],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Movies — Buzz Originals",
+    title: "Tedhi Hain Par Meri Hain Wraps Shoot: Jitendra, Mahvash",
     description:
-      "Raw, unfiltered movie coverage: box office clashes, trailer breakdowns & spoiler-free verdicts.",
-    images: ["/images/maatrubhumi-trailer-release-date-salman-khan.jpg"],
+      "Jitendra Kumar and Mahvash have wrapped shooting for Tedhi Hain Par Meri Hain in Rajasthan. Check cast, story, crew and the mid-2027 release plan.",
+    images: ["/images/tedhi-hain-par-meri-hain-shooting-wrap.jpg"],
   },
 };
 
@@ -155,12 +163,18 @@ export default function MoviesPage() {
         {
           "@type": "ListItem",
           position: 1,
+          name: "Tedhi Hain Par Meri Hain: Jitendra Kumar and Mahvash Finish Shooting Their Romantic Comedy",
+          url: "https://www.buzzoriginals.com/tedhi-hain-par-meri-hain-shooting-wrap",
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
           name: "Maatrubhumi Trailer Gets CBFC Nod: Release Date Update",
           url: "https://www.buzzoriginals.com/maatrubhumi-trailer-release-date-salman-khan",
         },
         {
           "@type": "ListItem",
-          position: 2,
+          position: 3,
           name: "Sai Pallavi Sita Fight Scene in Ramayana Sparks Debate",
           url: "https://www.buzzoriginals.com/sai-pallavi-sita-fight-scene-ramayana-controversy",
         },

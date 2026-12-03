@@ -20,6 +20,16 @@ interface BollywoodArticle {
 
 const bollywoodArticles: BollywoodArticle[] = [
   {
+    id: "tedhi-hain-par-meri-hain-shooting-wrap",
+    category: "Bollywood & Movies",
+    title: "Tedhi Hain Par Meri Hain: Jitendra Kumar and Mahvash Finish Shooting Their Romantic Comedy",
+    badge: "⚡ Shooting Wrapped",
+    badgeType: "lime",
+    image: "/images/tedhi-hain-par-meri-hain-shooting-wrap.jpg",
+    href: "/tedhi-hain-par-meri-hain-shooting-wrap",
+    readOrTime: "3 MIN READ",
+  },
+  {
     id: "yeh-prem-mol-liya-recovers-budget-non-theatrical-deals",
     category: "Box Office & Budget",
     title: "Yeh Prem Mol Liya Earns Back Its Full Budget Before Release: Here's How",
@@ -796,16 +806,16 @@ export default function BollywoodView() {
 
         {/* Lead Section: Latest Bollywood Published Article (Cover Story) + The Last 2-3 Blogs Uploaded Before It */}
         <section className="lead">
-          {/* Cover Story: Latest Published Bollywood Story (Yeh Prem Mol Liya Budget Recovery) */}
+          {/* Cover Story: Latest Published Bollywood Story (Tedhi Hain Par Meri Hain Shoot Wrap) */}
           <Link
-            href="/yeh-prem-mol-liya-recovers-budget-non-theatrical-deals"
+            href="/tedhi-hain-par-meri-hain-shooting-wrap"
             className="feature-card group block"
-            aria-label="Read full cover story: Yeh Prem Mol Liya Earns Back Its Full Budget Before Release: Here's How"
+            aria-label="Read full cover story: Tedhi Hain Par Meri Hain: Jitendra Kumar and Mahvash Finish Shooting Their Romantic Comedy"
           >
             <div className="feature-media relative overflow-hidden">
               <Image
-                src="/images/yeh-prem-mol-liya-recovers-budget-non-theatrical-deals.jpg"
-                alt="Yeh Prem Mol Liya Recovers ₹61 Cr Budget Before Release — Ayushmann Khurrana and Sharvari Wagh"
+                src="/images/tedhi-hain-par-meri-hain-shooting-wrap.jpg"
+                alt="Tedhi Hain Par Meri Hain Wraps Shoot — Jitendra Kumar and Mahvash"
                 fill
                 priority
                 className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
@@ -813,20 +823,20 @@ export default function BollywoodView() {
               />
               <div className="noise" />
               <span className="badge lime feature-tag z-10">
-                ⚡ 115% BUDGET RECOVERED
+                ⚡ SHOOTING WRAPPED
               </span>
             </div>
             <div className="feature-body">
               <h2 className="disp text-white group-hover:text-[var(--lime)] transition-colors">
-                Yeh Prem Mol Liya Earns Back Its Full Budget Before Release: Here&apos;s How
+                Tedhi Hain Par Meri Hain: Jitendra Kumar and Mahvash Finish Shooting Their Romantic Comedy
               </h2>
               <p>
-                Ayushmann Khurrana&apos;s Yeh Prem Mol Liya earned about ₹70 crore from OTT, music and TV rights, beating its ₹61 crore cost. See the full breakup.
+                Jitendra Kumar and Mahvash have wrapped shooting for Tedhi Hain Par Meri Hain in Rajasthan. Check cast, story, crew and the mid-2027 release plan.
               </p>
               <div className="meta-row mt-3">
-                <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; BOX OFFICE</span>
+                <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; MOVIES</span>
                 <span className="dot-sep">◆</span>
-                <span>4 MIN READ</span>
+                <span>3 MIN READ</span>
                 <span className="dot-sep">◆</span>
                 <span className="text-[var(--lime)] font-bold">JUST IN</span>
               </div>
@@ -835,7 +845,34 @@ export default function BollywoodView() {
 
           {/* Right Stack: The last 2-3 blogs uploaded before the latest one */}
           <div className="stack">
-            {/* Card 1: The Vvaan 2 Is Official */}
+            {/* Card 1: Yeh Prem Mol Liya Budget Recovery */}
+            <Link
+              href="/yeh-prem-mol-liya-recovers-budget-non-theatrical-deals"
+              className="card m1 group block"
+            >
+              <div className="card-media relative overflow-hidden">
+                <Image
+                  src="/images/yeh-prem-mol-liya-recovers-budget-non-theatrical-deals.jpg"
+                  alt="Yeh Prem Mol Liya Recovers ₹61 Cr Budget Before Release — Ayushmann Khurrana and Sharvari Wagh"
+                  fill
+                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                  sizes="(max-width: 980px) 100vw, 35vw"
+                />
+                <span className="badge lime z-10 relative">⚡ 115% BUDGET RECOVERED</span>
+              </div>
+              <div className="card-body">
+                <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
+                  Yeh Prem Mol Liya Earns Back Its Full Budget Before Release: Here&apos;s How
+                </h3>
+                <div className="meta-row mt-2">
+                  <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; BOX OFFICE</span>
+                  <span className="dot-sep">◆</span>
+                  <span>4 MIN READ</span>
+                </div>
+              </div>
+            </Link>
+
+            {/* Card 2: The Vvaan 2 Is Official */}
             <Link
               href="/the-vvaan-2-announced-ektaa-kapoor-chhath"
               className="card m1 group block"
@@ -862,7 +899,7 @@ export default function BollywoodView() {
               </div>
             </Link>
 
-            {/* Card 2: Diljit Dosanjh Answers Indore Song Ban */}
+            {/* Card 3: Diljit Dosanjh Answers Indore Song Ban */}
             <Link
               href="/diljit-dosanjh-indore-concert-song-ban-rahat-indori"
               className="card m1 group block"
@@ -883,33 +920,6 @@ export default function BollywoodView() {
                 </h3>
                 <div className="meta-row mt-2">
                   <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; CONCERTS</span>
-                  <span className="dot-sep">◆</span>
-                  <span>4 MIN READ</span>
-                </div>
-              </div>
-            </Link>
-
-            {/* Card 3: Amitabh Bachchan Jalsa Property Dispute */}
-            <Link
-              href="/amitabh-bachchan-jalsa-property-dispute"
-              className="card m1 group block"
-            >
-              <div className="card-media relative overflow-hidden">
-                <Image
-                  src="/images/amitabh-bachchan-jalsa-property-dispute.jpg"
-                  alt="Amitabh Bachchan Jalsa Property Dispute Ramola Bachchan Challenges Deed"
-                  fill
-                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
-                  sizes="(max-width: 980px) 100vw, 35vw"
-                />
-                <span className="badge lime z-10 relative">⚡ PROPERTY DISPUTE</span>
-              </div>
-              <div className="card-body">
-                <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
-                  Amitabh Bachchan’s Jalsa Property Dispute: What Is Going On?
-                </h3>
-                <div className="meta-row mt-2">
-                  <span className="text-[var(--magenta)] font-bold">BOLLYWOOD NEWS</span>
                   <span className="dot-sep">◆</span>
                   <span>4 MIN READ</span>
                 </div>
