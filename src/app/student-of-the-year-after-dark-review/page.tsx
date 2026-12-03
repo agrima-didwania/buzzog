@@ -541,11 +541,11 @@ export default function SOTYAfterDarkReviewPage() {
               </li>
               <li>
                 <Link
-                  href="/panchayat-season-5-not-releasing-2026"
+                  href="/panchayat-season-5-release-date-3-december"
                   style={{ color: "var(--paper)", textDecoration: "none" }}
                   className="hover:text-[var(--lime)] transition-colors"
                 >
-                  → Panchayat Season 5 Will Not Release in 2026, Says Prime Video
+                  → Panchayat Season 5 Is Streaming Today: Here Is Everything to Know
                 </Link>
               </li>
               <li>

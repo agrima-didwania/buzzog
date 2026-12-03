@@ -22,6 +22,18 @@ interface WebSeriesArticle {
 // All verified web series and OTT articles in reverse chronological order
 const webSeriesArticles: WebSeriesArticle[] = [
   {
+    id: "panchayat-season-5-release-date-3-december",
+    category: "Prime Video Original",
+    title: "Panchayat Season 5 Is Streaming Today: Here Is Everything to Know",
+    badge: "Streaming Today",
+    badgeType: "lime",
+    image: "/images/panchayat-season-5-release-date-3-december.jpg",
+    href: "/panchayat-season-5-release-date-3-december",
+    readOrTime: "3 MIN READ",
+    excerpt:
+      'Panchayat Season 5 is out on Prime Video today, 3 December 2026. Check the release date, cast, Season 4 recap and what the Banrakas "delay" post was really about.',
+  },
+  {
     id: "student-of-the-year-after-dark-review",
     category: "JioHotstar Original",
     title: "Student of the Year: After Dark Review – Shanaya Kapoor’s Dark Campus Thriller Gets Mixed Reactions",
@@ -32,18 +44,6 @@ const webSeriesArticles: WebSeriesArticle[] = [
     readOrTime: "5 MIN READ",
     excerpt:
       "Student of the Year: After Dark review on JioHotstar. See ratings from NDTV, India TV and more, plus story, cast and Shanaya Kapoor’s double role.",
-  },
-  {
-    id: "panchayat-season-5-not-releasing-2026",
-    category: "Prime Video Original",
-    title: "Panchayat Season 5 Will Not Release in 2026, Says Prime Video",
-    badge: "Streaming Update",
-    badgeType: "lime",
-    image: "/images/panchayat-season-5-not-releasing-2026.jpg",
-    href: "/panchayat-season-5-not-releasing-2026",
-    readOrTime: "3 MIN READ",
-    excerpt:
-      "Prime Video says Panchayat Season 5 will not release in 2026. Here is what the post said, what happened in Season 4, and what we know so far.",
   },
   {
     id: "student-of-the-year-after-dark-reema-maya-class-comparison",

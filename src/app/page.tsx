@@ -199,6 +199,20 @@ export default function Home() {
       image: "/images/yeh-prem-mol-liya-recovers-budget-non-theatrical-deals.jpg",
     },
     {
+      id: "panchayat-season-5-release-date-3-december",
+      anchorId: "panchayat-5-streaming-today-story",
+      href: "/panchayat-season-5-release-date-3-december",
+      title: "Panchayat Season 5 Is Streaming Today: Here Is Everything to Know",
+      excerpt: 'Panchayat Season 5 is out on Prime Video today, 3 December 2026. Check the release date, cast, Season 4 recap and what the Banrakas "delay" post was really about.',
+      category: "Web Series",
+      secondaryCategory: "Latest",
+      displayCategory: "WEB SERIES & OTT",
+      badge: "Streaming Today",
+      badgeType: "lime",
+      readTime: "3 MIN READ",
+      image: "/images/panchayat-season-5-release-date-3-december.jpg",
+    },
+    {
       id: "the-vvaan-2-announced-ektaa-kapoor-chhath",
       anchorId: "the-vvaan-2-announcement-story",
       href: "/the-vvaan-2-announced-ektaa-kapoor-chhath",
@@ -309,20 +323,6 @@ export default function Home() {
       badgeType: "lime",
       readTime: "4 MIN READ",
       image: "/images/amitabh-bachchan-jalsa-property-dispute.jpg",
-    },
-    {
-      id: "panchayat-season-5-not-releasing-2026",
-      anchorId: "panchayat-5-delay-story",
-      href: "/panchayat-season-5-not-releasing-2026",
-      title: "Panchayat Season 5 Will Not Release in 2026, Says Prime Video",
-      excerpt: "Prime Video says Panchayat Season 5 will not release in 2026. Here is what the post said, what happened in Season 4, and what we know so far.",
-      category: "Web Series",
-      secondaryCategory: "Latest",
-      displayCategory: "WEB SERIES & OTT",
-      badge: "Streaming Update",
-      badgeType: "lime",
-      readTime: "3 MIN READ",
-      image: "/images/panchayat-season-5-not-releasing-2026.jpg",
     },
     {
       id: "sunny-deol-suryaa-ant-se-aarambh-tak-postponed-2027",
@@ -1728,10 +1728,10 @@ export default function Home() {
               <span className="trend-rank">10</span>
               <div className="trend-text">
                 <Link
-                  href="/panchayat-season-5-not-releasing-2026"
+                  href="/panchayat-season-5-release-date-3-december"
                   style={{ color: "inherit" }}
                 >
-                  <h3>Panchayat Season 5 will not release in 2026, Prime Video confirms: Phulera delay &amp; Season 4 recap</h3>
+                  <h3>Panchayat Season 5 streams today (3 Dec) on Prime Video: Release details, cast, Season 4 recap &amp; Banrakas prank</h3>
                   <span>WEB SERIES &amp; OTT</span>
                 </Link>
               </div>

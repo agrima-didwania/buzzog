@@ -14,7 +14,7 @@ const STATIC_PAGES: StaticPageConfig[] = [
   { path: "/reality-shows", priority: 0.95, changeFrequency: "daily", defaultDate: "2026-11-17T06:45:00Z" },
   { path: "/bollywood", priority: 0.95, changeFrequency: "daily", defaultDate: "2026-12-03T07:55:00Z" },
   { path: "/movies", priority: 0.95, changeFrequency: "daily", defaultDate: "2026-11-17T08:45:00Z" },
-  { path: "/web-series", priority: 0.95, changeFrequency: "daily", defaultDate: "2026-11-16T10:45:00Z" },
+  { path: "/web-series", priority: 0.95, changeFrequency: "daily", defaultDate: "2026-12-03T08:25:00Z" },
   { path: "/news", priority: 0.95, changeFrequency: "daily", defaultDate: "2026-11-16T08:05:00Z" },
   { path: "/about", priority: 0.7, changeFrequency: "monthly", defaultDate: "2026-10-28T12:00:00Z" },
   { path: "/contact", priority: 0.7, changeFrequency: "monthly", defaultDate: "2026-10-28T12:00:00Z" },
@@ -37,6 +37,7 @@ const EXCLUDED_DIRS = new Set([
   "news",
   "_not-found",
   "bigg-boss-20-100-percent-ration-housemates",
+  "panchayat-season-5-not-releasing-2026",
 ]);
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {

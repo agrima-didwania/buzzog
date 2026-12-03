@@ -97,10 +97,10 @@ export const metadata: Metadata = {
     siteName: "Buzz Originals",
     images: [
       {
-        url: "/images/student-of-the-year-after-dark-review.jpg",
-        width: 1200,
-        height: 675,
-        alt: "Student of the Year After Dark Review Shanaya Kapoor JioHotstar — Buzz Originals Web Series",
+        url: "/images/panchayat-season-5-release-date-3-december.jpg",
+        width: 1024,
+        height: 576,
+        alt: "Panchayat Season 5 Streaming Today (3 Dec) on Prime Video — Buzz Originals Web Series",
       },
     ],
     type: "website",
@@ -110,7 +110,7 @@ export const metadata: Metadata = {
     title: "Web Series — Buzz Originals",
     description:
       "Raw, unfiltered Web Series coverage of OTT releases, streaming scoops, recaps and verdicts.",
-    images: ["/images/student-of-the-year-after-dark-review.jpg"],
+    images: ["/images/panchayat-season-5-release-date-3-december.jpg"],
   },
 };
 
@@ -137,14 +137,14 @@ export default function WebSeriesPage() {
         {
           "@type": "ListItem",
           position: 1,
-          name: "Student of the Year: After Dark Review – Shanaya Kapoor’s Dark Campus Thriller Gets Mixed Reactions",
-          url: "https://www.buzzoriginals.com/student-of-the-year-after-dark-review",
+          name: "Panchayat Season 5 Is Streaming Today: Here Is Everything to Know",
+          url: "https://www.buzzoriginals.com/panchayat-season-5-release-date-3-december",
         },
         {
           "@type": "ListItem",
           position: 2,
-          name: "Panchayat Season 5 Will Not Release in 2026, Says Prime Video",
-          url: "https://www.buzzoriginals.com/panchayat-season-5-not-releasing-2026",
+          name: "Student of the Year: After Dark Review – Shanaya Kapoor’s Dark Campus Thriller Gets Mixed Reactions",
+          url: "https://www.buzzoriginals.com/student-of-the-year-after-dark-review",
         },
         {
           "@type": "ListItem",
