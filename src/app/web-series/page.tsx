@@ -97,10 +97,10 @@ export const metadata: Metadata = {
     siteName: "Buzz Originals",
     images: [
       {
-        url: "/images/panchayat-season-5-release-date-3-december.jpg",
+        url: "/images/panchayat-season-5-review.jpg",
         width: 1024,
         height: 576,
-        alt: "Panchayat Season 5 Streaming Today (3 Dec) on Prime Video — Buzz Originals Web Series",
+        alt: "Panchayat Season 5 Review — Story, Cast, Critic Ratings & Is It Worth Watching?",
       },
     ],
     type: "website",
@@ -110,7 +110,7 @@ export const metadata: Metadata = {
     title: "Web Series — Buzz Originals",
     description:
       "Raw, unfiltered Web Series coverage of OTT releases, streaming scoops, recaps and verdicts.",
-    images: ["/images/panchayat-season-5-release-date-3-december.jpg"],
+    images: ["/images/panchayat-season-5-review.jpg"],
   },
 };
 
@@ -137,12 +137,18 @@ export default function WebSeriesPage() {
         {
           "@type": "ListItem",
           position: 1,
+          name: "Panchayat Season 5 Review: Story, Cast, Critic Ratings and Is It Worth Watching?",
+          url: "https://www.buzzoriginals.com/panchayat-season-5-review",
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
           name: "Panchayat Season 5 Is Streaming Today: Here Is Everything to Know",
           url: "https://www.buzzoriginals.com/panchayat-season-5-release-date-3-december",
         },
         {
           "@type": "ListItem",
-          position: 2,
+          position: 3,
           name: "Student of the Year: After Dark Review – Shanaya Kapoor’s Dark Campus Thriller Gets Mixed Reactions",
           url: "https://www.buzzoriginals.com/student-of-the-year-after-dark-review",
         },

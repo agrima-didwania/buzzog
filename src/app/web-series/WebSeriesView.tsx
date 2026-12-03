@@ -22,6 +22,18 @@ interface WebSeriesArticle {
 // All verified web series and OTT articles in reverse chronological order
 const webSeriesArticles: WebSeriesArticle[] = [
   {
+    id: "panchayat-season-5-review",
+    category: "Prime Video Original",
+    title: "Panchayat Season 5 Review: Story, Cast, Critic Ratings and Is It Worth Watching?",
+    badge: "Series Review",
+    badgeType: "lime",
+    image: "/images/panchayat-season-5-review.jpg",
+    href: "/panchayat-season-5-review",
+    readOrTime: "5 MIN READ",
+    excerpt:
+      "Panchayat Season 5 review: story, cast, what works, what doesn't, critic ratings and whether the new Phulera season is worth your time. Read now.",
+  },
+  {
     id: "panchayat-season-5-release-date-3-december",
     category: "Prime Video Original",
     title: "Panchayat Season 5 Is Streaming Today: Here Is Everything to Know",

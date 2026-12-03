@@ -185,6 +185,20 @@ export default function Home() {
 
   const editorialArticles: EditorialArticle[] = [
     {
+      id: "panchayat-season-5-review",
+      anchorId: "panchayat-5-review-story",
+      href: "/panchayat-season-5-review",
+      title: "Panchayat Season 5 Review: Story, Cast, Critic Ratings and Is It Worth Watching?",
+      excerpt: "Panchayat Season 5 review: story, cast, what works, what doesn't, critic ratings and whether the new Phulera season is worth your time. Read now.",
+      category: "Web Series",
+      secondaryCategory: "Latest",
+      displayCategory: "WEB SERIES REVIEW",
+      badge: "Series Review",
+      badgeType: "lime",
+      readTime: "5 MIN READ",
+      image: "/images/panchayat-season-5-review.jpg",
+    },
+    {
       id: "yeh-prem-mol-liya-recovers-budget-non-theatrical-deals",
       anchorId: "yeh-prem-mol-liya-budget-story",
       href: "/yeh-prem-mol-liya-recovers-budget-non-theatrical-deals",
@@ -1533,15 +1547,15 @@ export default function Home() {
         <section className="hero" id="featured">
           {/* 1. Main Featured Story (Commanding Top Story Presentation) */}
           <Link
-            href="/yeh-prem-mol-liya-recovers-budget-non-theatrical-deals"
+            href="/panchayat-season-5-review"
             className="feature-card flex flex-col transition-all hover:border-[var(--lime)] focus-visible:ring-2 focus-visible:ring-[var(--lime)] group"
             style={{ textDecoration: "none", color: "inherit" }}
-            aria-label="Read full article: Yeh Prem Mol Liya Earns Back Its Full Budget Before Release: Here's How"
+            aria-label="Read full article: Panchayat Season 5 Review: Story, Cast, Critic Ratings and Is It Worth Watching?"
           >
             <div className="feature-media" style={{ overflow: "hidden", position: "relative" }}>
               <Image
-                src="/images/yeh-prem-mol-liya-recovers-budget-non-theatrical-deals.jpg"
-                alt="Yeh Prem Mol Liya Recovers ₹61 Cr Budget Before Release — Ayushmann Khurrana and Sharvari Wagh"
+                src="/images/panchayat-season-5-review.jpg"
+                alt="Panchayat Season 5 Review — Story, Cast, Critic Ratings and Is It Worth Watching?"
                 fill
                 priority
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 60vw, 750px"
@@ -1550,46 +1564,46 @@ export default function Home() {
               />
               <div className="noise" style={{ pointerEvents: "none" }}></div>
               <div className="feature-tag flex items-center gap-2">
-                <span className="badge lime">⚡ BOLLYWOOD BOX OFFICE</span>
-                <span className="badge pink">115% Budget Recovered</span>
-                <span className="badge">Yeh Prem Mol Liya</span>
-                <span className="badge">₹70 Cr Rights Deals</span>
+                <span className="badge lime">⚡ SERIES REVIEW</span>
+                <span className="badge pink">2.5 – 3.5 / 5 Critics</span>
+                <span className="badge">Panchayat 5</span>
+                <span className="badge">Prime Video</span>
               </div>
             </div>
             <div className="feature-body">
               <div className="flex items-center gap-2 mb-2 font-mono text-xs text-[var(--lime)] font-bold tracking-wider uppercase">
-                <span>★ TOP STORY · BOLLYWOOD &amp; BOX OFFICE</span>
+                <span>★ TOP STORY · WEB SERIES REVIEW &amp; VERDICT</span>
               </div>
               <h1 className="disp" style={{ color: "#fff" }}>
-                Yeh Prem Mol Liya Earns Back Its Full Budget Before Release: Here&apos;s How
+                Panchayat Season 5 Review: Story, Cast, Critic Ratings and Is It Worth Watching?
               </h1>
               <p>
-                Ayushmann Khurrana&apos;s Yeh Prem Mol Liya earned about ₹70 crore from OTT, music and TV rights, beating its ₹61 crore cost. See the breakup.
+                Panchayat Season 5 review: story, cast, what works, what doesn&apos;t, critic ratings and whether the new Phulera season is worth your time. Read now.
               </p>
 
               {/* Editorial Highlights Box */}
               <div className="feature-highlights">
                 <div className="feature-highlights-header">
                   <span className="w-2 h-2 rounded-full bg-[var(--lime)] animate-pulse inline-block"></span>
-                  <span>Inside the ₹70 Crore Non-Theatrical Recovery — OTT, Music &amp; Satellite Breakup</span>
+                  <span>Inside Panchayat Season 5 — Critics Split, Sachiv Ji &amp; Rinki Track &amp; Episode 3 Holi</span>
                 </div>
                 <ul className="feature-highlights-list">
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">₹61 Cr Total Cost:</strong> ₹54 crore production budget plus ₹7 crore prints and advertising (P&amp;A), fully covered before release.
+                      <strong className="text-white font-medium">Critics Ratings (2.5–3.5/5):</strong> India TV and NDTV award 3.5/5 for warm village moments, while Free Press Journal gives 2.5/5 citing slow pacing.
                     </span>
                   </li>
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">₹70 Cr Rights Split:</strong> Amazon Prime Video paid ₹40 crore for OTT, while HR Music and Zee TV paid ₹15 crore each.
+                      <strong className="text-white font-medium">What Works Best:</strong> Ensemble acting led by Jitendra Kumar and Faisal Malik, real locations, and Episode 3&apos;s standout Holi sequence.
                     </span>
                   </li>
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">Box Office Status:</strong> Collected ₹18.25 crore India net (₹33.48 crore worldwide gross) across its first five days.
+                      <strong className="text-white font-medium">Main Story Shift:</strong> Kranti Devi takes over as Pradhan after Season 4, while Sachiv Ji and Rinki&apos;s romance moves front and center across 8 episodes.
                     </span>
                   </li>
                 </ul>
@@ -1597,14 +1611,14 @@ export default function Home() {
 
               <div className="meta-row mt-auto pt-3 border-t border-white/[0.06] flex items-center justify-between">
                 <div className="flex items-center gap-3">
-                  <span>BOLLYWOOD &amp; BOX OFFICE</span>
+                  <span>WEB SERIES REVIEW</span>
                   <span className="dot-sep">◆</span>
-                  <span>4 MIN READ</span>
+                  <span>5 MIN READ</span>
                   <span className="dot-sep">◆</span>
                   <span style={{ color: "var(--lime)" }}>TOP STORY</span>
                 </div>
                 <span className="text-xs font-mono font-bold text-[var(--lime)] hidden sm:inline-flex items-center gap-1 group-hover:translate-x-1 transition-transform">
-                  Read Full Story →
+                  Read Full Review →
                 </span>
               </div>
             </div>
@@ -1620,6 +1634,18 @@ export default function Home() {
               <span className="trend-rank">01</span>
               <div className="trend-text">
                 <Link
+                  href="/panchayat-season-5-review"
+                  style={{ color: "inherit" }}
+                >
+                  <h3>Panchayat Season 5 Review: Story, Cast, Critic Ratings (2.5–3.5/5) &amp; Is It Worth Watching?</h3>
+                  <span>WEB SERIES REVIEW</span>
+                </Link>
+              </div>
+            </div>
+            <div className="trend-item">
+              <span className="trend-rank">02</span>
+              <div className="trend-text">
+                <Link
                   href="/yeh-prem-mol-liya-recovers-budget-non-theatrical-deals"
                   style={{ color: "inherit" }}
                 >
@@ -1629,7 +1655,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">02</span>
+              <span className="trend-rank">03</span>
               <div className="trend-text">
                 <Link
                   href="/the-vvaan-2-announced-ektaa-kapoor-chhath"
@@ -1641,7 +1667,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">03</span>
+              <span className="trend-rank">04</span>
               <div className="trend-text">
                 <Link
                   href="/raghu-ram-returns-roadies-rebirth-12-years"
@@ -1653,7 +1679,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">04</span>
+              <span className="trend-rank">05</span>
               <div className="trend-text">
                 <Link
                   href="/eisha-singh-unfollows-avinash-mishra"
@@ -1665,7 +1691,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">05</span>
+              <span className="trend-rank">06</span>
               <div className="trend-text">
                 <Link
                   href="/diljit-dosanjh-indore-concert-song-ban-rahat-indori"
@@ -1677,7 +1703,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">06</span>
+              <span className="trend-rank">07</span>
               <div className="trend-text">
                 <Link
                   href="/yogesh-rawat-justin-dcruz-roadies-rebirth-pi"
@@ -1689,7 +1715,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">07</span>
+              <span className="trend-rank">08</span>
               <div className="trend-text">
                 <Link
                   href="/shilpa-shetty-host-pyaar-ka-pressure-cooker"
@@ -1701,7 +1727,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">08</span>
+              <span className="trend-rank">09</span>
               <div className="trend-text">
                 <Link
                   href="/student-of-the-year-after-dark-review"
@@ -1709,18 +1735,6 @@ export default function Home() {
                 >
                   <h3>Student of the Year After Dark review: Shanaya Kapoor’s dark campus thriller gets mixed reactions: Worth watching?</h3>
                   <span>WEB SERIES &amp; OTT</span>
-                </Link>
-              </div>
-            </div>
-            <div className="trend-item">
-              <span className="trend-rank">09</span>
-              <div className="trend-text">
-                <Link
-                  href="/amitabh-bachchan-jalsa-property-dispute"
-                  style={{ color: "inherit" }}
-                >
-                  <h3>Jalsa property dispute: Ramola Bachchan challenges 1993 deed to Amitabh’s iconic bungalow: Full details</h3>
-                  <span>BOLLYWOOD &amp; NEWS</span>
                 </Link>
               </div>
             </div>
