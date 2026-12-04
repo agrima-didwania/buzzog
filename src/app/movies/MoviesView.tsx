@@ -20,6 +20,16 @@ interface MovieArticle {
 
 const movieArticles: MovieArticle[] = [
   {
+    id: "maatrubhumi-review-cast-plot-release-details",
+    category: "Movie Review",
+    title: "Maatrubhumi Review: Cast, Plot, Budget, Release Details and Early Reactions",
+    badge: "⚡ Movie Review",
+    badgeType: "lime",
+    image: "/images/maatrubhumi-review-cast-plot-release-details.jpg",
+    href: "/maatrubhumi-review-cast-plot-release-details",
+    readOrTime: "4 MIN READ",
+  },
+  {
     id: "eetha-movie-review-shraddha-kapoor",
     category: "Movie Review",
     title: "Eetha Movie Review: Shraddha Kapoor Impresses, But Critics Say the Film Is Too Loud",
@@ -266,16 +276,16 @@ export default function MoviesView() {
 
         {/* Lead Section: Latest Movie Published Article (Cover Story) + The Last 2 Blogs Uploaded Before It */}
         <section className="lead">
-          {/* Featured Card: Eetha Movie Review */}
+          {/* Featured Card: Maatrubhumi Review */}
           <Link
-            href="/eetha-movie-review-shraddha-kapoor"
+            href="/maatrubhumi-review-cast-plot-release-details"
             className="feature-card group block"
-            aria-label="Read full article: Eetha Movie Review: Shraddha Kapoor Impresses, But Critics Say the Film Is Too Loud"
+            aria-label="Read full article: Maatrubhumi Review: Cast, Plot, Budget, Release Details and Early Reactions"
           >
             <div className="feature-media relative overflow-hidden">
               <Image
-                src="/images/eetha-movie-review-shraddha-kapoor.jpg"
-                alt="Eetha Movie Review — Shraddha Kapoor Leads Laxman Utekar's Lavani Drama"
+                src="/images/maatrubhumi-review-cast-plot-release-details.jpg"
+                alt="Maatrubhumi Review — Salman Khan as Colonel Bikkumalla Santosh Babu in War Drama"
                 fill
                 priority
                 className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
@@ -288,24 +298,51 @@ export default function MoviesView() {
             </div>
             <div className="feature-body">
               <h2 className="disp text-white group-hover:text-[var(--lime)] transition-colors">
-                Eetha Movie Review: Shraddha Kapoor Impresses, But Critics Say the Film Is Too Loud
+                Maatrubhumi Review: Cast, Plot, Budget, Release Details and Early Reactions
               </h2>
               <p>
-                Eetha review roundup: Shraddha Kapoor leads a Lavani drama, but critics are split. Read the story, music, cast, ratings and the family row here.
+                Salman Khan&apos;s Maatrubhumi is out in theatres. Read the cast, plot, budget, CBFC rating, early reactions and the box office clash with Eetha.
               </p>
               <div className="meta-row mt-3">
                 <span className="text-[var(--lime)] font-bold">BOLLYWOOD &amp; MOVIE REVIEW</span>
                 <span className="dot-sep">·</span>
                 <span>4 MIN READ</span>
                 <span className="dot-sep">·</span>
-                <span className="text-[var(--magenta)] font-bold">CRITICS SPLIT</span>
+                <span className="text-[var(--magenta)] font-bold">IN THEATRES NOW</span>
               </div>
             </div>
           </Link>
 
           {/* Right Stack: The last movie blogs uploaded before this one */}
           <div className="stack">
-            {/* Card 1: K3G 25th Anniversary Re-Release */}
+            {/* Card 1: Eetha Movie Review */}
+            <Link
+              href="/eetha-movie-review-shraddha-kapoor"
+              className="card m1 group block"
+            >
+              <div className="card-media relative overflow-hidden">
+                <Image
+                  src="/images/eetha-movie-review-shraddha-kapoor.jpg"
+                  alt="Eetha Movie Review — Shraddha Kapoor Leads Laxman Utekar's Lavani Drama"
+                  fill
+                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                  sizes="(max-width: 980px) 100vw, 35vw"
+                />
+                <span className="badge lime z-10 relative">⚡ Movie Review</span>
+              </div>
+              <div className="card-body">
+                <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
+                  Eetha Movie Review: Shraddha Kapoor Impresses, But Critics Say the Film Is Too Loud
+                </h3>
+                <div className="meta-row mt-2">
+                  <span className="text-[var(--lime)] font-bold">BOLLYWOOD &amp; MOVIE REVIEW</span>
+                  <span className="dot-sep">◆</span>
+                  <span>4 MIN READ</span>
+                </div>
+              </div>
+            </Link>
+
+            {/* Card 2: K3G 25th Anniversary Re-Release */}
             <Link
               href="/kabhi-khushi-kabhie-gham-re-release-date"
               className="card m1 group block"
@@ -332,7 +369,7 @@ export default function MoviesView() {
               </div>
             </Link>
 
-            {/* Card 2: Tedhi Hain Par Meri Hain Shoot Wrap */}
+            {/* Card 3: Tedhi Hain Par Meri Hain Shoot Wrap */}
             <Link
               href="/tedhi-hain-par-meri-hain-shooting-wrap"
               className="card m1 group block"
@@ -355,33 +392,6 @@ export default function MoviesView() {
                   <span className="text-[var(--lime)] font-bold">BOLLYWOOD &amp; MOVIES</span>
                   <span className="dot-sep">◆</span>
                   <span>3 MIN READ</span>
-                </div>
-              </div>
-            </Link>
-
-            {/* Card 3: Maatrubhumi Trailer Cleared by CBFC */}
-            <Link
-              href="/maatrubhumi-trailer-release-date-salman-khan"
-              className="card m1 group block"
-            >
-              <div className="card-media relative overflow-hidden">
-                <Image
-                  src="/images/maatrubhumi-trailer-release-date-salman-khan.jpg"
-                  alt="Maatrubhumi Trailer Cleared by CBFC — Salman Khan Release Date Update"
-                  fill
-                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
-                  sizes="(max-width: 980px) 100vw, 35vw"
-                />
-                <span className="badge lime z-10 relative">⚡ CBFC Cleared</span>
-              </div>
-              <div className="card-body">
-                <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
-                  Maatrubhumi Trailer Gets CBFC Nod: Salman Khan Fans, Get Ready
-                </h3>
-                <div className="meta-row mt-2">
-                  <span className="text-[var(--lime)] font-bold">MOVIES &amp; WAR DRAMA</span>
-                  <span className="dot-sep">◆</span>
-                  <span>4 MIN READ</span>
                 </div>
               </div>
             </Link>

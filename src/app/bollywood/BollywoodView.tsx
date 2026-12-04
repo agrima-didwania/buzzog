@@ -20,6 +20,16 @@ interface BollywoodArticle {
 
 const bollywoodArticles: BollywoodArticle[] = [
   {
+    id: "maatrubhumi-review-cast-plot-release-details",
+    category: "Movie Review",
+    title: "Maatrubhumi Review: Cast, Plot, Budget, Release Details and Early Reactions",
+    badge: "⚡ Movie Review",
+    badgeType: "lime",
+    image: "/images/maatrubhumi-review-cast-plot-release-details.jpg",
+    href: "/maatrubhumi-review-cast-plot-release-details",
+    readOrTime: "4 MIN READ",
+  },
+  {
     id: "eetha-movie-review-shraddha-kapoor",
     category: "Movie Review",
     title: "Eetha Movie Review: Shraddha Kapoor Impresses, But Critics Say the Film Is Too Loud",
@@ -836,16 +846,16 @@ export default function BollywoodView() {
 
         {/* Lead Section: Latest Bollywood Published Article (Cover Story) + The Last 2-3 Blogs Uploaded Before It */}
         <section className="lead">
-          {/* Cover Story: Latest Published Bollywood Story (Eetha Movie Review) */}
+          {/* Cover Story: Latest Published Bollywood Story (Maatrubhumi Review) */}
           <Link
-            href="/eetha-movie-review-shraddha-kapoor"
+            href="/maatrubhumi-review-cast-plot-release-details"
             className="feature-card group block"
-            aria-label="Read full cover story: Eetha Movie Review: Shraddha Kapoor Impresses, But Critics Say the Film Is Too Loud"
+            aria-label="Read full cover story: Maatrubhumi Review: Cast, Plot, Budget, Release Details and Early Reactions"
           >
             <div className="feature-media relative overflow-hidden">
               <Image
-                src="/images/eetha-movie-review-shraddha-kapoor.jpg"
-                alt="Eetha Movie Review — Shraddha Kapoor Leads Laxman Utekar's Lavani Drama"
+                src="/images/maatrubhumi-review-cast-plot-release-details.jpg"
+                alt="Maatrubhumi Review — Salman Khan as Colonel Bikkumalla Santosh Babu in War Drama"
                 fill
                 priority
                 className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
@@ -858,10 +868,10 @@ export default function BollywoodView() {
             </div>
             <div className="feature-body">
               <h2 className="disp text-white group-hover:text-[var(--lime)] transition-colors">
-                Eetha Movie Review: Shraddha Kapoor Impresses, But Critics Say the Film Is Too Loud
+                Maatrubhumi Review: Cast, Plot, Budget, Release Details and Early Reactions
               </h2>
               <p>
-                Eetha review roundup: Shraddha Kapoor leads a Lavani drama, but critics are split. Read the story, music, cast, ratings and the family row here.
+                Salman Khan&apos;s Maatrubhumi is out in theatres. Read the cast, plot, budget, CBFC rating, early reactions and the box office clash with Eetha.
               </p>
               <div className="meta-row mt-3">
                 <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; MOVIE REVIEW</span>
@@ -875,7 +885,34 @@ export default function BollywoodView() {
 
           {/* Right Stack: The last 2-3 blogs uploaded before the latest one */}
           <div className="stack">
-            {/* Card 1: SRK & Gauri Khan in Lucknow for Rinku Singh Wedding */}
+            {/* Card 1: Eetha Movie Review */}
+            <Link
+              href="/eetha-movie-review-shraddha-kapoor"
+              className="card m1 group block"
+            >
+              <div className="card-media relative overflow-hidden">
+                <Image
+                  src="/images/eetha-movie-review-shraddha-kapoor.jpg"
+                  alt="Eetha Movie Review — Shraddha Kapoor Leads Laxman Utekar's Lavani Drama"
+                  fill
+                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                  sizes="(max-width: 980px) 100vw, 35vw"
+                />
+                <span className="badge lime z-10 relative">⚡ MOVIE REVIEW</span>
+              </div>
+              <div className="card-body">
+                <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
+                  Eetha Movie Review: Shraddha Kapoor Impresses, But Critics Say the Film Is Too Loud
+                </h3>
+                <div className="meta-row mt-2">
+                  <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; MOVIE REVIEW</span>
+                  <span className="dot-sep">◆</span>
+                  <span>4 MIN READ</span>
+                </div>
+              </div>
+            </Link>
+
+            {/* Card 2: SRK & Gauri Khan in Lucknow for Rinku Singh Wedding */}
             <Link
               href="/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding"
               className="card m1 group block"
@@ -902,7 +939,7 @@ export default function BollywoodView() {
               </div>
             </Link>
 
-            {/* Card 2: K3G 25th Anniversary Re-Release */}
+            {/* Card 3: K3G 25th Anniversary Re-Release */}
             <Link
               href="/kabhi-khushi-kabhie-gham-re-release-date"
               className="card m1 group block"
@@ -920,33 +957,6 @@ export default function BollywoodView() {
               <div className="card-body">
                 <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
                   Kabhi Khushi Kabhie Gham Returns to Theatres on December 11 for Its 25th Anniversary
-                </h3>
-                <div className="meta-row mt-2">
-                  <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; MOVIES</span>
-                  <span className="dot-sep">◆</span>
-                  <span>3 MIN READ</span>
-                </div>
-              </div>
-            </Link>
-
-            {/* Card 3: Tedhi Hain Par Meri Hain Shoot Wrap */}
-            <Link
-              href="/tedhi-hain-par-meri-hain-shooting-wrap"
-              className="card m1 group block"
-            >
-              <div className="card-media relative overflow-hidden">
-                <Image
-                  src="/images/tedhi-hain-par-meri-hain-shooting-wrap.jpg"
-                  alt="Tedhi Hain Par Meri Hain Wraps Shoot — Jitendra Kumar and Mahvash"
-                  fill
-                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
-                  sizes="(max-width: 980px) 100vw, 35vw"
-                />
-                <span className="badge lime z-10 relative">⚡ SHOOTING WRAPPED</span>
-              </div>
-              <div className="card-body">
-                <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
-                  Tedhi Hain Par Meri Hain: Jitendra Kumar and Mahvash Finish Shooting Their Romantic Comedy
                 </h3>
                 <div className="meta-row mt-2">
                   <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; MOVIES</span>

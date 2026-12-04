@@ -185,6 +185,20 @@ export default function Home() {
 
   const editorialArticles: EditorialArticle[] = [
     {
+      id: "maatrubhumi-review-cast-plot-release-details",
+      anchorId: "maatrubhumi-review-story",
+      href: "/maatrubhumi-review-cast-plot-release-details",
+      title: "Maatrubhumi Review: Cast, Plot, Budget, Release Details and Early Reactions",
+      excerpt: "Salman Khan's Maatrubhumi is out in theatres. Read the cast, plot, budget, CBFC rating, early reactions and the box office clash with Eetha.",
+      category: "Bollywood",
+      secondaryCategory: "Latest",
+      displayCategory: "BOLLYWOOD & MOVIES",
+      badge: "Movie Review",
+      badgeType: "lime",
+      readTime: "4 MIN READ",
+      image: "/images/maatrubhumi-review-cast-plot-release-details.jpg",
+    },
+    {
       id: "eetha-movie-review-shraddha-kapoor",
       anchorId: "eetha-movie-review-story",
       href: "/eetha-movie-review-shraddha-kapoor",
@@ -1603,15 +1617,15 @@ export default function Home() {
         <section className="hero" id="featured">
           {/* 1. Main Featured Story (Commanding Top Story Presentation) */}
           <Link
-            href="/eetha-movie-review-shraddha-kapoor"
+            href="/maatrubhumi-review-cast-plot-release-details"
             className="feature-card flex flex-col transition-all hover:border-[var(--lime)] focus-visible:ring-2 focus-visible:ring-[var(--lime)] group"
             style={{ textDecoration: "none", color: "inherit" }}
-            aria-label="Read full article: Eetha Movie Review: Shraddha Kapoor Impresses, But Critics Say the Film Is Too Loud"
+            aria-label="Read full article: Maatrubhumi Review: Cast, Plot, Budget, Release Details and Early Reactions"
           >
             <div className="feature-media" style={{ overflow: "hidden", position: "relative" }}>
               <Image
-                src="/images/eetha-movie-review-shraddha-kapoor.jpg"
-                alt="Eetha Movie Review — Shraddha Kapoor Leads Laxman Utekar's Lavani Drama"
+                src="/images/maatrubhumi-review-cast-plot-release-details.jpg"
+                alt="Maatrubhumi Review — Salman Khan as Colonel Bikkumalla Santosh Babu in War Drama"
                 fill
                 priority
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 60vw, 750px"
@@ -1621,9 +1635,9 @@ export default function Home() {
               <div className="noise" style={{ pointerEvents: "none" }}></div>
               <div className="feature-tag flex items-center gap-2">
                 <span className="badge lime">⚡ MOVIE REVIEW</span>
-                <span className="badge pink">Critics Split</span>
-                <span className="badge">Shraddha Kapoor</span>
-                <span className="badge">In Cinemas Now</span>
+                <span className="badge pink">In Theatres Now</span>
+                <span className="badge">Salman Khan</span>
+                <span className="badge">Galwan Valley</span>
               </div>
             </div>
             <div className="feature-body">
@@ -1631,35 +1645,35 @@ export default function Home() {
                 <span>★ TOP STORY · BOLLYWOOD &amp; MOVIE REVIEW</span>
               </div>
               <h1 className="disp" style={{ color: "#fff" }}>
-                Eetha Movie Review: Shraddha Kapoor Impresses, But Critics Say the Film Is Too Loud
+                Maatrubhumi Review: Cast, Plot, Budget, Release Details and Early Reactions
               </h1>
               <p>
-                Eetha review roundup: Shraddha Kapoor leads a Lavani drama, but critics are split. Read the story, music, cast, ratings and the family row here.
+                Salman Khan&apos;s Maatrubhumi is out in theatres. Read the cast, plot, budget, CBFC rating, early reactions and the box office clash with Eetha.
               </p>
 
               {/* Editorial Highlights Box */}
               <div className="feature-highlights">
                 <div className="feature-highlights-header">
                   <span className="w-2 h-2 rounded-full bg-[var(--lime)] animate-pulse inline-block"></span>
-                  <span>Inside Eetha Review — Critics Split, Ajay-Atul Music &amp; Vithabai Family Legal Row</span>
+                  <span>Inside Maatrubhumi — Colonel Santosh Babu Story, Rs 125 Cr Budget &amp; Eetha Clash</span>
                 </div>
                 <ul className="feature-highlights-list">
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">Divided Early Reviews:</strong> Prokerala gave it 4.5 stars and Koimoi praised the music and colours, while The Hollywood Reporter India called it loud and shallow.
+                      <strong className="text-white font-medium">June 2020 Galwan Valley Story:</strong> Directed by Apoorva Lakhia on a reported Rs 125 crore budget, starring Salman Khan and Chitrangda Singh.
                     </span>
                   </li>
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">Shraddha &amp; Ajay-Atul Shine:</strong> Reviewers highlight Kapoor&apos;s Lavani effort after Stree 2 alongside Ajay-Atul&apos;s score and Shreya Ghoshal&apos;s vocals.
+                      <strong className="text-white font-medium">Industry Early Reactions:</strong> Subhash Ghai called it &ldquo;a must-watch film,&rdquo; while insiders compared Salman&apos;s turn to Bajrangi Bhaijaan and Sultan.
                     </span>
                   </li>
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">Release Controversy &amp; Clash:</strong> Vithabai Narayangaonkar&apos;s family approached the I&amp;B Ministry over Sindoor Se as Eetha clashes with Maatrubhumi.
+                      <strong className="text-white font-medium">Maatrubhumi vs Eetha Clash:</strong> Opened on Dec 4 after U/A 16+ clearance, selling over 1.43 lakh day-one tickets against Shraddha Kapoor&apos;s Eetha.
                     </span>
                   </li>
                 </ul>
@@ -1690,6 +1704,18 @@ export default function Home() {
               <span className="trend-rank">01</span>
               <div className="trend-text">
                 <Link
+                  href="/maatrubhumi-review-cast-plot-release-details"
+                  style={{ color: "inherit" }}
+                >
+                  <h3>Maatrubhumi Review: Salman Khan &amp; Chitrangda Singh&apos;s Rs 125 Cr Galwan war drama, early reactions &amp; Eetha clash</h3>
+                  <span>BOLLYWOOD &amp; MOVIES</span>
+                </Link>
+              </div>
+            </div>
+            <div className="trend-item">
+              <span className="trend-rank">02</span>
+              <div className="trend-text">
+                <Link
                   href="/eetha-movie-review-shraddha-kapoor"
                   style={{ color: "inherit" }}
                 >
@@ -1699,7 +1725,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">02</span>
+              <span className="trend-rank">03</span>
               <div className="trend-text">
                 <Link
                   href="/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding"
@@ -1711,7 +1737,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">03</span>
+              <span className="trend-rank">04</span>
               <div className="trend-text">
                 <Link
                   href="/kabhi-khushi-kabhie-gham-re-release-date"
@@ -1723,7 +1749,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">04</span>
+              <span className="trend-rank">05</span>
               <div className="trend-text">
                 <Link
                   href="/tedhi-hain-par-meri-hain-shooting-wrap"
@@ -1735,7 +1761,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">05</span>
+              <span className="trend-rank">06</span>
               <div className="trend-text">
                 <Link
                   href="/panchayat-season-5-review"
@@ -1747,7 +1773,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">06</span>
+              <span className="trend-rank">07</span>
               <div className="trend-text">
                 <Link
                   href="/yeh-prem-mol-liya-recovers-budget-non-theatrical-deals"
@@ -1759,7 +1785,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">07</span>
+              <span className="trend-rank">08</span>
               <div className="trend-text">
                 <Link
                   href="/the-vvaan-2-announced-ektaa-kapoor-chhath"
@@ -1771,7 +1797,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">08</span>
+              <span className="trend-rank">09</span>
               <div className="trend-text">
                 <Link
                   href="/raghu-ram-returns-roadies-rebirth-12-years"
@@ -1783,7 +1809,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">09</span>
+              <span className="trend-rank">10</span>
               <div className="trend-text">
                 <Link
                   href="/eisha-singh-unfollows-avinash-mishra"
@@ -1791,18 +1817,6 @@ export default function Home() {
                 >
                   <h3>Eisha Singh unfollows Avinash Mishra on Instagram: Are Avisha really over after viral “I love you” video?</h3>
                   <span>REALITY SHOWS</span>
-                </Link>
-              </div>
-            </div>
-            <div className="trend-item">
-              <span className="trend-rank">10</span>
-              <div className="trend-text">
-                <Link
-                  href="/diljit-dosanjh-indore-concert-song-ban-rahat-indori"
-                  style={{ color: "inherit" }}
-                >
-                  <h3>Diljit Dosanjh answers Indore song ban on stage with Rahat Indori couplet: “Kisi ke baap ka Hindustan thodi hai”</h3>
-                  <span>BOLLYWOOD &amp; CONCERTS</span>
                 </Link>
               </div>
             </div>

@@ -6,6 +6,10 @@ export const metadata: Metadata = {
   description:
     "Movies coverage from Buzz Originals — raw, unfiltered, built for the group chat. Box office numbers, trailer breakdowns, clashes and spoiler-free verdicts.",
   keywords: [
+    "Maatrubhumi review",
+    "Maatrubhumi vs Eetha",
+    "Salman Khan Chitrangda Singh",
+    "Battle of Galwan movie",
     "Eetha movie review",
     "Eetha Shraddha Kapoor",
     "Vithabai Narayangaonkar",
@@ -125,27 +129,27 @@ export const metadata: Metadata = {
     canonical: "/movies",
   },
   openGraph: {
-    title: "Eetha Review: Shraddha Kapoor's Film Divides Critics | Buzz Originals",
+    title: "Maatrubhumi Review: Cast, Plot, Budget & Release Details | Buzz Originals",
     description:
-      "Eetha review roundup: Shraddha Kapoor leads a Lavani drama, but critics are split. Read the story, music, cast, ratings and the family row here.",
+      "Salman Khan's Maatrubhumi is out in theatres. Read the cast, plot, budget, CBFC rating, early reactions and the box office clash with Eetha.",
     url: "https://www.buzzoriginals.com/movies",
     siteName: "Buzz Originals",
     images: [
       {
-        url: "/images/eetha-movie-review-shraddha-kapoor.jpg",
+        url: "/images/maatrubhumi-review-cast-plot-release-details.jpg",
         width: 1024,
         height: 576,
-        alt: "Eetha Movie Review — Shraddha Kapoor Leads Laxman Utekar's Lavani Drama",
+        alt: "Maatrubhumi Review — Salman Khan as Colonel Bikkumalla Santosh Babu",
       },
     ],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Eetha Review: Shraddha Kapoor's Film Divides Critics",
+    title: "Maatrubhumi Review: Cast, Plot, Budget & Release Details",
     description:
-      "Eetha review roundup: Shraddha Kapoor leads a Lavani drama, but critics are split. Read the story, music, cast, ratings and the family row here.",
-    images: ["/images/eetha-movie-review-shraddha-kapoor.jpg"],
+      "Salman Khan's Maatrubhumi is out in theatres. Read the cast, plot, budget, CBFC rating, early reactions and the box office clash with Eetha.",
+    images: ["/images/maatrubhumi-review-cast-plot-release-details.jpg"],
   },
 };
 
@@ -172,26 +176,26 @@ export default function MoviesPage() {
         {
           "@type": "ListItem",
           position: 1,
+          name: "Maatrubhumi Review: Cast, Plot, Budget, Release Details and Early Reactions",
+          url: "https://www.buzzoriginals.com/maatrubhumi-review-cast-plot-release-details",
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
           name: "Eetha Movie Review: Shraddha Kapoor Impresses, But Critics Say the Film Is Too Loud",
           url: "https://www.buzzoriginals.com/eetha-movie-review-shraddha-kapoor",
         },
         {
           "@type": "ListItem",
-          position: 2,
+          position: 3,
           name: "Kabhi Khushi Kabhie Gham Returns to Theatres on December 11 for Its 25th Anniversary",
           url: "https://www.buzzoriginals.com/kabhi-khushi-kabhie-gham-re-release-date",
         },
         {
           "@type": "ListItem",
-          position: 3,
+          position: 4,
           name: "Tedhi Hain Par Meri Hain: Jitendra Kumar and Mahvash Finish Shooting Their Romantic Comedy",
           url: "https://www.buzzoriginals.com/tedhi-hain-par-meri-hain-shooting-wrap",
-        },
-        {
-          "@type": "ListItem",
-          position: 4,
-          name: "Maatrubhumi Trailer Gets CBFC Nod: Release Date Update",
-          url: "https://www.buzzoriginals.com/maatrubhumi-trailer-release-date-salman-khan",
         },
         {
           "@type": "ListItem",
