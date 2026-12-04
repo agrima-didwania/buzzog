@@ -6,6 +6,10 @@ export const metadata: Metadata = {
   description:
     "Bollywood coverage from Buzz Originals — raw, unfiltered, built for the group chat. Red carpets, rumours, airport looks and exclusives.",
   keywords: [
+    "Eetha movie review",
+    "Eetha Shraddha Kapoor",
+    "Vithabai Narayangaonkar",
+    "Eetha vs Maatrubhumi",
     "Shah Rukh Khan Rinku Singh wedding",
     "Shah Rukh Khan Gauri Khan Lucknow",
     "Rinku Singh Priya Saroj wedding",
@@ -621,27 +625,27 @@ export const metadata: Metadata = {
     canonical: "/bollywood",
   },
   openGraph: {
-    title: "SRK and Gauri Khan Reach Lucknow for Rinku Singh's Wedding | Buzz Originals",
+    title: "Eetha Review: Shraddha Kapoor's Film Divides Critics | Buzz Originals",
     description:
-      "Shah Rukh Khan and Gauri Khan landed in Lucknow for Rinku Singh and Priya Saroj's wedding. Read the IPL promise, guest list and more.",
+      "Eetha review roundup: Shraddha Kapoor leads a Lavani drama, but critics are split. Read the story, music, cast, ratings and the family row here.",
     url: "https://www.buzzoriginals.com/bollywood",
     siteName: "Buzz Originals",
     images: [
       {
-        url: "/images/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding.jpg",
+        url: "/images/eetha-movie-review-shraddha-kapoor.jpg",
         width: 1024,
         height: 576,
-        alt: "SRK and Gauri Khan Reach Lucknow for Rinku Singh and Priya Saroj's Wedding",
+        alt: "Eetha Movie Review — Shraddha Kapoor Leads Laxman Utekar's Lavani Drama",
       },
     ],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "SRK and Gauri Khan Reach Lucknow for Rinku Singh's Wedding",
+    title: "Eetha Review: Shraddha Kapoor's Film Divides Critics",
     description:
-      "Shah Rukh Khan and Gauri Khan landed in Lucknow for Rinku Singh and Priya Saroj's wedding. Read the IPL promise, guest list and more.",
-    images: ["/images/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding.jpg"],
+      "Eetha review roundup: Shraddha Kapoor leads a Lavani drama, but critics are split. Read the story, music, cast, ratings and the family row here.",
+    images: ["/images/eetha-movie-review-shraddha-kapoor.jpg"],
   },
 };
 
@@ -668,26 +672,26 @@ export default function BollywoodPage() {
         {
           "@type": "ListItem",
           position: 1,
+          name: "Eetha Movie Review: Shraddha Kapoor Impresses, But Critics Say the Film Is Too Loud",
+          url: "https://www.buzzoriginals.com/eetha-movie-review-shraddha-kapoor",
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
           name: "Shah Rukh Khan and Gauri Khan Reach Lucknow to Bless Rinku Singh and Priya Saroj",
           url: "https://www.buzzoriginals.com/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding",
         },
         {
           "@type": "ListItem",
-          position: 2,
+          position: 3,
           name: "Kabhi Khushi Kabhie Gham Returns to Theatres on December 11 for Its 25th Anniversary",
           url: "https://www.buzzoriginals.com/kabhi-khushi-kabhie-gham-re-release-date",
         },
         {
           "@type": "ListItem",
-          position: 3,
+          position: 4,
           name: "Tedhi Hain Par Meri Hain: Jitendra Kumar and Mahvash Finish Shooting Their Romantic Comedy",
           url: "https://www.buzzoriginals.com/tedhi-hain-par-meri-hain-shooting-wrap",
-        },
-        {
-          "@type": "ListItem",
-          position: 4,
-          name: "Yeh Prem Mol Liya Earns Back Its Full Budget Before Release: Here's How",
-          url: "https://www.buzzoriginals.com/yeh-prem-mol-liya-recovers-budget-non-theatrical-deals",
         },
         {
           "@type": "ListItem",

@@ -6,6 +6,10 @@ export const metadata: Metadata = {
   description:
     "Movies coverage from Buzz Originals — raw, unfiltered, built for the group chat. Box office numbers, trailer breakdowns, clashes and spoiler-free verdicts.",
   keywords: [
+    "Eetha movie review",
+    "Eetha Shraddha Kapoor",
+    "Vithabai Narayangaonkar",
+    "Eetha vs Maatrubhumi",
     "Kabhi Khushi Kabhie Gham re-release",
     "K3G re-release date",
     "K3G 25th anniversary",
@@ -121,27 +125,27 @@ export const metadata: Metadata = {
     canonical: "/movies",
   },
   openGraph: {
-    title: "K3G Re-Release on December 11: Kabhi Khushi Kabhie Gham | Buzz Originals",
+    title: "Eetha Review: Shraddha Kapoor's Film Divides Critics | Buzz Originals",
     description:
-      "Kabhi Khushi Kabhie Gham is back in theatres on December 11 for its 25th anniversary. Check the cast, Karan Johar's message and what we know so far.",
+      "Eetha review roundup: Shraddha Kapoor leads a Lavani drama, but critics are split. Read the story, music, cast, ratings and the family row here.",
     url: "https://www.buzzoriginals.com/movies",
     siteName: "Buzz Originals",
     images: [
       {
-        url: "/images/kabhi-khushi-kabhie-gham-re-release-date.jpg",
+        url: "/images/eetha-movie-review-shraddha-kapoor.jpg",
         width: 1024,
         height: 576,
-        alt: "K3G Re-Release on December 11 — Kabhi Khushi Kabhie Gham 25th Anniversary",
+        alt: "Eetha Movie Review — Shraddha Kapoor Leads Laxman Utekar's Lavani Drama",
       },
     ],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "K3G Re-Release on December 11: Kabhi Khushi Kabhie Gham",
+    title: "Eetha Review: Shraddha Kapoor's Film Divides Critics",
     description:
-      "Kabhi Khushi Kabhie Gham is back in theatres on December 11 for its 25th anniversary. Check the cast, Karan Johar's message and what we know so far.",
-    images: ["/images/kabhi-khushi-kabhie-gham-re-release-date.jpg"],
+      "Eetha review roundup: Shraddha Kapoor leads a Lavani drama, but critics are split. Read the story, music, cast, ratings and the family row here.",
+    images: ["/images/eetha-movie-review-shraddha-kapoor.jpg"],
   },
 };
 
@@ -168,26 +172,26 @@ export default function MoviesPage() {
         {
           "@type": "ListItem",
           position: 1,
+          name: "Eetha Movie Review: Shraddha Kapoor Impresses, But Critics Say the Film Is Too Loud",
+          url: "https://www.buzzoriginals.com/eetha-movie-review-shraddha-kapoor",
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
           name: "Kabhi Khushi Kabhie Gham Returns to Theatres on December 11 for Its 25th Anniversary",
           url: "https://www.buzzoriginals.com/kabhi-khushi-kabhie-gham-re-release-date",
         },
         {
           "@type": "ListItem",
-          position: 2,
+          position: 3,
           name: "Tedhi Hain Par Meri Hain: Jitendra Kumar and Mahvash Finish Shooting Their Romantic Comedy",
           url: "https://www.buzzoriginals.com/tedhi-hain-par-meri-hain-shooting-wrap",
         },
         {
           "@type": "ListItem",
-          position: 3,
+          position: 4,
           name: "Maatrubhumi Trailer Gets CBFC Nod: Release Date Update",
           url: "https://www.buzzoriginals.com/maatrubhumi-trailer-release-date-salman-khan",
-        },
-        {
-          "@type": "ListItem",
-          position: 4,
-          name: "Sai Pallavi Sita Fight Scene in Ramayana Sparks Debate",
-          url: "https://www.buzzoriginals.com/sai-pallavi-sita-fight-scene-ramayana-controversy",
         },
         {
           "@type": "ListItem",

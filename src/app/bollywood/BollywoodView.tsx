@@ -20,6 +20,16 @@ interface BollywoodArticle {
 
 const bollywoodArticles: BollywoodArticle[] = [
   {
+    id: "eetha-movie-review-shraddha-kapoor",
+    category: "Movie Review",
+    title: "Eetha Movie Review: Shraddha Kapoor Impresses, But Critics Say the Film Is Too Loud",
+    badge: "⚡ Movie Review",
+    badgeType: "lime",
+    image: "/images/eetha-movie-review-shraddha-kapoor.jpg",
+    href: "/eetha-movie-review-shraddha-kapoor",
+    readOrTime: "4 MIN READ",
+  },
+  {
     id: "shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding",
     category: "Bollywood & News",
     title: "Shah Rukh Khan and Gauri Khan Reach Lucknow to Bless Rinku Singh and Priya Saroj",
@@ -826,16 +836,16 @@ export default function BollywoodView() {
 
         {/* Lead Section: Latest Bollywood Published Article (Cover Story) + The Last 2-3 Blogs Uploaded Before It */}
         <section className="lead">
-          {/* Cover Story: Latest Published Bollywood Story (SRK & Gauri Khan in Lucknow for Rinku Singh Wedding) */}
+          {/* Cover Story: Latest Published Bollywood Story (Eetha Movie Review) */}
           <Link
-            href="/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding"
+            href="/eetha-movie-review-shraddha-kapoor"
             className="feature-card group block"
-            aria-label="Read full cover story: Shah Rukh Khan and Gauri Khan Reach Lucknow to Bless Rinku Singh and Priya Saroj"
+            aria-label="Read full cover story: Eetha Movie Review: Shraddha Kapoor Impresses, But Critics Say the Film Is Too Loud"
           >
             <div className="feature-media relative overflow-hidden">
               <Image
-                src="/images/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding.jpg"
-                alt="SRK and Gauri Khan Reach Lucknow for Rinku Singh and Priya Saroj's Wedding"
+                src="/images/eetha-movie-review-shraddha-kapoor.jpg"
+                alt="Eetha Movie Review — Shraddha Kapoor Leads Laxman Utekar's Lavani Drama"
                 fill
                 priority
                 className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
@@ -843,20 +853,20 @@ export default function BollywoodView() {
               />
               <div className="noise" />
               <span className="badge lime feature-tag z-10">
-                ⚡ LUCKNOW ARRIVAL
+                ⚡ MOVIE REVIEW
               </span>
             </div>
             <div className="feature-body">
               <h2 className="disp text-white group-hover:text-[var(--lime)] transition-colors">
-                Shah Rukh Khan and Gauri Khan Reach Lucknow to Bless Rinku Singh and Priya Saroj
+                Eetha Movie Review: Shraddha Kapoor Impresses, But Critics Say the Film Is Too Loud
               </h2>
               <p>
-                Shah Rukh Khan and Gauri Khan landed in Lucknow for Rinku Singh and Priya Saroj&apos;s wedding. Read the IPL promise, guest list and more.
+                Eetha review roundup: Shraddha Kapoor leads a Lavani drama, but critics are split. Read the story, music, cast, ratings and the family row here.
               </p>
               <div className="meta-row mt-3">
-                <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; NEWS</span>
+                <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; MOVIE REVIEW</span>
                 <span className="dot-sep">◆</span>
-                <span>3 MIN READ</span>
+                <span>4 MIN READ</span>
                 <span className="dot-sep">◆</span>
                 <span className="text-[var(--lime)] font-bold">JUST IN</span>
               </div>
@@ -865,7 +875,34 @@ export default function BollywoodView() {
 
           {/* Right Stack: The last 2-3 blogs uploaded before the latest one */}
           <div className="stack">
-            {/* Card 1: K3G 25th Anniversary Re-Release */}
+            {/* Card 1: SRK & Gauri Khan in Lucknow for Rinku Singh Wedding */}
+            <Link
+              href="/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding"
+              className="card m1 group block"
+            >
+              <div className="card-media relative overflow-hidden">
+                <Image
+                  src="/images/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding.jpg"
+                  alt="SRK and Gauri Khan Reach Lucknow for Rinku Singh and Priya Saroj's Wedding"
+                  fill
+                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                  sizes="(max-width: 980px) 100vw, 35vw"
+                />
+                <span className="badge lime z-10 relative">⚡ LUCKNOW ARRIVAL</span>
+              </div>
+              <div className="card-body">
+                <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
+                  Shah Rukh Khan and Gauri Khan Reach Lucknow to Bless Rinku Singh and Priya Saroj
+                </h3>
+                <div className="meta-row mt-2">
+                  <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; NEWS</span>
+                  <span className="dot-sep">◆</span>
+                  <span>3 MIN READ</span>
+                </div>
+              </div>
+            </Link>
+
+            {/* Card 2: K3G 25th Anniversary Re-Release */}
             <Link
               href="/kabhi-khushi-kabhie-gham-re-release-date"
               className="card m1 group block"
@@ -892,7 +929,7 @@ export default function BollywoodView() {
               </div>
             </Link>
 
-            {/* Card 2: Tedhi Hain Par Meri Hain Shoot Wrap */}
+            {/* Card 3: Tedhi Hain Par Meri Hain Shoot Wrap */}
             <Link
               href="/tedhi-hain-par-meri-hain-shooting-wrap"
               className="card m1 group block"
@@ -915,33 +952,6 @@ export default function BollywoodView() {
                   <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; MOVIES</span>
                   <span className="dot-sep">◆</span>
                   <span>3 MIN READ</span>
-                </div>
-              </div>
-            </Link>
-
-            {/* Card 3: Yeh Prem Mol Liya Budget Recovery */}
-            <Link
-              href="/yeh-prem-mol-liya-recovers-budget-non-theatrical-deals"
-              className="card m1 group block"
-            >
-              <div className="card-media relative overflow-hidden">
-                <Image
-                  src="/images/yeh-prem-mol-liya-recovers-budget-non-theatrical-deals.jpg"
-                  alt="Yeh Prem Mol Liya Recovers ₹61 Cr Budget Before Release — Ayushmann Khurrana and Sharvari Wagh"
-                  fill
-                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
-                  sizes="(max-width: 980px) 100vw, 35vw"
-                />
-                <span className="badge lime z-10 relative">⚡ 115% BUDGET RECOVERED</span>
-              </div>
-              <div className="card-body">
-                <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
-                  Yeh Prem Mol Liya Earns Back Its Full Budget Before Release: Here&apos;s How
-                </h3>
-                <div className="meta-row mt-2">
-                  <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; BOX OFFICE</span>
-                  <span className="dot-sep">◆</span>
-                  <span>4 MIN READ</span>
                 </div>
               </div>
             </Link>

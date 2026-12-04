@@ -20,6 +20,16 @@ interface MovieArticle {
 
 const movieArticles: MovieArticle[] = [
   {
+    id: "eetha-movie-review-shraddha-kapoor",
+    category: "Movie Review",
+    title: "Eetha Movie Review: Shraddha Kapoor Impresses, But Critics Say the Film Is Too Loud",
+    badge: "⚡ Movie Review",
+    badgeType: "lime",
+    image: "/images/eetha-movie-review-shraddha-kapoor.jpg",
+    href: "/eetha-movie-review-shraddha-kapoor",
+    readOrTime: "4 MIN READ",
+  },
+  {
     id: "kabhi-khushi-kabhie-gham-re-release-date",
     category: "Bollywood & Classics",
     title: "Kabhi Khushi Kabhie Gham Returns to Theatres on December 11 for Its 25th Anniversary",
@@ -256,16 +266,16 @@ export default function MoviesView() {
 
         {/* Lead Section: Latest Movie Published Article (Cover Story) + The Last 2 Blogs Uploaded Before It */}
         <section className="lead">
-          {/* Featured Card: K3G 25th Anniversary Re-Release */}
+          {/* Featured Card: Eetha Movie Review */}
           <Link
-            href="/kabhi-khushi-kabhie-gham-re-release-date"
+            href="/eetha-movie-review-shraddha-kapoor"
             className="feature-card group block"
-            aria-label="Read full article: Kabhi Khushi Kabhie Gham Returns to Theatres on December 11 for Its 25th Anniversary"
+            aria-label="Read full article: Eetha Movie Review: Shraddha Kapoor Impresses, But Critics Say the Film Is Too Loud"
           >
             <div className="feature-media relative overflow-hidden">
               <Image
-                src="/images/kabhi-khushi-kabhie-gham-re-release-date.jpg"
-                alt="K3G Re-Release on December 11 — Kabhi Khushi Kabhie Gham 25th Anniversary"
+                src="/images/eetha-movie-review-shraddha-kapoor.jpg"
+                alt="Eetha Movie Review — Shraddha Kapoor Leads Laxman Utekar's Lavani Drama"
                 fill
                 priority
                 className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
@@ -273,29 +283,56 @@ export default function MoviesView() {
               />
               <div className="noise" />
               <span className="badge lime feature-tag z-10">
-                ⚡ Re-Release: Dec 11
+                ⚡ Movie Review
               </span>
             </div>
             <div className="feature-body">
               <h2 className="disp text-white group-hover:text-[var(--lime)] transition-colors">
-                Kabhi Khushi Kabhie Gham Returns to Theatres on December 11 for Its 25th Anniversary
+                Eetha Movie Review: Shraddha Kapoor Impresses, But Critics Say the Film Is Too Loud
               </h2>
               <p>
-                Kabhi Khushi Kabhie Gham is back in theatres on December 11 for its 25th anniversary. Check the cast, Karan Johar&apos;s message and what we know so far.
+                Eetha review roundup: Shraddha Kapoor leads a Lavani drama, but critics are split. Read the story, music, cast, ratings and the family row here.
               </p>
               <div className="meta-row mt-3">
-                <span className="text-[var(--lime)] font-bold">BOLLYWOOD &amp; MOVIES</span>
+                <span className="text-[var(--lime)] font-bold">BOLLYWOOD &amp; MOVIE REVIEW</span>
                 <span className="dot-sep">·</span>
-                <span>3 MIN READ</span>
+                <span>4 MIN READ</span>
                 <span className="dot-sep">·</span>
-                <span className="text-[var(--magenta)] font-bold">25TH ANNIVERSARY</span>
+                <span className="text-[var(--magenta)] font-bold">CRITICS SPLIT</span>
               </div>
             </div>
           </Link>
 
           {/* Right Stack: The last movie blogs uploaded before this one */}
           <div className="stack">
-            {/* Card 1: Tedhi Hain Par Meri Hain Shoot Wrap */}
+            {/* Card 1: K3G 25th Anniversary Re-Release */}
+            <Link
+              href="/kabhi-khushi-kabhie-gham-re-release-date"
+              className="card m1 group block"
+            >
+              <div className="card-media relative overflow-hidden">
+                <Image
+                  src="/images/kabhi-khushi-kabhie-gham-re-release-date.jpg"
+                  alt="K3G Re-Release on December 11 — Kabhi Khushi Kabhie Gham 25th Anniversary"
+                  fill
+                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                  sizes="(max-width: 980px) 100vw, 35vw"
+                />
+                <span className="badge lime z-10 relative">⚡ Re-Release: Dec 11</span>
+              </div>
+              <div className="card-body">
+                <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
+                  Kabhi Khushi Kabhie Gham Returns to Theatres on December 11 for Its 25th Anniversary
+                </h3>
+                <div className="meta-row mt-2">
+                  <span className="text-[var(--lime)] font-bold">BOLLYWOOD &amp; MOVIES</span>
+                  <span className="dot-sep">◆</span>
+                  <span>3 MIN READ</span>
+                </div>
+              </div>
+            </Link>
+
+            {/* Card 2: Tedhi Hain Par Meri Hain Shoot Wrap */}
             <Link
               href="/tedhi-hain-par-meri-hain-shooting-wrap"
               className="card m1 group block"
@@ -322,7 +359,7 @@ export default function MoviesView() {
               </div>
             </Link>
 
-            {/* Card 2: Maatrubhumi Trailer Cleared by CBFC */}
+            {/* Card 3: Maatrubhumi Trailer Cleared by CBFC */}
             <Link
               href="/maatrubhumi-trailer-release-date-salman-khan"
               className="card m1 group block"
@@ -349,7 +386,7 @@ export default function MoviesView() {
               </div>
             </Link>
 
-            {/* Card 3: Sai Pallavi Sita Fight Scene in Ramayana */}
+            {/* Card 4: Sai Pallavi Sita Fight Scene in Ramayana */}
             <Link
               href="/sai-pallavi-sita-fight-scene-ramayana-controversy"
               className="card m1 group block"
@@ -372,33 +409,6 @@ export default function MoviesView() {
                   <span className="text-[var(--lime)] font-bold">MOVIES &amp; RAMAYANA</span>
                   <span className="dot-sep">◆</span>
                   <span>4 MIN READ</span>
-                </div>
-              </div>
-            </Link>
-
-            {/* Card 4: Robert Downey Jr. and Pedro Pascal */}
-            <Link
-              href="/robert-downey-jr-pedro-pascal-halloween-costume-swap"
-              className="card m1 group block"
-            >
-              <div className="card-media relative overflow-hidden">
-                <Image
-                  src="/images/robert-downey-jr-pedro-pascal-halloween-costume-swap.jpg"
-                  alt="Robert Downey Jr. and Pedro Pascal Swap Marvel Costumes for Halloween"
-                  fill
-                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
-                  sizes="(max-width: 980px) 100vw, 35vw"
-                />
-                <span className="badge lime z-10 relative">🎃 Marvel Swap</span>
-              </div>
-              <div className="card-body">
-                <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
-                  Robert Downey Jr. and Pedro Pascal Swap Marvel Roles for Halloween
-                </h3>
-                <div className="meta-row mt-2">
-                  <span className="text-[var(--lime)] font-bold">MOVIES &amp; MARVEL</span>
-                  <span className="dot-sep">◆</span>
-                  <span>3 MIN READ</span>
                 </div>
               </div>
             </Link>

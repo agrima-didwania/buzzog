@@ -185,6 +185,20 @@ export default function Home() {
 
   const editorialArticles: EditorialArticle[] = [
     {
+      id: "eetha-movie-review-shraddha-kapoor",
+      anchorId: "eetha-movie-review-story",
+      href: "/eetha-movie-review-shraddha-kapoor",
+      title: "Eetha Movie Review: Shraddha Kapoor Impresses, But Critics Say the Film Is Too Loud",
+      excerpt: "Eetha review roundup: Shraddha Kapoor leads a Lavani drama, but critics are split. Read the story, music, cast, ratings and the family row here.",
+      category: "Bollywood",
+      secondaryCategory: "Latest",
+      displayCategory: "BOLLYWOOD & MOVIES",
+      badge: "Movie Review",
+      badgeType: "lime",
+      readTime: "4 MIN READ",
+      image: "/images/eetha-movie-review-shraddha-kapoor.jpg",
+    },
+    {
       id: "shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding",
       anchorId: "srk-gauri-rinku-wedding-story",
       href: "/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding",
@@ -1589,15 +1603,15 @@ export default function Home() {
         <section className="hero" id="featured">
           {/* 1. Main Featured Story (Commanding Top Story Presentation) */}
           <Link
-            href="/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding"
+            href="/eetha-movie-review-shraddha-kapoor"
             className="feature-card flex flex-col transition-all hover:border-[var(--lime)] focus-visible:ring-2 focus-visible:ring-[var(--lime)] group"
             style={{ textDecoration: "none", color: "inherit" }}
-            aria-label="Read full article: Shah Rukh Khan and Gauri Khan Reach Lucknow to Bless Rinku Singh and Priya Saroj"
+            aria-label="Read full article: Eetha Movie Review: Shraddha Kapoor Impresses, But Critics Say the Film Is Too Loud"
           >
             <div className="feature-media" style={{ overflow: "hidden", position: "relative" }}>
               <Image
-                src="/images/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding.jpg"
-                alt="SRK and Gauri Khan Reach Lucknow for Rinku Singh and Priya Saroj's Wedding"
+                src="/images/eetha-movie-review-shraddha-kapoor.jpg"
+                alt="Eetha Movie Review — Shraddha Kapoor Leads Laxman Utekar's Lavani Drama"
                 fill
                 priority
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 60vw, 750px"
@@ -1606,46 +1620,46 @@ export default function Home() {
               />
               <div className="noise" style={{ pointerEvents: "none" }}></div>
               <div className="feature-tag flex items-center gap-2">
-                <span className="badge lime">⚡ LUCKNOW ARRIVAL</span>
-                <span className="badge pink">Rinku Singh Wedding</span>
-                <span className="badge">Shah Rukh Khan</span>
-                <span className="badge">KKR</span>
+                <span className="badge lime">⚡ MOVIE REVIEW</span>
+                <span className="badge pink">Critics Split</span>
+                <span className="badge">Shraddha Kapoor</span>
+                <span className="badge">In Cinemas Now</span>
               </div>
             </div>
             <div className="feature-body">
               <div className="flex items-center gap-2 mb-2 font-mono text-xs text-[var(--lime)] font-bold tracking-wider uppercase">
-                <span>★ TOP STORY · BOLLYWOOD &amp; NEWS</span>
+                <span>★ TOP STORY · BOLLYWOOD &amp; MOVIE REVIEW</span>
               </div>
               <h1 className="disp" style={{ color: "#fff" }}>
-                Shah Rukh Khan and Gauri Khan Reach Lucknow to Bless Rinku Singh and Priya Saroj
+                Eetha Movie Review: Shraddha Kapoor Impresses, But Critics Say the Film Is Too Loud
               </h1>
               <p>
-                Shah Rukh Khan and Gauri Khan landed in Lucknow for Rinku Singh and Priya Saroj&apos;s wedding. Read the IPL promise, guest list and more.
+                Eetha review roundup: Shraddha Kapoor leads a Lavani drama, but critics are split. Read the story, music, cast, ratings and the family row here.
               </p>
 
               {/* Editorial Highlights Box */}
               <div className="feature-highlights">
                 <div className="feature-highlights-header">
                   <span className="w-2 h-2 rounded-full bg-[var(--lime)] animate-pulse inline-block"></span>
-                  <span>Inside SRK&apos;s Lucknow Visit — 2023 IPL Dance Promise, Venue &amp; VVIP Guest List</span>
+                  <span>Inside Eetha Review — Critics Split, Ajay-Atul Music &amp; Vithabai Family Legal Row</span>
                 </div>
                 <ul className="feature-highlights-list">
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">Promise Kept From IPL 2023:</strong> Nearly three years after Rinku&apos;s five sixes and SRK&apos;s &ldquo;I will dance in your wedding&rdquo; call, the superstar arrived in Lucknow.
+                      <strong className="text-white font-medium">Divided Early Reviews:</strong> Prokerala gave it 4.5 stars and Koimoi praised the music and colours, while The Hollywood Reporter India called it loud and shallow.
                     </span>
                   </li>
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">Wedding Date &amp; Venue:</strong> Rinku Singh and SP MP Priya Saroj tie the knot on December 4, 2026, at a Ramada hotel on the Lucknow-Kanpur Road.
+                      <strong className="text-white font-medium">Shraddha &amp; Ajay-Atul Shine:</strong> Reviewers highlight Kapoor&apos;s Lavani effort after Stree 2 alongside Ajay-Atul&apos;s score and Shreya Ghoshal&apos;s vocals.
                     </span>
                   </li>
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">Star-Studded Guest List:</strong> Around 2,000 guests from politics, cricket, and Bollywood—including PM Modi, Rahul Gandhi, Yogi Adityanath, and Gautam Gambhir—were invited.
+                      <strong className="text-white font-medium">Release Controversy &amp; Clash:</strong> Vithabai Narayangaonkar&apos;s family approached the I&amp;B Ministry over Sindoor Se as Eetha clashes with Maatrubhumi.
                     </span>
                   </li>
                 </ul>
@@ -1653,14 +1667,14 @@ export default function Home() {
 
               <div className="meta-row mt-auto pt-3 border-t border-white/[0.06] flex items-center justify-between">
                 <div className="flex items-center gap-3">
-                  <span>BOLLYWOOD &amp; NEWS</span>
+                  <span>BOLLYWOOD &amp; MOVIES</span>
                   <span className="dot-sep">◆</span>
-                  <span>3 MIN READ</span>
+                  <span>4 MIN READ</span>
                   <span className="dot-sep">◆</span>
                   <span style={{ color: "var(--lime)" }}>TOP STORY</span>
                 </div>
                 <span className="text-xs font-mono font-bold text-[var(--lime)] hidden sm:inline-flex items-center gap-1 group-hover:translate-x-1 transition-transform">
-                  Read Full Story →
+                  Read Full Review →
                 </span>
               </div>
             </div>
@@ -1676,6 +1690,18 @@ export default function Home() {
               <span className="trend-rank">01</span>
               <div className="trend-text">
                 <Link
+                  href="/eetha-movie-review-shraddha-kapoor"
+                  style={{ color: "inherit" }}
+                >
+                  <h3>Eetha Review: Shraddha Kapoor&apos;s Lavani drama divides critics (up to 4.5★), family legal row &amp; Maatrubhumi clash</h3>
+                  <span>BOLLYWOOD &amp; MOVIES</span>
+                </Link>
+              </div>
+            </div>
+            <div className="trend-item">
+              <span className="trend-rank">02</span>
+              <div className="trend-text">
+                <Link
                   href="/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding"
                   style={{ color: "inherit" }}
                 >
@@ -1685,7 +1711,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">02</span>
+              <span className="trend-rank">03</span>
               <div className="trend-text">
                 <Link
                   href="/kabhi-khushi-kabhie-gham-re-release-date"
@@ -1697,7 +1723,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">03</span>
+              <span className="trend-rank">04</span>
               <div className="trend-text">
                 <Link
                   href="/tedhi-hain-par-meri-hain-shooting-wrap"
@@ -1709,7 +1735,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">04</span>
+              <span className="trend-rank">05</span>
               <div className="trend-text">
                 <Link
                   href="/panchayat-season-5-review"
@@ -1721,7 +1747,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">05</span>
+              <span className="trend-rank">06</span>
               <div className="trend-text">
                 <Link
                   href="/yeh-prem-mol-liya-recovers-budget-non-theatrical-deals"
@@ -1733,7 +1759,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">06</span>
+              <span className="trend-rank">07</span>
               <div className="trend-text">
                 <Link
                   href="/the-vvaan-2-announced-ektaa-kapoor-chhath"
@@ -1745,7 +1771,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">07</span>
+              <span className="trend-rank">08</span>
               <div className="trend-text">
                 <Link
                   href="/raghu-ram-returns-roadies-rebirth-12-years"
@@ -1757,7 +1783,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">08</span>
+              <span className="trend-rank">09</span>
               <div className="trend-text">
                 <Link
                   href="/eisha-singh-unfollows-avinash-mishra"
@@ -1769,7 +1795,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">09</span>
+              <span className="trend-rank">10</span>
               <div className="trend-text">
                 <Link
                   href="/diljit-dosanjh-indore-concert-song-ban-rahat-indori"
@@ -1777,18 +1803,6 @@ export default function Home() {
                 >
                   <h3>Diljit Dosanjh answers Indore song ban on stage with Rahat Indori couplet: “Kisi ke baap ka Hindustan thodi hai”</h3>
                   <span>BOLLYWOOD &amp; CONCERTS</span>
-                </Link>
-              </div>
-            </div>
-            <div className="trend-item">
-              <span className="trend-rank">10</span>
-              <div className="trend-text">
-                <Link
-                  href="/yogesh-rawat-justin-dcruz-roadies-rebirth-pi"
-                  style={{ color: "inherit" }}
-                >
-                  <h3>Yogesh Rawat takes a dig at Justin D’Cruz after Roadies Rebirth PI round: “Baaki jalte raho” &amp; broadcast cat emoji clue</h3>
-                  <span>REALITY SHOWS</span>
                 </Link>
               </div>
             </div>
