@@ -185,6 +185,20 @@ export default function Home() {
 
   const editorialArticles: EditorialArticle[] = [
     {
+      id: "shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding",
+      anchorId: "srk-gauri-rinku-wedding-story",
+      href: "/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding",
+      title: "Shah Rukh Khan and Gauri Khan Reach Lucknow to Bless Rinku Singh and Priya Saroj",
+      excerpt: "Shah Rukh Khan and Gauri Khan landed in Lucknow for Rinku Singh and Priya Saroj's wedding. Read the IPL promise, guest list and more.",
+      category: "Bollywood",
+      secondaryCategory: "News",
+      displayCategory: "BOLLYWOOD & NEWS",
+      badge: "Lucknow Arrival",
+      badgeType: "lime",
+      readTime: "3 MIN READ",
+      image: "/images/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding.jpg",
+    },
+    {
       id: "kabhi-khushi-kabhie-gham-re-release-date",
       anchorId: "k3g-re-release-story",
       href: "/kabhi-khushi-kabhie-gham-re-release-date",
@@ -1575,15 +1589,15 @@ export default function Home() {
         <section className="hero" id="featured">
           {/* 1. Main Featured Story (Commanding Top Story Presentation) */}
           <Link
-            href="/kabhi-khushi-kabhie-gham-re-release-date"
+            href="/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding"
             className="feature-card flex flex-col transition-all hover:border-[var(--lime)] focus-visible:ring-2 focus-visible:ring-[var(--lime)] group"
             style={{ textDecoration: "none", color: "inherit" }}
-            aria-label="Read full article: Kabhi Khushi Kabhie Gham Returns to Theatres on December 11 for Its 25th Anniversary"
+            aria-label="Read full article: Shah Rukh Khan and Gauri Khan Reach Lucknow to Bless Rinku Singh and Priya Saroj"
           >
             <div className="feature-media" style={{ overflow: "hidden", position: "relative" }}>
               <Image
-                src="/images/kabhi-khushi-kabhie-gham-re-release-date.jpg"
-                alt="K3G Re-Release on December 11 — Kabhi Khushi Kabhie Gham 25th Anniversary"
+                src="/images/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding.jpg"
+                alt="SRK and Gauri Khan Reach Lucknow for Rinku Singh and Priya Saroj's Wedding"
                 fill
                 priority
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 60vw, 750px"
@@ -1592,46 +1606,46 @@ export default function Home() {
               />
               <div className="noise" style={{ pointerEvents: "none" }}></div>
               <div className="feature-tag flex items-center gap-2">
-                <span className="badge lime">⚡ RE-RELEASE: DEC 11</span>
-                <span className="badge pink">25th Anniversary</span>
-                <span className="badge">K3G</span>
-                <span className="badge">Karan Johar</span>
+                <span className="badge lime">⚡ LUCKNOW ARRIVAL</span>
+                <span className="badge pink">Rinku Singh Wedding</span>
+                <span className="badge">Shah Rukh Khan</span>
+                <span className="badge">KKR</span>
               </div>
             </div>
             <div className="feature-body">
               <div className="flex items-center gap-2 mb-2 font-mono text-xs text-[var(--lime)] font-bold tracking-wider uppercase">
-                <span>★ TOP STORY · BOLLYWOOD &amp; MOVIES</span>
+                <span>★ TOP STORY · BOLLYWOOD &amp; NEWS</span>
               </div>
               <h1 className="disp" style={{ color: "#fff" }}>
-                Kabhi Khushi Kabhie Gham Returns to Theatres on December 11 for Its 25th Anniversary
+                Shah Rukh Khan and Gauri Khan Reach Lucknow to Bless Rinku Singh and Priya Saroj
               </h1>
               <p>
-                Kabhi Khushi Kabhie Gham is back in theatres on December 11 for its 25th anniversary. Check the cast, Karan Johar&apos;s message and what we know so far.
+                Shah Rukh Khan and Gauri Khan landed in Lucknow for Rinku Singh and Priya Saroj&apos;s wedding. Read the IPL promise, guest list and more.
               </p>
 
               {/* Editorial Highlights Box */}
               <div className="feature-highlights">
                 <div className="feature-highlights-header">
                   <span className="w-2 h-2 rounded-full bg-[var(--lime)] animate-pulse inline-block"></span>
-                  <span>Inside K3G&apos;s 25th Anniversary — Dec 11 Return, Karan Johar&apos;s Note &amp; Cast Reunion</span>
+                  <span>Inside SRK&apos;s Lucknow Visit — 2023 IPL Dance Promise, Venue &amp; VVIP Guest List</span>
                 </div>
                 <ul className="feature-highlights-list">
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">Theatrical Return on Dec 11:</strong> Dharma Productions confirmed the Friday re-release 25 years after the classic first arrived in December 2001.
+                      <strong className="text-white font-medium">Promise Kept From IPL 2023:</strong> Nearly three years after Rinku&apos;s five sixes and SRK&apos;s &ldquo;I will dance in your wedding&rdquo; call, the superstar arrived in Lucknow.
                     </span>
                   </li>
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">Iconic Ensemble Cast:</strong> Revisit Amitabh Bachchan, Jaya Bachchan, Shah Rukh Khan, Kajol, Hrithik Roshan, Kareena Kapoor Khan, and Rani Mukerji.
+                      <strong className="text-white font-medium">Wedding Date &amp; Venue:</strong> Rinku Singh and SP MP Priya Saroj tie the knot on December 4, 2026, at a Ramada hotel on the Lucknow-Kanpur Road.
                     </span>
                   </li>
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">Rohan &amp; Poo Reunion:</strong> Follows Hrithik and Kareena&apos;s November 2026 anniversary ad with Karan Johar while hopes for a sequel stay closed.
+                      <strong className="text-white font-medium">Star-Studded Guest List:</strong> Around 2,000 guests from politics, cricket, and Bollywood—including PM Modi, Rahul Gandhi, Yogi Adityanath, and Gautam Gambhir—were invited.
                     </span>
                   </li>
                 </ul>
@@ -1639,7 +1653,7 @@ export default function Home() {
 
               <div className="meta-row mt-auto pt-3 border-t border-white/[0.06] flex items-center justify-between">
                 <div className="flex items-center gap-3">
-                  <span>BOLLYWOOD &amp; MOVIES</span>
+                  <span>BOLLYWOOD &amp; NEWS</span>
                   <span className="dot-sep">◆</span>
                   <span>3 MIN READ</span>
                   <span className="dot-sep">◆</span>
@@ -1662,6 +1676,18 @@ export default function Home() {
               <span className="trend-rank">01</span>
               <div className="trend-text">
                 <Link
+                  href="/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding"
+                  style={{ color: "inherit" }}
+                >
+                  <h3>SRK &amp; Gauri Khan reach Lucknow for Rinku Singh &amp; Priya Saroj&apos;s wedding: 2023 IPL promise, venue &amp; guest list</h3>
+                  <span>BOLLYWOOD &amp; NEWS</span>
+                </Link>
+              </div>
+            </div>
+            <div className="trend-item">
+              <span className="trend-rank">02</span>
+              <div className="trend-text">
+                <Link
                   href="/kabhi-khushi-kabhie-gham-re-release-date"
                   style={{ color: "inherit" }}
                 >
@@ -1671,7 +1697,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">02</span>
+              <span className="trend-rank">03</span>
               <div className="trend-text">
                 <Link
                   href="/tedhi-hain-par-meri-hain-shooting-wrap"
@@ -1683,7 +1709,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">03</span>
+              <span className="trend-rank">04</span>
               <div className="trend-text">
                 <Link
                   href="/panchayat-season-5-review"
@@ -1695,7 +1721,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">04</span>
+              <span className="trend-rank">05</span>
               <div className="trend-text">
                 <Link
                   href="/yeh-prem-mol-liya-recovers-budget-non-theatrical-deals"
@@ -1707,7 +1733,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">05</span>
+              <span className="trend-rank">06</span>
               <div className="trend-text">
                 <Link
                   href="/the-vvaan-2-announced-ektaa-kapoor-chhath"
@@ -1719,7 +1745,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">06</span>
+              <span className="trend-rank">07</span>
               <div className="trend-text">
                 <Link
                   href="/raghu-ram-returns-roadies-rebirth-12-years"
@@ -1731,7 +1757,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">07</span>
+              <span className="trend-rank">08</span>
               <div className="trend-text">
                 <Link
                   href="/eisha-singh-unfollows-avinash-mishra"
@@ -1743,7 +1769,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">08</span>
+              <span className="trend-rank">09</span>
               <div className="trend-text">
                 <Link
                   href="/diljit-dosanjh-indore-concert-song-ban-rahat-indori"
@@ -1755,25 +1781,13 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">09</span>
+              <span className="trend-rank">10</span>
               <div className="trend-text">
                 <Link
                   href="/yogesh-rawat-justin-dcruz-roadies-rebirth-pi"
                   style={{ color: "inherit" }}
                 >
                   <h3>Yogesh Rawat takes a dig at Justin D’Cruz after Roadies Rebirth PI round: “Baaki jalte raho” &amp; broadcast cat emoji clue</h3>
-                  <span>REALITY SHOWS</span>
-                </Link>
-              </div>
-            </div>
-            <div className="trend-item">
-              <span className="trend-rank">10</span>
-              <div className="trend-text">
-                <Link
-                  href="/shilpa-shetty-host-pyaar-ka-pressure-cooker"
-                  style={{ color: "inherit" }}
-                >
-                  <h3>Shilpa Shetty to host Pyaar Ka Pressure Cooker on Colors: New relationship reality show &amp; Bigg Boss slot scoop</h3>
                   <span>REALITY SHOWS</span>
                 </Link>
               </div>

@@ -22,6 +22,18 @@ interface NewsArticle {
 // Only verified breaking entertainment news stories (fatwas, obituaries, police complaints, eviction rows, box-office shifts)
 const newsArticles: NewsArticle[] = [
   {
+    id: "shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding",
+    category: "Bollywood",
+    title: "Shah Rukh Khan and Gauri Khan Reach Lucknow to Bless Rinku Singh and Priya Saroj",
+    badge: "Lucknow Arrival",
+    badgeType: "lime",
+    image: "/images/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding.jpg",
+    href: "/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding",
+    readOrTime: "3 MIN READ",
+    excerpt:
+      "Shah Rukh Khan and Gauri Khan landed in Lucknow for Rinku Singh and Priya Saroj's wedding. Read the IPL promise, guest list and more.",
+  },
+  {
     id: "amitabh-bachchan-jalsa-property-dispute",
     category: "Bollywood",
     title: "Amitabh Bachchan’s Jalsa Property Dispute: What Is Going On?",

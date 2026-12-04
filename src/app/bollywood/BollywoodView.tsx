@@ -20,6 +20,16 @@ interface BollywoodArticle {
 
 const bollywoodArticles: BollywoodArticle[] = [
   {
+    id: "shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding",
+    category: "Bollywood & News",
+    title: "Shah Rukh Khan and Gauri Khan Reach Lucknow to Bless Rinku Singh and Priya Saroj",
+    badge: "⚡ Lucknow Arrival",
+    badgeType: "lime",
+    image: "/images/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding.jpg",
+    href: "/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding",
+    readOrTime: "3 MIN READ",
+  },
+  {
     id: "kabhi-khushi-kabhie-gham-re-release-date",
     category: "Bollywood & Movies",
     title: "Kabhi Khushi Kabhie Gham Returns to Theatres on December 11 for Its 25th Anniversary",
@@ -816,16 +826,16 @@ export default function BollywoodView() {
 
         {/* Lead Section: Latest Bollywood Published Article (Cover Story) + The Last 2-3 Blogs Uploaded Before It */}
         <section className="lead">
-          {/* Cover Story: Latest Published Bollywood Story (K3G 25th Anniversary Re-Release) */}
+          {/* Cover Story: Latest Published Bollywood Story (SRK & Gauri Khan in Lucknow for Rinku Singh Wedding) */}
           <Link
-            href="/kabhi-khushi-kabhie-gham-re-release-date"
+            href="/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding"
             className="feature-card group block"
-            aria-label="Read full cover story: Kabhi Khushi Kabhie Gham Returns to Theatres on December 11 for Its 25th Anniversary"
+            aria-label="Read full cover story: Shah Rukh Khan and Gauri Khan Reach Lucknow to Bless Rinku Singh and Priya Saroj"
           >
             <div className="feature-media relative overflow-hidden">
               <Image
-                src="/images/kabhi-khushi-kabhie-gham-re-release-date.jpg"
-                alt="K3G Re-Release on December 11 — Kabhi Khushi Kabhie Gham 25th Anniversary"
+                src="/images/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding.jpg"
+                alt="SRK and Gauri Khan Reach Lucknow for Rinku Singh and Priya Saroj's Wedding"
                 fill
                 priority
                 className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
@@ -833,18 +843,18 @@ export default function BollywoodView() {
               />
               <div className="noise" />
               <span className="badge lime feature-tag z-10">
-                ⚡ RE-RELEASE: DEC 11
+                ⚡ LUCKNOW ARRIVAL
               </span>
             </div>
             <div className="feature-body">
               <h2 className="disp text-white group-hover:text-[var(--lime)] transition-colors">
-                Kabhi Khushi Kabhie Gham Returns to Theatres on December 11 for Its 25th Anniversary
+                Shah Rukh Khan and Gauri Khan Reach Lucknow to Bless Rinku Singh and Priya Saroj
               </h2>
               <p>
-                Kabhi Khushi Kabhie Gham is back in theatres on December 11 for its 25th anniversary. Check the cast, Karan Johar&apos;s message and what we know so far.
+                Shah Rukh Khan and Gauri Khan landed in Lucknow for Rinku Singh and Priya Saroj&apos;s wedding. Read the IPL promise, guest list and more.
               </p>
               <div className="meta-row mt-3">
-                <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; MOVIES</span>
+                <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; NEWS</span>
                 <span className="dot-sep">◆</span>
                 <span>3 MIN READ</span>
                 <span className="dot-sep">◆</span>
@@ -855,7 +865,34 @@ export default function BollywoodView() {
 
           {/* Right Stack: The last 2-3 blogs uploaded before the latest one */}
           <div className="stack">
-            {/* Card 1: Tedhi Hain Par Meri Hain Shoot Wrap */}
+            {/* Card 1: K3G 25th Anniversary Re-Release */}
+            <Link
+              href="/kabhi-khushi-kabhie-gham-re-release-date"
+              className="card m1 group block"
+            >
+              <div className="card-media relative overflow-hidden">
+                <Image
+                  src="/images/kabhi-khushi-kabhie-gham-re-release-date.jpg"
+                  alt="K3G Re-Release on December 11 — Kabhi Khushi Kabhie Gham 25th Anniversary"
+                  fill
+                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                  sizes="(max-width: 980px) 100vw, 35vw"
+                />
+                <span className="badge lime z-10 relative">⚡ RE-RELEASE: DEC 11</span>
+              </div>
+              <div className="card-body">
+                <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
+                  Kabhi Khushi Kabhie Gham Returns to Theatres on December 11 for Its 25th Anniversary
+                </h3>
+                <div className="meta-row mt-2">
+                  <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; MOVIES</span>
+                  <span className="dot-sep">◆</span>
+                  <span>3 MIN READ</span>
+                </div>
+              </div>
+            </Link>
+
+            {/* Card 2: Tedhi Hain Par Meri Hain Shoot Wrap */}
             <Link
               href="/tedhi-hain-par-meri-hain-shooting-wrap"
               className="card m1 group block"
@@ -882,7 +919,7 @@ export default function BollywoodView() {
               </div>
             </Link>
 
-            {/* Card 2: Yeh Prem Mol Liya Budget Recovery */}
+            {/* Card 3: Yeh Prem Mol Liya Budget Recovery */}
             <Link
               href="/yeh-prem-mol-liya-recovers-budget-non-theatrical-deals"
               className="card m1 group block"
@@ -905,33 +942,6 @@ export default function BollywoodView() {
                   <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; BOX OFFICE</span>
                   <span className="dot-sep">◆</span>
                   <span>4 MIN READ</span>
-                </div>
-              </div>
-            </Link>
-
-            {/* Card 3: The Vvaan 2 Is Official */}
-            <Link
-              href="/the-vvaan-2-announced-ektaa-kapoor-chhath"
-              className="card m1 group block"
-            >
-              <div className="card-media relative overflow-hidden">
-                <Image
-                  src="/images/the-vvaan-2-announced-ektaa-kapoor-chhath.jpg"
-                  alt="The Vvaan 2 Is Official: Ektaa Kapoor Announces Sequel on Chhath"
-                  fill
-                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
-                  sizes="(max-width: 980px) 100vw, 35vw"
-                />
-                <span className="badge lime z-10 relative">⚡ SEQUEL ANNOUNCED</span>
-              </div>
-              <div className="card-body">
-                <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
-                  The Vvaan 2 Is Official: Ektaa Kapoor Announces Sequel on Chhath
-                </h3>
-                <div className="meta-row mt-2">
-                  <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; SEQUELS</span>
-                  <span className="dot-sep">◆</span>
-                  <span>3 MIN READ</span>
                 </div>
               </div>
             </Link>

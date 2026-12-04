@@ -6,6 +6,10 @@ export const metadata: Metadata = {
   description:
     "News coverage from Buzz Originals — raw, unfiltered, built for the group chat. Everything breaking across reality TV, Bollywood, movies and OTT — newest first, updated hourly.",
   keywords: [
+    "Shah Rukh Khan Rinku Singh wedding",
+    "Shah Rukh Khan Gauri Khan Lucknow",
+    "Rinku Singh Priya Saroj wedding",
+    "SRK dance promise",
     "Jalsa property dispute",
     "Amitabh Bachchan Jalsa",
     "Ramola Bachchan",
@@ -200,27 +204,27 @@ export const metadata: Metadata = {
     canonical: "/news",
   },
   openGraph: {
-    title: "News — Buzz Originals | Breaking Entertainment Scoops & Bollywood Updates",
+    title: "SRK and Gauri Khan Reach Lucknow for Rinku Singh's Wedding | Buzz Originals News",
     description:
-      "News coverage from Buzz Originals — raw, unfiltered, built for the group chat. Everything breaking across reality TV, Bollywood, movies and OTT — newest first, updated hourly.",
+      "Shah Rukh Khan and Gauri Khan landed in Lucknow for Rinku Singh and Priya Saroj's wedding. Read the IPL promise, guest list and more.",
     url: "https://www.buzzoriginals.com/news",
     siteName: "Buzz Originals",
     images: [
       {
-        url: "/images/amitabh-bachchan-jalsa-property-dispute.jpg",
-        width: 1200,
-        height: 675,
-        alt: "Amitabh Bachchan Jalsa Property Dispute Ramola Bachchan Challenges Deed — Buzz Originals News",
+        url: "/images/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding.jpg",
+        width: 1024,
+        height: 576,
+        alt: "SRK and Gauri Khan Reach Lucknow for Rinku Singh and Priya Saroj's Wedding",
       },
     ],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "News — Buzz Originals",
+    title: "SRK and Gauri Khan Reach Lucknow for Rinku Singh's Wedding",
     description:
-      "Raw, unfiltered entertainment news across reality TV, Bollywood, movies and OTT.",
-    images: ["/images/amitabh-bachchan-jalsa-property-dispute.jpg"],
+      "Shah Rukh Khan and Gauri Khan landed in Lucknow for Rinku Singh and Priya Saroj's wedding. Read the IPL promise, guest list and more.",
+    images: ["/images/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding.jpg"],
   },
 };
 

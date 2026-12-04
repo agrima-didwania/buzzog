@@ -6,6 +6,10 @@ export const metadata: Metadata = {
   description:
     "Bollywood coverage from Buzz Originals — raw, unfiltered, built for the group chat. Red carpets, rumours, airport looks and exclusives.",
   keywords: [
+    "Shah Rukh Khan Rinku Singh wedding",
+    "Shah Rukh Khan Gauri Khan Lucknow",
+    "Rinku Singh Priya Saroj wedding",
+    "SRK dance promise",
     "Kabhi Khushi Kabhie Gham re-release",
     "K3G re-release date",
     "K3G 25th anniversary",
@@ -617,27 +621,27 @@ export const metadata: Metadata = {
     canonical: "/bollywood",
   },
   openGraph: {
-    title: "K3G Re-Release on December 11: Kabhi Khushi Kabhie Gham | Buzz Originals",
+    title: "SRK and Gauri Khan Reach Lucknow for Rinku Singh's Wedding | Buzz Originals",
     description:
-      "Kabhi Khushi Kabhie Gham is back in theatres on December 11 for its 25th anniversary. Check the cast, Karan Johar's message and what we know so far.",
+      "Shah Rukh Khan and Gauri Khan landed in Lucknow for Rinku Singh and Priya Saroj's wedding. Read the IPL promise, guest list and more.",
     url: "https://www.buzzoriginals.com/bollywood",
     siteName: "Buzz Originals",
     images: [
       {
-        url: "/images/kabhi-khushi-kabhie-gham-re-release-date.jpg",
+        url: "/images/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding.jpg",
         width: 1024,
         height: 576,
-        alt: "K3G Re-Release on December 11 — Kabhi Khushi Kabhie Gham 25th Anniversary",
+        alt: "SRK and Gauri Khan Reach Lucknow for Rinku Singh and Priya Saroj's Wedding",
       },
     ],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "K3G Re-Release on December 11: Kabhi Khushi Kabhie Gham",
+    title: "SRK and Gauri Khan Reach Lucknow for Rinku Singh's Wedding",
     description:
-      "Kabhi Khushi Kabhie Gham is back in theatres on December 11 for its 25th anniversary. Check the cast, Karan Johar's message and what we know so far.",
-    images: ["/images/kabhi-khushi-kabhie-gham-re-release-date.jpg"],
+      "Shah Rukh Khan and Gauri Khan landed in Lucknow for Rinku Singh and Priya Saroj's wedding. Read the IPL promise, guest list and more.",
+    images: ["/images/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding.jpg"],
   },
 };
 
@@ -664,26 +668,26 @@ export default function BollywoodPage() {
         {
           "@type": "ListItem",
           position: 1,
+          name: "Shah Rukh Khan and Gauri Khan Reach Lucknow to Bless Rinku Singh and Priya Saroj",
+          url: "https://www.buzzoriginals.com/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding",
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
           name: "Kabhi Khushi Kabhie Gham Returns to Theatres on December 11 for Its 25th Anniversary",
           url: "https://www.buzzoriginals.com/kabhi-khushi-kabhie-gham-re-release-date",
         },
         {
           "@type": "ListItem",
-          position: 2,
+          position: 3,
           name: "Tedhi Hain Par Meri Hain: Jitendra Kumar and Mahvash Finish Shooting Their Romantic Comedy",
           url: "https://www.buzzoriginals.com/tedhi-hain-par-meri-hain-shooting-wrap",
         },
         {
           "@type": "ListItem",
-          position: 3,
+          position: 4,
           name: "Yeh Prem Mol Liya Earns Back Its Full Budget Before Release: Here's How",
           url: "https://www.buzzoriginals.com/yeh-prem-mol-liya-recovers-budget-non-theatrical-deals",
-        },
-        {
-          "@type": "ListItem",
-          position: 4,
-          name: "The Vvaan 2 Is Official: Ektaa Kapoor Announces Sequel on Chhath",
-          url: "https://www.buzzoriginals.com/the-vvaan-2-announced-ektaa-kapoor-chhath",
         },
         {
           "@type": "ListItem",
