@@ -5,23 +5,22 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "SRK and Gauri Khan Reach Lucknow for Rinku Singh's Wedding",
+  title: "Did Shah Rukh Khan Attend Rinku Singh's Wedding? Full Story",
   description:
-    "Shah Rukh Khan and Gauri Khan landed in Lucknow for Rinku Singh and Priya Saroj's wedding. Read the IPL promise, guest list and more.",
+    "SRK was spotted at the airport, but reports say he missed Rinku Singh's wedding. Read the 2023 promise, who attended and the unfollow buzz.",
   keywords: [
     "Shah Rukh Khan Rinku Singh wedding",
-    "Shah Rukh Khan Gauri Khan Lucknow",
-    "Rinku Singh Priya Saroj wedding",
-    "Rinku Singh wedding guest list",
-    "Shah Rukh Khan IPL promise",
-    "Rinku Singh wedding venue",
-    "SRK dance promise",
+    "Shah Rukh Khan missed Rinku Singh wedding",
+    "Rinku Singh unfollow Virat Kohli",
+    "Rinku Singh unfollow Shah Rukh Khan",
+    "Rinku Singh wedding guests",
+    "SRK promise Rinku Singh",
     "Shah Rukh Khan",
-    "Gauri Khan",
     "Rinku Singh",
     "Priya Saroj",
     "Rinku Singh wedding",
-    "Lucknow",
+    "Virat Kohli",
+    "Rohit Sharma",
     "KKR",
     "Bollywood news",
     "Celebrity weddings",
@@ -31,9 +30,9 @@ export const metadata: Metadata = {
     canonical: "/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding",
   },
   openGraph: {
-    title: "SRK and Gauri Khan Reach Lucknow for Rinku Singh's Wedding | Buzz Originals",
+    title: "Did Shah Rukh Khan Attend Rinku Singh's Wedding? Full Story | Buzz Originals",
     description:
-      "Shah Rukh Khan and Gauri Khan landed in Lucknow for Rinku Singh and Priya Saroj's wedding. Read the IPL promise, guest list and more.",
+      "SRK was spotted at the airport, but reports say he missed Rinku Singh's wedding. Read the 2023 promise, who attended and the unfollow buzz.",
     url: "https://www.buzzoriginals.com/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding",
     siteName: "Buzz Originals",
     images: [
@@ -41,7 +40,7 @@ export const metadata: Metadata = {
         url: "/images/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding.jpg",
         width: 1024,
         height: 576,
-        alt: "SRK and Gauri Khan Reach Lucknow for Rinku Singh and Priya Saroj's Wedding",
+        alt: "Did Shah Rukh Khan Attend Rinku Singh's Wedding? Full Story",
       },
     ],
     locale: "en_US",
@@ -49,9 +48,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "SRK and Gauri Khan Reach Lucknow for Rinku Singh's Wedding",
+    title: "Did Shah Rukh Khan Attend Rinku Singh's Wedding? Full Story",
     description:
-      "Shah Rukh Khan and Gauri Khan landed in Lucknow for Rinku Singh and Priya Saroj's wedding. Read the IPL promise, guest list and more.",
+      "SRK was spotted at the airport, but reports say he missed Rinku Singh's wedding. Read the 2023 promise, who attended and the unfollow buzz.",
     images: ["/images/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding.jpg"],
   },
 };
@@ -61,14 +60,14 @@ export default function SrkGauriLucknowRinkuWeddingPage() {
     "@context": "https://schema.org",
     "@type": "NewsArticle",
     headline:
-      "Shah Rukh Khan and Gauri Khan Reach Lucknow to Bless Rinku Singh and Priya Saroj",
+      "Shah Rukh Khan Skips Rinku Singh's Wedding Despite 2023 Promise, Reports Say",
     description:
-      "Shah Rukh Khan and Gauri Khan landed in Lucknow for Rinku Singh and Priya Saroj's wedding. Read the IPL promise, guest list and more.",
+      "SRK was spotted at the airport, but reports say he missed Rinku Singh's wedding. Read the 2023 promise, who attended and the unfollow buzz.",
     image: [
       "https://www.buzzoriginals.com/images/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding.jpg",
     ],
     datePublished: "2026-12-04T06:06:00Z",
-    dateModified: "2026-12-04T06:06:00Z",
+    dateModified: "2026-12-07T07:20:00Z",
     author: {
       "@type": "Organization",
       name: "Buzz Originals Entertainment Desk",
@@ -89,8 +88,11 @@ export default function SrkGauriLucknowRinkuWeddingPage() {
     },
     keywords: [
       "Shah Rukh Khan Rinku Singh wedding",
-      "Shah Rukh Khan Gauri Khan Lucknow",
-      "Rinku Singh Priya Saroj wedding",
+      "Shah Rukh Khan missed Rinku Singh wedding",
+      "Rinku Singh unfollow Virat Kohli",
+      "Rinku Singh unfollow Shah Rukh Khan",
+      "Rinku Singh wedding guests",
+      "SRK promise Rinku Singh",
       "KKR",
       "Bollywood news",
       "Celebrity weddings",
@@ -117,7 +119,7 @@ export default function SrkGauriLucknowRinkuWeddingPage() {
       {
         "@type": "ListItem",
         position: 3,
-        name: "SRK & Gauri Khan at Rinku Singh Wedding",
+        name: "Did SRK Attend Rinku Singh's Wedding?",
         item:
           "https://www.buzzoriginals.com/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding",
       },
@@ -152,13 +154,13 @@ export default function SrkGauriLucknowRinkuWeddingPage() {
             Bollywood
           </Link>
           <span>/</span>
-          <span className="text-[var(--lime)]">SRK &amp; Gauri Khan at Rinku Singh Wedding</span>
+          <span className="text-[var(--lime)]">Did SRK Attend Rinku Singh&apos;s Wedding?</span>
         </nav>
 
         {/* Category Badges */}
         <div className="flex flex-wrap items-center gap-2 mb-4">
           <span className="badge lime">⚡ BOLLYWOOD &amp; NEWS</span>
-          <span className="badge pink">Lucknow Arrival</span>
+          <span className="badge pink">Wedding Update</span>
           <span className="badge">Shah Rukh Khan</span>
           <span className="badge">Rinku Singh Wedding</span>
         </div>
@@ -168,16 +170,18 @@ export default function SrkGauriLucknowRinkuWeddingPage() {
           className="disp text-3xl sm:text-5xl lg:text-6xl font-black uppercase tracking-tight text-white mb-4"
           style={{ fontFamily: "var(--font-anton)" }}
         >
-          Shah Rukh Khan and Gauri Khan Reach Lucknow to Bless Rinku Singh and Priya Saroj
+          Shah Rukh Khan Skips Rinku Singh&apos;s Wedding Despite 2023 Promise, Reports Say
         </h1>
 
         {/* Byline & Metadata */}
         <div className="flex flex-wrap items-center gap-4 text-xs font-mono text-[var(--mist)] pb-6 mb-8 border-b border-white/[0.08]">
           <span>By Buzz Originals Entertainment Desk</span>
           <span>◆</span>
-          <time dateTime="2026-12-04">December 4, 2026</time>
+          <span>
+            Updated <time dateTime="2026-12-07">December 7, 2026</time> (Published December 4, 2026)
+          </span>
           <span>◆</span>
-          <span>3 MIN READ</span>
+          <span>4 MIN READ</span>
           <span>◆</span>
           <span className="text-[var(--lime)]">BOLLYWOOD &amp; NEWS</span>
         </div>
@@ -186,7 +190,7 @@ export default function SrkGauriLucknowRinkuWeddingPage() {
         <div className="relative aspect-[16/9] w-full rounded-2xl overflow-hidden mb-4 border border-white/[0.08] shadow-2xl">
           <Image
             src="/images/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding.jpg"
-            alt="Shah Rukh Khan and Gauri Khan Reach Lucknow for Rinku Singh and Priya Saroj's Wedding"
+            alt="Did Shah Rukh Khan Attend Rinku Singh's Wedding? Full Story"
             fill
             priority
             sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 900px"
@@ -194,7 +198,7 @@ export default function SrkGauriLucknowRinkuWeddingPage() {
           />
         </div>
         <p className="text-xs font-mono text-[var(--mist)] text-center mb-8">
-          Shah Rukh Khan and Gauri Khan landed in Lucknow ahead of Rinku Singh and Priya Saroj&apos;s December 4 wedding celebrations. (Photo: Buzz Originals)
+          Shah Rukh Khan was spotted at the airport with Gauri Khan ahead of Rinku Singh and Priya Saroj&apos;s December 4 wedding, though later reports say he missed the ceremony. (Photo: Buzz Originals)
         </p>
 
         {/* Social Share Bar */}
@@ -203,7 +207,7 @@ export default function SrkGauriLucknowRinkuWeddingPage() {
             Share Story:
           </span>
           <a
-            href="https://api.whatsapp.com/send?text=SRK%20and%20Gauri%20Khan%20Reach%20Lucknow%20for%20Rinku%20Singh's%20Wedding%20-%20https://www.buzzoriginals.com/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding"
+            href="https://api.whatsapp.com/send?text=Did%20Shah%20Rukh%20Khan%20Attend%20Rinku%20Singh%27s%20Wedding%3F%20Full%20Story%20-%20https://www.buzzoriginals.com/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding"
             target="_blank"
             rel="noopener noreferrer"
             className="px-3 py-1 text-xs font-mono rounded-md bg-white/[0.06] hover:bg-white/[0.12] transition-colors"
@@ -211,7 +215,7 @@ export default function SrkGauriLucknowRinkuWeddingPage() {
             WhatsApp
           </a>
           <a
-            href="https://twitter.com/intent/tweet?text=Shah%20Rukh%20Khan%20and%20Gauri%20Khan%20Reach%20Lucknow%20for%20Rinku%20Singh%20and%20Priya%20Saroj's%20Wedding&url=https://www.buzzoriginals.com/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding"
+            href="https://twitter.com/intent/tweet?text=Shah%20Rukh%20Khan%20Skips%20Rinku%20Singh%27s%20Wedding%20Despite%202023%20Promise%2C%20Reports%20Say&url=https://www.buzzoriginals.com/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding"
             target="_blank"
             rel="noopener noreferrer"
             className="px-3 py-1 text-xs font-mono rounded-md bg-white/[0.06] hover:bg-white/[0.12] transition-colors"
@@ -260,19 +264,19 @@ export default function SrkGauriLucknowRinkuWeddingPage() {
             }}
           >
             <li>
-              <strong>Lucknow Arrival:</strong> Shah Rukh Khan and Gauri Khan reached Lucknow for Rinku Singh and Priya Saroj&apos;s wedding celebrations.
+              <strong>Two-Phase Reports:</strong> Early reports said SRK and Gauri Khan had travelled to Lucknow. Later reports say SRK was not at the wedding.
             </li>
             <li>
-              <strong>Wedding Venue &amp; Date:</strong> The wedding is on December 4, 2026, at a Ramada hotel on the Lucknow-Kanpur Road.
+              <strong>No Official Word:</strong> Neither Shah Rukh Khan nor Rinku Singh has made an official statement about it.
             </li>
             <li>
-              <strong>KKR Connection:</strong> SRK co-owns Kolkata Knight Riders (KKR), Rinku&apos;s IPL team.
+              <strong>Wedding Date &amp; Venue:</strong> Rinku and Priya Saroj got married on December 4, 2026, at a Ramada hotel in Lucknow.
             </li>
             <li>
-              <strong>The 2023 Promise:</strong> He had promised Rinku in 2023 that he would attend the wedding and dance.
+              <strong>Unfollow Claim Unconfirmed:</strong> Viral posts claim Rinku unfollowed Virat Kohli, Rohit Sharma and SRK on Instagram. This is not confirmed.
             </li>
             <li>
-              <strong>2,000-Guest Celebration:</strong> Around 2,000 guests from politics, cricket and Bollywood are expected.
+              <strong>Following List Check:</strong> As of the evening of December 6, the three names did not show in Rinku&apos;s following list.
             </li>
           </ul>
         </div>
@@ -280,42 +284,70 @@ export default function SrkGauriLucknowRinkuWeddingPage() {
         {/* Article Body Content */}
         <div className="article-content">
           <p className="article-lead">
-            <strong>Shah Rukh Khan</strong> has kept his word. The superstar landed in <strong>Lucknow</strong> with his wife{" "}
-            <strong>Gauri Khan</strong> to join the wedding celebrations of cricketer <strong>Rinku Singh</strong> and Samajwadi Party MP{" "}
-            <strong>Priya Saroj</strong>. Their airport look went viral within minutes, and fans of both Bollywood and cricket are talking about it.
+            <strong>Shah Rukh Khan</strong> was spotted at the airport on his way to the celebrations, and fans were sure he would keep his word. But later reports say the actor did not show up at{" "}
+            <strong>Rinku Singh</strong> and <strong>Priya Saroj</strong>&apos;s wedding. Now a second rumour is adding fuel: that Rinku has unfollowed SRK,{" "}
+            <strong>Virat Kohli</strong> and <strong>Rohit Sharma</strong> on Instagram. Here is what we know, and what is still unconfirmed.
           </p>
 
-          <h2>What Happened at the Airport</h2>
+          <h2>Did Shah Rukh Khan Attend the Wedding?</h2>
           <p>
-            Shah Rukh and Gauri were seen arriving in Lucknow, and videos of them quickly spread online. SRK wore a white T-shirt, a blue-grey bomber jacket and trousers. Gauri kept it simple in blue jeans and a white blazer.
+            The story went through two phases.
           </p>
           <p>
-            Reports say his manager <strong>Pooja Dadlani</strong> and his security team travelled with them. Fans on social media were thrilled that the actor made it.
+            <strong>Before the wedding:</strong> Several outlets said SRK and <strong>Gauri Khan</strong> travelled to Lucknow. Video from the airport spread fast. Reports said SRK wore a white T-shirt with a blue-grey bomber jacket, and Gauri wore jeans with a white blazer. His manager <strong>Pooja Dadlani</strong> was also said to be with them.
+          </p>
+          <p>
+            <strong>After the wedding:</strong> Khelnow, ITDC India e-Press and Navbharat Live reported that he did not come to the ceremony. Neither SRK nor Rinku had confirmed his presence. No reason for his absence has been given.
           </p>
 
-          <h2>The Promise Behind This Visit</h2>
+          <h2>The 2023 Promise</h2>
           <p>
-            This trip is about more than a wedding invite. It goes back to <strong>IPL 2023</strong>, when Rinku hit five sixes in a row in the last over to win a match for KKR. Soon after, Shah Rukh called him and made a promise. Rinku later shared it, and India.com carries the line as:
+            The promise goes back to <strong>IPL 2023</strong>, when Rinku hit five sixes in a row in the last over of a match for KKR. Soon after, SRK called him and made a promise. As India.com reports it:
           </p>
           <blockquote>
-            &ldquo;I will dance in your wedding.&rdquo;
+            &ldquo;I will dance at your wedding.&rdquo;
           </blockquote>
           <p>
-            Now, nearly three years later, he has turned up for it.
+            That is why fans took the airport video so seriously, and why his absence became a talking point.
           </p>
 
-          <h2>Why Rinku and SRK Share a Special Bond</h2>
+          <h2>The Unfollow Rumour: What We Know</h2>
+          <p>
+            After the wedding, social media posts claimed Rinku had unfollowed Virat Kohli, Rohit Sharma and Shah Rukh Khan. Fans linked it to the three not attending.
+          </p>
           <ul>
             <li>
-              KKR picked Rinku in <strong>2018</strong>, and he has been with the franchise since then.
+              The three names did not show in Rinku&apos;s following list on the evening of December 6.
             </li>
             <li>
-              Rinku has often spoken about the support and guidance he gets from Shah Rukh.
+              Nobody can say whether he unfollowed them recently or never followed them at all.
             </li>
             <li>
-              SRK is both the team owner and a mentor figure for him, which is why his presence means so much to Rinku.
+              Rinku has not commented. Until he does, this is only a social media rumour.
             </li>
           </ul>
+
+          <h2>Who Was at the Wedding</h2>
+          <p>
+            Rinku and Priya Saroj married in front of around 2,000 guests. These cricketers were reported at the celebration:
+          </p>
+          <ul>
+            <li>Kuldeep Yadav</li>
+            <li>Yuzvendra Chahal</li>
+            <li>Bhuvneshwar Kumar</li>
+            <li>Suresh Raina</li>
+            <li>Venkatesh Iyer</li>
+            <li>Piyush Chawla</li>
+            <li>RP Singh</li>
+            <li>Mohammad Kaif</li>
+            <li>Sameer Rizvi, Anukul Roy, Praveen Kumar and Shivam Mavi</li>
+          </ul>
+          <p>
+            Virat Kohli and Rohit Sharma were also not seen at the wedding, per Navbharat Live. PM Narendra Modi, Rahul Gandhi and UP Chief Minister Yogi Adityanath were reportedly invited. We have not confirmed their attendance.
+          </p>
+          <p>
+            KKR&apos;s official pages also wished Rinku a happy married life. He has played for the team since 2018.
+          </p>
 
           <h2>Wedding Details</h2>
           <div
@@ -370,7 +402,7 @@ export default function SrkGauriLucknowRinkuWeddingPage() {
                 </tr>
                 <tr style={{ background: "rgba(255, 255, 255, 0.04)" }}>
                   <td style={{ padding: "12px 16px", fontWeight: "bold", color: "#fff" }}>
-                    Expected guests
+                    Guests
                   </td>
                   <td style={{ padding: "12px 16px" }}>Around 2,000</td>
                 </tr>
@@ -378,36 +410,14 @@ export default function SrkGauriLucknowRinkuWeddingPage() {
             </table>
           </div>
 
-          <h2>Who Else Is on the Guest List</h2>
+          <h2>The Sangeet Moment Fans Loved</h2>
           <p>
-            Reports say these names were invited. Not all of them are confirmed to attend:
+            At the sangeet, Rinku copied SRK&apos;s famous arms-wide-open pose and offered Priya a flower. Fans loved it. It also made SRK&apos;s absence feel even more noticeable.
           </p>
-          <ul>
-            <li>Prime Minister Narendra Modi (Rinku invited him in person)</li>
-            <li>Rahul Gandhi</li>
-            <li>UP Chief Minister Yogi Adityanath</li>
-            <li>Suresh Raina, Kuldeep Yadav and Bhuvneshwar Kumar</li>
-            <li>Gautam Gambhir</li>
-            <li>Actor Vikrant Massey</li>
-            <li>Bhojpuri singer Samar Singh</li>
-          </ul>
-
-          <h2>Pre-Wedding Moments Fans Loved</h2>
-          <ul>
-            <li>
-              <strong>Mehendi and haldi:</strong> Functions began in the last days of November, and videos of both went viral.
-            </li>
-            <li>
-              <strong>Priya&apos;s haldi:</strong> She reportedly left her haldi ceremony midway to attend Parliament, which shows how busy her schedule was.
-            </li>
-            <li>
-              <strong>Sangeet:</strong> Rinku recreated Shah Rukh&apos;s famous arms-wide-open pose and proposed to Priya with a flower. Fans loved the SRK tribute.
-            </li>
-          </ul>
 
           <h2>Supporting Context</h2>
           <p>
-            Shah Rukh was also invited to Rinku and Priya&apos;s engagement but could not come because of film commitments. That made this visit more important to fans, and the 2023 promise made it even bigger.
+            SRK also did not attend Rinku and Priya&apos;s engagement. Earlier reports said he could not come because of film commitments. Rinku has often spoken about how much Shah Rukh supports him, which is why this story is getting so much attention.
           </p>
           <p>
             Stay tuned to <strong>Buzz OG</strong> for more Bollywood news, celebrity scoops and wedding updates.
@@ -449,11 +459,20 @@ export default function SrkGauriLucknowRinkuWeddingPage() {
             >
               <li>
                 <Link
-                  href="/kabhi-khushi-kabhie-gham-re-release-date"
+                  href="/3-idiots-2-not-shelved-source-denies-reports"
                   style={{ color: "var(--paper)", textDecoration: "none" }}
                   className="hover:text-[var(--lime)] transition-colors"
                 >
-                  → Kabhi Khushi Kabhie Gham Returns to Theatres on December 11 for Its 25th Anniversary
+                  → Is 3 Idiots 2 Really Shelved? Here Is What We Know
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo"
+                  style={{ color: "var(--paper)", textDecoration: "none" }}
+                  className="hover:text-[var(--lime)] transition-colors"
+                >
+                  → Koffee With Karan 9: Ibrahim Ali Khan Shows His Hearing Aid, Sara Ali Khan Gets Candid on Dating
                 </Link>
               </li>
               <li>
@@ -463,15 +482,6 @@ export default function SrkGauriLucknowRinkuWeddingPage() {
                   className="hover:text-[var(--lime)] transition-colors"
                 >
                   → King First Song ‘Tu Mil Jaaye’ Is Out: SRK and Deepika Light Up His 61st Birthday
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/tedhi-hain-par-meri-hain-shooting-wrap"
-                  style={{ color: "var(--paper)", textDecoration: "none" }}
-                  className="hover:text-[var(--lime)] transition-colors"
-                >
-                  → Tedhi Hain Par Meri Hain: Jitendra Kumar and Mahvash Finish Shooting Their Romantic Comedy
                 </Link>
               </li>
               <li>
@@ -493,15 +503,15 @@ export default function SrkGauriLucknowRinkuWeddingPage() {
             Tags:
           </span>
           {[
-            "ShahRukhKhan",
-            "GauriKhan",
-            "RinkuSingh",
-            "PriyaSaroj",
-            "RinkuSinghWedding",
-            "Lucknow",
+            "Shah Rukh Khan",
+            "Rinku Singh",
+            "Priya Saroj",
+            "Rinku Singh wedding",
+            "Virat Kohli",
+            "Rohit Sharma",
             "KKR",
-            "BollywoodNews",
-            "CelebrityWeddings",
+            "Bollywood news",
+            "Celebrity weddings",
             "IPL",
           ].map((tag) => (
             <span

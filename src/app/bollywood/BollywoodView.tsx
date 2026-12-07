@@ -62,12 +62,12 @@ const bollywoodArticles: BollywoodArticle[] = [
   {
     id: "shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding",
     category: "Bollywood & News",
-    title: "Shah Rukh Khan and Gauri Khan Reach Lucknow to Bless Rinku Singh and Priya Saroj",
-    badge: "⚡ Lucknow Arrival",
+    title: "Shah Rukh Khan Skips Rinku Singh's Wedding Despite 2023 Promise, Reports Say",
+    badge: "⚡ Wedding Update",
     badgeType: "lime",
     image: "/images/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding.jpg",
     href: "/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding",
-    readOrTime: "3 MIN READ",
+    readOrTime: "4 MIN READ",
   },
   {
     id: "kabhi-khushi-kabhie-gham-re-release-date",

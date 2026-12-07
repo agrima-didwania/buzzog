@@ -15,7 +15,7 @@ const STATIC_PAGES: StaticPageConfig[] = [
   { path: "/bollywood", priority: 0.95, changeFrequency: "daily", defaultDate: "2026-12-07T06:43:00Z" },
   { path: "/movies", priority: 0.95, changeFrequency: "daily", defaultDate: "2026-12-04T07:39:00Z" },
   { path: "/web-series", priority: 0.95, changeFrequency: "daily", defaultDate: "2026-12-03T09:35:00Z" },
-  { path: "/news", priority: 0.95, changeFrequency: "daily", defaultDate: "2026-12-04T06:06:00Z" },
+  { path: "/news", priority: 0.95, changeFrequency: "daily", defaultDate: "2026-12-07T07:20:00Z" },
   { path: "/about", priority: 0.7, changeFrequency: "monthly", defaultDate: "2026-10-28T12:00:00Z" },
   { path: "/contact", priority: 0.7, changeFrequency: "monthly", defaultDate: "2026-10-28T12:00:00Z" },
   { path: "/editorial-policy", priority: 0.7, changeFrequency: "monthly", defaultDate: "2026-10-28T12:00:00Z" },

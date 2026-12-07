@@ -7,9 +7,11 @@ export const metadata: Metadata = {
     "News coverage from Buzz Originals — raw, unfiltered, built for the group chat. Everything breaking across reality TV, Bollywood, movies and OTT — newest first, updated hourly.",
   keywords: [
     "Shah Rukh Khan Rinku Singh wedding",
-    "Shah Rukh Khan Gauri Khan Lucknow",
-    "Rinku Singh Priya Saroj wedding",
-    "SRK dance promise",
+    "Shah Rukh Khan missed Rinku Singh wedding",
+    "Rinku Singh unfollow Virat Kohli",
+    "Rinku Singh unfollow Shah Rukh Khan",
+    "Rinku Singh wedding guests",
+    "SRK promise Rinku Singh",
     "Jalsa property dispute",
     "Amitabh Bachchan Jalsa",
     "Ramola Bachchan",
@@ -204,9 +206,9 @@ export const metadata: Metadata = {
     canonical: "/news",
   },
   openGraph: {
-    title: "SRK and Gauri Khan Reach Lucknow for Rinku Singh's Wedding | Buzz Originals News",
+    title: "Did Shah Rukh Khan Attend Rinku Singh's Wedding? Full Story | Buzz Originals News",
     description:
-      "Shah Rukh Khan and Gauri Khan landed in Lucknow for Rinku Singh and Priya Saroj's wedding. Read the IPL promise, guest list and more.",
+      "SRK was spotted at the airport, but reports say he missed Rinku Singh's wedding. Read the 2023 promise, who attended and the unfollow buzz.",
     url: "https://www.buzzoriginals.com/news",
     siteName: "Buzz Originals",
     images: [
@@ -214,16 +216,16 @@ export const metadata: Metadata = {
         url: "/images/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding.jpg",
         width: 1024,
         height: 576,
-        alt: "SRK and Gauri Khan Reach Lucknow for Rinku Singh and Priya Saroj's Wedding",
+        alt: "Did Shah Rukh Khan Attend Rinku Singh's Wedding? Full Story",
       },
     ],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "SRK and Gauri Khan Reach Lucknow for Rinku Singh's Wedding",
+    title: "Did Shah Rukh Khan Attend Rinku Singh's Wedding? Full Story",
     description:
-      "Shah Rukh Khan and Gauri Khan landed in Lucknow for Rinku Singh and Priya Saroj's wedding. Read the IPL promise, guest list and more.",
+      "SRK was spotted at the airport, but reports say he missed Rinku Singh's wedding. Read the 2023 promise, who attended and the unfollow buzz.",
     images: ["/images/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding.jpg"],
   },
 };

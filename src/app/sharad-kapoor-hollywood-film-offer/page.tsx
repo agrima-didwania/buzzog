@@ -426,7 +426,7 @@ export default function SharadKapoorHollywoodPage() {
                   style={{ color: "var(--paper)", textDecoration: "none" }}
                   className="hover:text-[var(--lime)] transition-colors"
                 >
-                  → Shah Rukh Khan and Gauri Khan Reach Lucknow to Bless Rinku Singh and Priya Saroj
+                  → Shah Rukh Khan Skips Rinku Singh&apos;s Wedding Despite 2023 Promise, Reports Say
                 </Link>
               </li>
               <li>

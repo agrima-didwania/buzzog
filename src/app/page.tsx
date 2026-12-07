@@ -244,14 +244,14 @@ export default function Home() {
       id: "shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding",
       anchorId: "srk-gauri-rinku-wedding-story",
       href: "/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding",
-      title: "Shah Rukh Khan and Gauri Khan Reach Lucknow to Bless Rinku Singh and Priya Saroj",
-      excerpt: "Shah Rukh Khan and Gauri Khan landed in Lucknow for Rinku Singh and Priya Saroj's wedding. Read the IPL promise, guest list and more.",
+      title: "Shah Rukh Khan Skips Rinku Singh's Wedding Despite 2023 Promise, Reports Say",
+      excerpt: "SRK was spotted at the airport, but reports say he missed Rinku Singh's wedding. Read the 2023 promise, who attended and the unfollow buzz.",
       category: "Bollywood",
       secondaryCategory: "News",
       displayCategory: "BOLLYWOOD & NEWS",
-      badge: "Lucknow Arrival",
+      badge: "Wedding Update",
       badgeType: "lime",
-      readTime: "3 MIN READ",
+      readTime: "4 MIN READ",
       image: "/images/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding.jpg",
     },
     {
@@ -1783,7 +1783,7 @@ export default function Home() {
                   href="/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding"
                   style={{ color: "inherit" }}
                 >
-                  <h3>SRK &amp; Gauri Khan reach Lucknow for Rinku Singh &amp; Priya Saroj&apos;s wedding: 2023 IPL promise, venue &amp; guest list</h3>
+                  <h3>Did SRK attend Rinku Singh&apos;s wedding? Reports say he skipped ceremony despite 2023 promise &amp; unfollow buzz</h3>
                   <span>BOLLYWOOD &amp; NEWS</span>
                 </Link>
               </div>
