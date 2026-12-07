@@ -6,6 +6,12 @@ export const metadata: Metadata = {
   description:
     "Bollywood coverage from Buzz Originals — raw, unfiltered, built for the group chat. Red carpets, rumours, airport looks and exclusives.",
   keywords: [
+    "3 Idiots 2",
+    "3 Idiots sequel",
+    "3 Idiots 2 shelved",
+    "Rajkumar Hirani Akshay Kumar film",
+    "Aamir Khan 3 Idiots 2",
+    "3 Idiots sequel update",
     "Koffee With Karan 9 Sara Ali Khan Ibrahim Ali Khan",
     "KWK 9 promo",
     "Ibrahim Ali Khan hearing aid",
@@ -635,27 +641,27 @@ export const metadata: Metadata = {
     canonical: "/bollywood",
   },
   openGraph: {
-    title: "KWK 9: Ibrahim Ali Khan Shows Hearing Aid, Sara Talks Dating | Buzz Originals",
+    title: "3 Idiots 2 Not Shelved? Source Denies Reports | Buzz OG",
     description:
-      "Ibrahim Ali Khan debuts on Koffee With Karan 9 with Sara. See what the promo shows about his hearing aid, Sara's dating reply and the release date.",
+      "Reports said 3 Idiots 2 is on hold, but a source says it is very much on. Here is what Hirani, Aamir Khan and the reports say so far.",
     url: "https://www.buzzoriginals.com/bollywood",
     siteName: "Buzz Originals",
     images: [
       {
-        url: "/images/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo.jpg",
+        url: "/images/3-idiots-2-not-shelved-source-denies-reports.jpg",
         width: 1024,
         height: 576,
-        alt: "KWK 9: Ibrahim Ali Khan Shows Hearing Aid and Sara Ali Khan Gets Candid on Dating",
+        alt: "Is 3 Idiots 2 Really Shelved? Here Is What We Know — Aamir Khan, R Madhavan and Sharman Joshi",
       },
     ],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "KWK 9: Ibrahim Ali Khan Shows Hearing Aid, Sara Talks Dating",
+    title: "3 Idiots 2 Not Shelved? Source Denies Reports | Buzz OG",
     description:
-      "Ibrahim Ali Khan debuts on Koffee With Karan 9 with Sara. See what the promo shows about his hearing aid, Sara's dating reply and the release date.",
-    images: ["/images/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo.jpg"],
+      "Reports said 3 Idiots 2 is on hold, but a source says it is very much on. Here is what Hirani, Aamir Khan and the reports say so far.",
+    images: ["/images/3-idiots-2-not-shelved-source-denies-reports.jpg"],
   },
 };
 
@@ -682,26 +688,26 @@ export default function BollywoodPage() {
         {
           "@type": "ListItem",
           position: 1,
+          name: "Is 3 Idiots 2 Really Shelved? Here Is What We Know",
+          url: "https://www.buzzoriginals.com/3-idiots-2-not-shelved-source-denies-reports",
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
           name: "Koffee With Karan 9: Ibrahim Ali Khan Shows His Hearing Aid, Sara Ali Khan Gets Candid on Dating",
           url: "https://www.buzzoriginals.com/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo",
         },
         {
           "@type": "ListItem",
-          position: 2,
+          position: 3,
           name: "Maatrubhumi Review: Cast, Plot, Budget, Release Details and Early Reactions",
           url: "https://www.buzzoriginals.com/maatrubhumi-review-cast-plot-release-details",
         },
         {
           "@type": "ListItem",
-          position: 3,
+          position: 4,
           name: "Eetha Movie Review: Shraddha Kapoor Impresses, But Critics Say the Film Is Too Loud",
           url: "https://www.buzzoriginals.com/eetha-movie-review-shraddha-kapoor",
-        },
-        {
-          "@type": "ListItem",
-          position: 4,
-          name: "Shah Rukh Khan and Gauri Khan Reach Lucknow to Bless Rinku Singh and Priya Saroj",
-          url: "https://www.buzzoriginals.com/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding",
         },
         {
           "@type": "ListItem",

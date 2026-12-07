@@ -20,6 +20,16 @@ interface BollywoodArticle {
 
 const bollywoodArticles: BollywoodArticle[] = [
   {
+    id: "3-idiots-2-not-shelved-source-denies-reports",
+    category: "Bollywood & Sequels",
+    title: "Is 3 Idiots 2 Really Shelved? Here Is What We Know",
+    badge: "⚡ Sequel Status",
+    badgeType: "lime",
+    image: "/images/3-idiots-2-not-shelved-source-denies-reports.jpg",
+    href: "/3-idiots-2-not-shelved-source-denies-reports",
+    readOrTime: "4 MIN READ",
+  },
+  {
     id: "koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo",
     category: "Reality TV & Bollywood",
     title: "Koffee With Karan 9: Ibrahim Ali Khan Shows His Hearing Aid, Sara Ali Khan Gets Candid on Dating",
@@ -856,16 +866,16 @@ export default function BollywoodView() {
 
         {/* Lead Section: Latest Bollywood Published Article (Cover Story) + The Last 2-3 Blogs Uploaded Before It */}
         <section className="lead">
-          {/* Cover Story: Latest Published Bollywood Story (KWK 9 Sara & Ibrahim) */}
+          {/* Cover Story: Latest Published Bollywood Story (3 Idiots 2 Update) */}
           <Link
-            href="/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo"
+            href="/3-idiots-2-not-shelved-source-denies-reports"
             className="feature-card group block"
-            aria-label="Read full cover story: Koffee With Karan 9: Ibrahim Ali Khan Shows His Hearing Aid, Sara Ali Khan Gets Candid on Dating"
+            aria-label="Read full cover story: Is 3 Idiots 2 Really Shelved? Here Is What We Know"
           >
             <div className="feature-media relative overflow-hidden">
               <Image
-                src="/images/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo.jpg"
-                alt="KWK 9: Ibrahim Ali Khan Shows Hearing Aid and Sara Ali Khan Gets Candid on Dating"
+                src="/images/3-idiots-2-not-shelved-source-denies-reports.jpg"
+                alt="Is 3 Idiots 2 Really Shelved — Aamir Khan, R Madhavan and Sharman Joshi"
                 fill
                 priority
                 className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
@@ -873,18 +883,18 @@ export default function BollywoodView() {
               />
               <div className="noise" />
               <span className="badge lime feature-tag z-10">
-                ⚡ KWK 9 EPISODE 9
+                ⚡ SEQUEL STATUS CHECK
               </span>
             </div>
             <div className="feature-body">
               <h2 className="disp text-white group-hover:text-[var(--lime)] transition-colors">
-                Koffee With Karan 9: Ibrahim Ali Khan Shows His Hearing Aid, Sara Ali Khan Gets Candid on Dating
+                Is 3 Idiots 2 Really Shelved? Here Is What We Know
               </h2>
               <p>
-                Ibrahim Ali Khan debuts on Koffee With Karan 9 with Sara. See what the promo shows about his hearing aid, Sara&apos;s dating reply and the release date.
+                Reports said 3 Idiots 2 is on hold, but a source says it is very much on. Here is what Hirani, Aamir Khan and the reports say so far.
               </p>
               <div className="meta-row mt-3">
-                <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; REALITY SHOWS</span>
+                <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; SEQUELS</span>
                 <span className="dot-sep">◆</span>
                 <span>4 MIN READ</span>
                 <span className="dot-sep">◆</span>
@@ -895,7 +905,34 @@ export default function BollywoodView() {
 
           {/* Right Stack: The last 2-3 blogs uploaded before the latest one */}
           <div className="stack">
-            {/* Card 1: Maatrubhumi Review */}
+            {/* Card 1: KWK 9 Sara & Ibrahim */}
+            <Link
+              href="/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo"
+              className="card m1 group block"
+            >
+              <div className="card-media relative overflow-hidden">
+                <Image
+                  src="/images/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo.jpg"
+                  alt="KWK 9: Ibrahim Ali Khan Shows Hearing Aid and Sara Ali Khan Gets Candid on Dating"
+                  fill
+                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                  sizes="(max-width: 980px) 100vw, 35vw"
+                />
+                <span className="badge lime z-10 relative">⚡ KWK 9 EPISODE 9</span>
+              </div>
+              <div className="card-body">
+                <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
+                  Koffee With Karan 9: Ibrahim Ali Khan Shows His Hearing Aid, Sara Ali Khan Gets Candid on Dating
+                </h3>
+                <div className="meta-row mt-2">
+                  <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; REALITY SHOWS</span>
+                  <span className="dot-sep">◆</span>
+                  <span>4 MIN READ</span>
+                </div>
+              </div>
+            </Link>
+
+            {/* Card 2: Maatrubhumi Review */}
             <Link
               href="/maatrubhumi-review-cast-plot-release-details"
               className="card m1 group block"
@@ -922,7 +959,7 @@ export default function BollywoodView() {
               </div>
             </Link>
 
-            {/* Card 2: Eetha Movie Review */}
+            {/* Card 3: Eetha Movie Review */}
             <Link
               href="/eetha-movie-review-shraddha-kapoor"
               className="card m1 group block"
@@ -945,33 +982,6 @@ export default function BollywoodView() {
                   <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; MOVIE REVIEW</span>
                   <span className="dot-sep">◆</span>
                   <span>4 MIN READ</span>
-                </div>
-              </div>
-            </Link>
-
-            {/* Card 3: SRK & Gauri Khan in Lucknow for Rinku Singh Wedding */}
-            <Link
-              href="/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding"
-              className="card m1 group block"
-            >
-              <div className="card-media relative overflow-hidden">
-                <Image
-                  src="/images/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding.jpg"
-                  alt="SRK and Gauri Khan Reach Lucknow for Rinku Singh and Priya Saroj's Wedding"
-                  fill
-                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
-                  sizes="(max-width: 980px) 100vw, 35vw"
-                />
-                <span className="badge lime z-10 relative">⚡ LUCKNOW ARRIVAL</span>
-              </div>
-              <div className="card-body">
-                <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
-                  Shah Rukh Khan and Gauri Khan Reach Lucknow to Bless Rinku Singh and Priya Saroj
-                </h3>
-                <div className="meta-row mt-2">
-                  <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; NEWS</span>
-                  <span className="dot-sep">◆</span>
-                  <span>3 MIN READ</span>
                 </div>
               </div>
             </Link>

@@ -185,6 +185,20 @@ export default function Home() {
 
   const editorialArticles: EditorialArticle[] = [
     {
+      id: "3-idiots-2-not-shelved-source-denies-reports",
+      anchorId: "3-idiots-2-status-story",
+      href: "/3-idiots-2-not-shelved-source-denies-reports",
+      title: "Is 3 Idiots 2 Really Shelved? Here Is What We Know",
+      excerpt: "Reports said 3 Idiots 2 is on hold, but a source says it is very much on. Here is what Hirani, Aamir Khan and the reports say so far.",
+      category: "Bollywood",
+      secondaryCategory: "Latest",
+      displayCategory: "BOLLYWOOD & SEQUELS",
+      badge: "Sequel Status",
+      badgeType: "lime",
+      readTime: "4 MIN READ",
+      image: "/images/3-idiots-2-not-shelved-source-denies-reports.jpg",
+    },
+    {
       id: "koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo",
       anchorId: "kwk-9-ibrahim-sara-story",
       href: "/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo",
@@ -1631,15 +1645,15 @@ export default function Home() {
         <section className="hero" id="featured">
           {/* 1. Main Featured Story (Commanding Top Story Presentation) */}
           <Link
-            href="/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo"
+            href="/3-idiots-2-not-shelved-source-denies-reports"
             className="feature-card flex flex-col transition-all hover:border-[var(--lime)] focus-visible:ring-2 focus-visible:ring-[var(--lime)] group"
             style={{ textDecoration: "none", color: "inherit" }}
-            aria-label="Read full article: Koffee With Karan 9: Ibrahim Ali Khan Shows His Hearing Aid, Sara Ali Khan Gets Candid on Dating"
+            aria-label="Read full article: Is 3 Idiots 2 Really Shelved? Here Is What We Know"
           >
             <div className="feature-media" style={{ overflow: "hidden", position: "relative" }}>
               <Image
-                src="/images/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo.jpg"
-                alt="KWK 9: Ibrahim Ali Khan Shows Hearing Aid and Sara Ali Khan Gets Candid on Dating"
+                src="/images/3-idiots-2-not-shelved-source-denies-reports.jpg"
+                alt="Is 3 Idiots 2 Really Shelved — Aamir Khan, R Madhavan and Sharman Joshi"
                 fill
                 priority
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 60vw, 750px"
@@ -1648,46 +1662,46 @@ export default function Home() {
               />
               <div className="noise" style={{ pointerEvents: "none" }}></div>
               <div className="feature-tag flex items-center gap-2">
-                <span className="badge lime">⚡ KWK 9 EPISODE 9</span>
-                <span className="badge pink">Sibling Special</span>
-                <span className="badge">Ibrahim Ali Khan</span>
-                <span className="badge">JioHotstar</span>
+                <span className="badge lime">⚡ SEQUEL STATUS CHECK</span>
+                <span className="badge pink">Trending Report</span>
+                <span className="badge">Aamir Khan</span>
+                <span className="badge">Rajkumar Hirani</span>
               </div>
             </div>
             <div className="feature-body">
               <div className="flex items-center gap-2 mb-2 font-mono text-xs text-[var(--lime)] font-bold tracking-wider uppercase">
-                <span>★ TOP STORY · BOLLYWOOD &amp; REALITY SHOWS</span>
+                <span>★ TOP STORY · BOLLYWOOD &amp; SEQUELS</span>
               </div>
               <h1 className="disp" style={{ color: "#fff" }}>
-                Koffee With Karan 9: Ibrahim Ali Khan Shows His Hearing Aid, Sara Ali Khan Gets Candid on Dating
+                Is 3 Idiots 2 Really Shelved? Here Is What We Know
               </h1>
               <p>
-                Ibrahim Ali Khan debuts on Koffee With Karan 9 with Sara. See what the promo shows about his hearing aid, Sara&apos;s dating reply and the release date.
+                Reports said 3 Idiots 2 is on hold, but a source says it is very much on. Here is what Hirani, Aamir Khan and the reports say so far.
               </p>
 
               {/* Editorial Highlights Box */}
               <div className="feature-highlights">
                 <div className="feature-highlights-header">
                   <span className="w-2 h-2 rounded-full bg-[var(--lime)] animate-pulse inline-block"></span>
-                  <span>Inside KWK 9 Episode 9 — Hearing Aid Reveal, Dating Reply &amp; Dec 9 Release</span>
+                  <span>Inside 3 Idiots 2 Buzz — Mid-Day Report, Filmfare Denial &amp; Hirani Context</span>
                 </div>
                 <ul className="feature-highlights-list">
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">Candid Hearing Aid Moment:</strong> On his KWK debut, Ibrahim shows his hearing aid on camera and says, &ldquo;It has been really hard to reach where I am right now.&rdquo;
+                      <strong className="text-white font-medium">Shelving Claim vs Denial:</strong> Mid-Day reported Hirani paused the script over Akshay Kumar talks, but a source told Filmfare the sequel &ldquo;is very much on.&rdquo;
                     </span>
                   </li>
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">Sara&apos;s Quirky Replies:</strong> Calling dating &ldquo;a slippery topic,&rdquo; Sara drops a cheeky &ldquo;Baap pe gaya hai&rdquo; warning for Ibrahim&apos;s future partner.
+                      <strong className="text-white font-medium">No Official Word Yet:</strong> Neither Rajkumar Hirani, Aamir Khan, nor Vidhu Vinod Chopra Films has released an official statement.
                     </span>
                   </li>
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">Streaming Details:</strong> Episode 9 of the reported final season drops Wednesday, December 9, 2026, at 7 pm on The Peacock Hub on JioHotstar.
+                      <strong className="text-white font-medium">Aamir&apos;s April Confirmation:</strong> Aamir earlier said he heard Abhijat Joshi and Hirani&apos;s story and called it &ldquo;wonderful.&rdquo;
                     </span>
                   </li>
                 </ul>
@@ -1695,14 +1709,14 @@ export default function Home() {
 
               <div className="meta-row mt-auto pt-3 border-t border-white/[0.06] flex items-center justify-between">
                 <div className="flex items-center gap-3">
-                  <span>BOLLYWOOD &amp; REALITY TV</span>
+                  <span>BOLLYWOOD &amp; SEQUELS</span>
                   <span className="dot-sep">◆</span>
                   <span>4 MIN READ</span>
                   <span className="dot-sep">◆</span>
                   <span style={{ color: "var(--lime)" }}>TOP STORY</span>
                 </div>
                 <span className="text-xs font-mono font-bold text-[var(--lime)] hidden sm:inline-flex items-center gap-1 group-hover:translate-x-1 transition-transform">
-                  Read Full Story →
+                  Read Full Report →
                 </span>
               </div>
             </div>
@@ -1718,6 +1732,18 @@ export default function Home() {
               <span className="trend-rank">01</span>
               <div className="trend-text">
                 <Link
+                  href="/3-idiots-2-not-shelved-source-denies-reports"
+                  style={{ color: "inherit" }}
+                >
+                  <h3>3 Idiots 2 Not Shelved? Source calls reports baseless after Mid-Day claim on Rajkumar Hirani &amp; Akshay Kumar</h3>
+                  <span>BOLLYWOOD &amp; SEQUELS</span>
+                </Link>
+              </div>
+            </div>
+            <div className="trend-item">
+              <span className="trend-rank">02</span>
+              <div className="trend-text">
+                <Link
                   href="/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo"
                   style={{ color: "inherit" }}
                 >
@@ -1727,7 +1753,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">02</span>
+              <span className="trend-rank">03</span>
               <div className="trend-text">
                 <Link
                   href="/maatrubhumi-review-cast-plot-release-details"
@@ -1739,7 +1765,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">03</span>
+              <span className="trend-rank">04</span>
               <div className="trend-text">
                 <Link
                   href="/eetha-movie-review-shraddha-kapoor"
@@ -1751,7 +1777,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">04</span>
+              <span className="trend-rank">05</span>
               <div className="trend-text">
                 <Link
                   href="/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding"
@@ -1763,7 +1789,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">05</span>
+              <span className="trend-rank">06</span>
               <div className="trend-text">
                 <Link
                   href="/kabhi-khushi-kabhie-gham-re-release-date"
@@ -1775,7 +1801,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">06</span>
+              <span className="trend-rank">07</span>
               <div className="trend-text">
                 <Link
                   href="/tedhi-hain-par-meri-hain-shooting-wrap"
@@ -1787,7 +1813,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">07</span>
+              <span className="trend-rank">08</span>
               <div className="trend-text">
                 <Link
                   href="/panchayat-season-5-review"
@@ -1799,7 +1825,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">08</span>
+              <span className="trend-rank">09</span>
               <div className="trend-text">
                 <Link
                   href="/yeh-prem-mol-liya-recovers-budget-non-theatrical-deals"
@@ -1811,7 +1837,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">09</span>
+              <span className="trend-rank">10</span>
               <div className="trend-text">
                 <Link
                   href="/the-vvaan-2-announced-ektaa-kapoor-chhath"
@@ -1819,18 +1845,6 @@ export default function Home() {
                 >
                   <h3>The Vvaan 2 is official: Ektaa Kapoor announces sequel on Chhath with “World of Vvaan” universe plans</h3>
                   <span>BOLLYWOOD &amp; SEQUELS</span>
-                </Link>
-              </div>
-            </div>
-            <div className="trend-item">
-              <span className="trend-rank">10</span>
-              <div className="trend-text">
-                <Link
-                  href="/raghu-ram-returns-roadies-rebirth-12-years"
-                  style={{ color: "inherit" }}
-                >
-                  <h3>Raghu Ram returns to Roadies after 12 years with a warning: “Be careful what you wish for!” in Roadies Rebirth</h3>
-                  <span>REALITY SHOWS</span>
                 </Link>
               </div>
             </div>
