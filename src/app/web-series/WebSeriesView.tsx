@@ -22,6 +22,18 @@ interface WebSeriesArticle {
 // All verified web series and OTT articles in reverse chronological order
 const webSeriesArticles: WebSeriesArticle[] = [
   {
+    id: "top-5-indian-web-series-2026-ranked",
+    category: "OTT Rankings 2026",
+    title: "Top 5 Indian Web Series of 2026: We Compared the Lists and Ranked Them",
+    badge: "2026 Rankings",
+    badgeType: "lime",
+    image: "/images/top-5-indian-web-series-2026-ranked.jpg",
+    href: "/top-5-indian-web-series-2026-ranked",
+    readOrTime: "5 MIN READ",
+    excerpt:
+      "We compared Filmfare, Ormax and Hollywood Reporter India to rank the top 5 Indian web series of 2026. See why Made in India: A Titan Story is number one.",
+  },
+  {
     id: "panchayat-season-5-review",
     category: "Prime Video Original",
     title: "Panchayat Season 5 Review: Story, Cast, Critic Ratings and Is It Worth Watching?",
@@ -260,7 +272,9 @@ export default function WebSeriesView() {
                 <span>{webSeriesArticles[0].readOrTime}</span>
                 <span className="dot-sep">◆</span>
                 <span className="text-[var(--magenta)] font-bold">
-                  STREAMING NOW
+                  {webSeriesArticles[0].id === "top-5-indian-web-series-2026-ranked"
+                    ? "TOP PICKS 2026"
+                    : "STREAMING NOW"}
                 </span>
               </div>
             </div>

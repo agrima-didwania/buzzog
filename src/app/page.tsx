@@ -185,6 +185,20 @@ export default function Home() {
 
   const editorialArticles: EditorialArticle[] = [
     {
+      id: "top-5-indian-web-series-2026-ranked",
+      anchorId: "top-5-web-series-2026-story",
+      href: "/top-5-indian-web-series-2026-ranked",
+      title: "Top 5 Indian Web Series of 2026: We Compared the Lists and Ranked Them",
+      excerpt: "We compared Filmfare, Ormax and Hollywood Reporter India to rank the top 5 Indian web series of 2026. See why Made in India: A Titan Story is number one.",
+      category: "Web Series",
+      secondaryCategory: "Latest",
+      displayCategory: "WEB SERIES & OTT",
+      badge: "2026 Rankings",
+      badgeType: "lime",
+      readTime: "5 MIN READ",
+      image: "/images/top-5-indian-web-series-2026-ranked.jpg",
+    },
+    {
       id: "shraddha-kapoor-teary-eetha-theatre-visit-fans",
       anchorId: "shraddha-kapoor-eetha-visit-story",
       href: "/shraddha-kapoor-teary-eetha-theatre-visit-fans",
@@ -1659,15 +1673,15 @@ export default function Home() {
         <section className="hero" id="featured">
           {/* 1. Main Featured Story (Commanding Top Story Presentation) */}
           <Link
-            href="/shraddha-kapoor-teary-eetha-theatre-visit-fans"
+            href="/top-5-indian-web-series-2026-ranked"
             className="feature-card flex flex-col transition-all hover:border-[var(--lime)] focus-visible:ring-2 focus-visible:ring-[var(--lime)] group"
             style={{ textDecoration: "none", color: "inherit" }}
-            aria-label="Read full article: Shraddha Kapoor Gets Teary-Eyed at Eetha Screening, Thanks Fans for Their Love"
+            aria-label="Read full article: Top 5 Indian Web Series of 2026: We Compared the Lists and Ranked Them"
           >
             <div className="feature-media" style={{ overflow: "hidden", position: "relative" }}>
               <Image
-                src="/images/shraddha-kapoor-teary-eetha-theatre-visit-fans.jpg"
-                alt="Shraddha Kapoor Gets Teary-Eyed at Eetha Screening, Thanks Fans for Their Love"
+                src="/images/top-5-indian-web-series-2026-ranked.jpg"
+                alt="Top 5 Indian Web Series of 2026: Made in India A Titan Story, Taskaree, Operation Safed Sagar, Pritam and Pedro, and Chiraiya"
                 fill
                 priority
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 60vw, 750px"
@@ -1676,46 +1690,45 @@ export default function Home() {
               />
               <div className="noise" style={{ pointerEvents: "none" }}></div>
               <div className="feature-tag flex items-center gap-2">
-                <span className="badge lime">⚡ BOLLYWOOD &amp; BOX OFFICE</span>
-                <span className="badge pink">Theatre Reaction</span>
-                <span className="badge">Shraddha Kapoor</span>
-                <span className="badge">Eetha</span>
+                <span className="badge lime">📺 WEB SERIES &amp; OTT</span>
+                <span className="badge pink">2026 Rankings</span>
+                <span className="badge">Ormax · Filmfare · THR India</span>
               </div>
             </div>
             <div className="feature-body">
               <div className="flex items-center gap-2 mb-2 font-mono text-xs text-[var(--lime)] font-bold tracking-wider uppercase">
-                <span>★ TOP STORY · BOLLYWOOD &amp; BOX OFFICE</span>
+                <span>★ TOP STORY · WEB SERIES &amp; OTT</span>
               </div>
               <h1 className="disp" style={{ color: "#fff" }}>
-                Shraddha Kapoor Gets Teary-Eyed at Eetha Screening, Thanks Fans for Their Love
+                Top 5 Indian Web Series of 2026: We Compared the Lists and Ranked Them
               </h1>
               <p>
-                Shraddha Kapoor got teary during a surprise Eetha theatre visit and thanked fans. Read what she said, box office update and Siddhanth&apos;s reaction.
+                We compared Filmfare, Ormax and Hollywood Reporter India to rank the top 5 Indian web series of 2026. See why Made in India: A Titan Story is number one.
               </p>
 
               {/* Editorial Highlights Box */}
               <div className="feature-highlights">
                 <div className="feature-highlights-header">
                   <span className="w-2 h-2 rounded-full bg-[var(--lime)] animate-pulse inline-block"></span>
-                  <span>Inside Eetha Screening Moment — Fan Cheers, Siddhanth Kapoor &amp; Weekend Box Office</span>
+                  <span>2026 OTT Scorecard — Experts vs Viewers Across Prime Video, Netflix &amp; JioHotstar</span>
                 </div>
                 <ul className="feature-highlights-list">
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">Surprise Theatre Visits:</strong> After Thane on Saturday, Shraddha walked into a Mumbai cinema unannounced and wiped away tears as fans cheered.
+                      <strong className="text-white font-medium">#1 Made in India – A Titan Story:</strong> Tops Filmfare &amp; THR India, ranks #2 on Ormax, and won Best Web Series (OTT) at IFFI 2026.
                     </span>
                   </li>
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">Brother&apos;s Tribute:</strong> Siddhanth Kapoor broke down in a viral hug clip while Randeep Hooda cheered, later posting &ldquo;Take a bow Queen.&rdquo;
+                      <strong className="text-white font-medium">Viewers&apos; Choice vs Critics:</strong> Rajkumar Hirani&apos;s Pritam and Pedro leads Ormax with 23.5M viewers but lands at #4 due to split reviews.
                     </span>
                   </li>
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">Box Office Jump:</strong> Early trackers put the 3-day India net total at ₹28.09–₹28.90 crore as Eetha moves ahead of Maatrubhumi on Day 3.
+                      <strong className="text-white font-medium">Zero Returning Franchises:</strong> Taskaree (#2), Operation Safed Sagar (#3), and Chiraiya (#5) join a year where original stories beat sequels.
                     </span>
                   </li>
                 </ul>
@@ -1723,9 +1736,9 @@ export default function Home() {
 
               <div className="meta-row mt-auto pt-3 border-t border-white/[0.06] flex items-center justify-between">
                 <div className="flex items-center gap-3">
-                  <span>BOLLYWOOD &amp; BOX OFFICE</span>
+                  <span>WEB SERIES &amp; OTT</span>
                   <span className="dot-sep">◆</span>
-                  <span>4 MIN READ</span>
+                  <span>5 MIN READ</span>
                   <span className="dot-sep">◆</span>
                   <span style={{ color: "var(--lime)" }}>TOP STORY</span>
                 </div>
@@ -1746,6 +1759,18 @@ export default function Home() {
               <span className="trend-rank">01</span>
               <div className="trend-text">
                 <Link
+                  href="/top-5-indian-web-series-2026-ranked"
+                  style={{ color: "inherit" }}
+                >
+                  <h3>Top 5 Indian Web Series 2026: Made in India tops experts &amp; Ormax, Taskaree #2 &amp; Pritam and Pedro hits 23.5M</h3>
+                  <span>WEB SERIES &amp; OTT</span>
+                </Link>
+              </div>
+            </div>
+            <div className="trend-item">
+              <span className="trend-rank">02</span>
+              <div className="trend-text">
+                <Link
                   href="/shraddha-kapoor-teary-eetha-theatre-visit-fans"
                   style={{ color: "inherit" }}
                 >
@@ -1755,7 +1780,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">02</span>
+              <span className="trend-rank">03</span>
               <div className="trend-text">
                 <Link
                   href="/3-idiots-2-not-shelved-source-denies-reports"
@@ -1767,7 +1792,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">03</span>
+              <span className="trend-rank">04</span>
               <div className="trend-text">
                 <Link
                   href="/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo"
@@ -1779,7 +1804,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">04</span>
+              <span className="trend-rank">05</span>
               <div className="trend-text">
                 <Link
                   href="/maatrubhumi-review-cast-plot-release-details"
@@ -1791,7 +1816,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">05</span>
+              <span className="trend-rank">06</span>
               <div className="trend-text">
                 <Link
                   href="/eetha-movie-review-shraddha-kapoor"
@@ -1803,7 +1828,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">06</span>
+              <span className="trend-rank">07</span>
               <div className="trend-text">
                 <Link
                   href="/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding"
@@ -1815,7 +1840,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">07</span>
+              <span className="trend-rank">08</span>
               <div className="trend-text">
                 <Link
                   href="/kabhi-khushi-kabhie-gham-re-release-date"
@@ -1827,7 +1852,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">08</span>
+              <span className="trend-rank">09</span>
               <div className="trend-text">
                 <Link
                   href="/tedhi-hain-par-meri-hain-shooting-wrap"
@@ -1839,7 +1864,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">09</span>
+              <span className="trend-rank">10</span>
               <div className="trend-text">
                 <Link
                   href="/panchayat-season-5-review"
@@ -1847,18 +1872,6 @@ export default function Home() {
                 >
                   <h3>Panchayat Season 5 Review: Story, Cast, Critic Ratings (2.5–3.5/5) &amp; Is It Worth Watching?</h3>
                   <span>WEB SERIES REVIEW</span>
-                </Link>
-              </div>
-            </div>
-            <div className="trend-item">
-              <span className="trend-rank">10</span>
-              <div className="trend-text">
-                <Link
-                  href="/yeh-prem-mol-liya-recovers-budget-non-theatrical-deals"
-                  style={{ color: "inherit" }}
-                >
-                  <h3>Yeh Prem Mol Liya recovers ₹61 cr budget with ₹70 cr OTT, music &amp; TV deals before release: Full breakup</h3>
-                  <span>BOLLYWOOD &amp; BOX OFFICE</span>
                 </Link>
               </div>
             </div>

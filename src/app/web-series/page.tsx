@@ -6,6 +6,14 @@ export const metadata: Metadata = {
   description:
     "Web Series coverage from Buzz Originals — raw, unfiltered, built for the group chat. OTT releases, streaming scoops, recaps and verdicts across Prime Video, Netflix, JioHotstar, ZEE5 and SonyLIV.",
   keywords: [
+    "top 5 Indian web series 2026",
+    "best Indian web series 2026",
+    "Made in India A Titan Story",
+    "Pritam and Pedro",
+    "Chiraiya web series",
+    "Taskaree",
+    "Operation Safed Sagar",
+    "Ormax web series ranking",
     "Student of the Year After Dark review",
     "Shanaya Kapoor web series",
     "Student of the Year After Dark cast",
@@ -90,27 +98,27 @@ export const metadata: Metadata = {
     canonical: "/web-series",
   },
   openGraph: {
-    title: "Web Series — Buzz Originals | OTT Binge Guides, Recaps & Streaming Reviews",
+    title: "Top 5 Indian Web Series 2026: Ranked by Experts and Viewers | Buzz Originals",
     description:
-      "Web Series coverage from Buzz Originals — raw, unfiltered, built for the group chat. OTT releases, streaming scoops, recaps and verdicts across Prime Video, Netflix, JioHotstar, ZEE5 and SonyLIV.",
+      "We compared Filmfare, Ormax and Hollywood Reporter India to rank the top 5 Indian web series of 2026. See why Made in India: A Titan Story is number one.",
     url: "https://www.buzzoriginals.com/web-series",
     siteName: "Buzz Originals",
     images: [
       {
-        url: "/images/panchayat-season-5-review.jpg",
+        url: "/images/top-5-indian-web-series-2026-ranked.jpg",
         width: 1024,
         height: 576,
-        alt: "Panchayat Season 5 Review — Story, Cast, Critic Ratings & Is It Worth Watching?",
+        alt: "Top 5 Indian Web Series of 2026: Made in India A Titan Story, Taskaree, Operation Safed Sagar, Pritam and Pedro, and Chiraiya",
       },
     ],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Web Series — Buzz Originals",
+    title: "Top 5 Indian Web Series 2026: Ranked by Experts and Viewers",
     description:
-      "Raw, unfiltered Web Series coverage of OTT releases, streaming scoops, recaps and verdicts.",
-    images: ["/images/panchayat-season-5-review.jpg"],
+      "We compared Filmfare, Ormax and Hollywood Reporter India to rank the top 5 Indian web series of 2026. See why Made in India: A Titan Story is number one.",
+    images: ["/images/top-5-indian-web-series-2026-ranked.jpg"],
   },
 };
 
@@ -137,18 +145,24 @@ export default function WebSeriesPage() {
         {
           "@type": "ListItem",
           position: 1,
+          name: "Top 5 Indian Web Series of 2026: We Compared the Lists and Ranked Them",
+          url: "https://www.buzzoriginals.com/top-5-indian-web-series-2026-ranked",
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
           name: "Panchayat Season 5 Review: Story, Cast, Critic Ratings and Is It Worth Watching?",
           url: "https://www.buzzoriginals.com/panchayat-season-5-review",
         },
         {
           "@type": "ListItem",
-          position: 2,
+          position: 3,
           name: "Panchayat Season 5 Is Streaming Today: Here Is Everything to Know",
           url: "https://www.buzzoriginals.com/panchayat-season-5-release-date-3-december",
         },
         {
           "@type": "ListItem",
-          position: 3,
+          position: 4,
           name: "Student of the Year: After Dark Review – Shanaya Kapoor’s Dark Campus Thriller Gets Mixed Reactions",
           url: "https://www.buzzoriginals.com/student-of-the-year-after-dark-review",
         },
