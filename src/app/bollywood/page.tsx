@@ -6,6 +6,11 @@ export const metadata: Metadata = {
   description:
     "Bollywood coverage from Buzz Originals — raw, unfiltered, built for the group chat. Red carpets, rumours, airport looks and exclusives.",
   keywords: [
+    "Shraddha Kapoor Eetha",
+    "Eetha theatre visit",
+    "Shraddha Kapoor emotional video",
+    "Eetha box office collection",
+    "Siddhanth Kapoor Eetha",
     "3 Idiots 2",
     "3 Idiots sequel",
     "3 Idiots 2 shelved",
@@ -641,27 +646,27 @@ export const metadata: Metadata = {
     canonical: "/bollywood",
   },
   openGraph: {
-    title: "3 Idiots 2 Not Shelved? Source Denies Reports | Buzz OG",
+    title: "Shraddha Kapoor Cries at Eetha Theatre Visit, Thanks Fans | Buzz Originals",
     description:
-      "Reports said 3 Idiots 2 is on hold, but a source says it is very much on. Here is what Hirani, Aamir Khan and the reports say so far.",
+      "Shraddha Kapoor got teary during a surprise Eetha theatre visit and thanked fans. Read what she said, box office update and Siddhanth's reaction.",
     url: "https://www.buzzoriginals.com/bollywood",
     siteName: "Buzz Originals",
     images: [
       {
-        url: "/images/3-idiots-2-not-shelved-source-denies-reports.jpg",
+        url: "/images/shraddha-kapoor-teary-eetha-theatre-visit-fans.jpg",
         width: 1024,
         height: 576,
-        alt: "Is 3 Idiots 2 Really Shelved? Here Is What We Know — Aamir Khan, R Madhavan and Sharman Joshi",
+        alt: "Shraddha Kapoor Gets Teary-Eyed at Eetha Screening, Thanks Fans for Their Love",
       },
     ],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "3 Idiots 2 Not Shelved? Source Denies Reports | Buzz OG",
+    title: "Shraddha Kapoor Cries at Eetha Theatre Visit, Thanks Fans",
     description:
-      "Reports said 3 Idiots 2 is on hold, but a source says it is very much on. Here is what Hirani, Aamir Khan and the reports say so far.",
-    images: ["/images/3-idiots-2-not-shelved-source-denies-reports.jpg"],
+      "Shraddha Kapoor got teary during a surprise Eetha theatre visit and thanked fans. Read what she said, box office update and Siddhanth's reaction.",
+    images: ["/images/shraddha-kapoor-teary-eetha-theatre-visit-fans.jpg"],
   },
 };
 
@@ -688,26 +693,26 @@ export default function BollywoodPage() {
         {
           "@type": "ListItem",
           position: 1,
+          name: "Shraddha Kapoor Gets Teary-Eyed at Eetha Screening, Thanks Fans for Their Love",
+          url: "https://www.buzzoriginals.com/shraddha-kapoor-teary-eetha-theatre-visit-fans",
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
           name: "Is 3 Idiots 2 Really Shelved? Here Is What We Know",
           url: "https://www.buzzoriginals.com/3-idiots-2-not-shelved-source-denies-reports",
         },
         {
           "@type": "ListItem",
-          position: 2,
+          position: 3,
           name: "Koffee With Karan 9: Ibrahim Ali Khan Shows His Hearing Aid, Sara Ali Khan Gets Candid on Dating",
           url: "https://www.buzzoriginals.com/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo",
         },
         {
           "@type": "ListItem",
-          position: 3,
+          position: 4,
           name: "Maatrubhumi Review: Cast, Plot, Budget, Release Details and Early Reactions",
           url: "https://www.buzzoriginals.com/maatrubhumi-review-cast-plot-release-details",
-        },
-        {
-          "@type": "ListItem",
-          position: 4,
-          name: "Eetha Movie Review: Shraddha Kapoor Impresses, But Critics Say the Film Is Too Loud",
-          url: "https://www.buzzoriginals.com/eetha-movie-review-shraddha-kapoor",
         },
         {
           "@type": "ListItem",

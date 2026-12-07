@@ -185,6 +185,20 @@ export default function Home() {
 
   const editorialArticles: EditorialArticle[] = [
     {
+      id: "shraddha-kapoor-teary-eetha-theatre-visit-fans",
+      anchorId: "shraddha-kapoor-eetha-visit-story",
+      href: "/shraddha-kapoor-teary-eetha-theatre-visit-fans",
+      title: "Shraddha Kapoor Gets Teary-Eyed at Eetha Screening, Thanks Fans for Their Love",
+      excerpt: "Shraddha Kapoor got teary during a surprise Eetha theatre visit and thanked fans. Read what she said, box office update and Siddhanth's reaction.",
+      category: "Bollywood",
+      secondaryCategory: "Latest",
+      displayCategory: "BOLLYWOOD & BOX OFFICE",
+      badge: "Theatre Reaction",
+      badgeType: "lime",
+      readTime: "4 MIN READ",
+      image: "/images/shraddha-kapoor-teary-eetha-theatre-visit-fans.jpg",
+    },
+    {
       id: "3-idiots-2-not-shelved-source-denies-reports",
       anchorId: "3-idiots-2-status-story",
       href: "/3-idiots-2-not-shelved-source-denies-reports",
@@ -1645,15 +1659,15 @@ export default function Home() {
         <section className="hero" id="featured">
           {/* 1. Main Featured Story (Commanding Top Story Presentation) */}
           <Link
-            href="/3-idiots-2-not-shelved-source-denies-reports"
+            href="/shraddha-kapoor-teary-eetha-theatre-visit-fans"
             className="feature-card flex flex-col transition-all hover:border-[var(--lime)] focus-visible:ring-2 focus-visible:ring-[var(--lime)] group"
             style={{ textDecoration: "none", color: "inherit" }}
-            aria-label="Read full article: Is 3 Idiots 2 Really Shelved? Here Is What We Know"
+            aria-label="Read full article: Shraddha Kapoor Gets Teary-Eyed at Eetha Screening, Thanks Fans for Their Love"
           >
             <div className="feature-media" style={{ overflow: "hidden", position: "relative" }}>
               <Image
-                src="/images/3-idiots-2-not-shelved-source-denies-reports.jpg"
-                alt="Is 3 Idiots 2 Really Shelved — Aamir Khan, R Madhavan and Sharman Joshi"
+                src="/images/shraddha-kapoor-teary-eetha-theatre-visit-fans.jpg"
+                alt="Shraddha Kapoor Gets Teary-Eyed at Eetha Screening, Thanks Fans for Their Love"
                 fill
                 priority
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 60vw, 750px"
@@ -1662,46 +1676,46 @@ export default function Home() {
               />
               <div className="noise" style={{ pointerEvents: "none" }}></div>
               <div className="feature-tag flex items-center gap-2">
-                <span className="badge lime">⚡ SEQUEL STATUS CHECK</span>
-                <span className="badge pink">Trending Report</span>
-                <span className="badge">Aamir Khan</span>
-                <span className="badge">Rajkumar Hirani</span>
+                <span className="badge lime">⚡ BOLLYWOOD &amp; BOX OFFICE</span>
+                <span className="badge pink">Theatre Reaction</span>
+                <span className="badge">Shraddha Kapoor</span>
+                <span className="badge">Eetha</span>
               </div>
             </div>
             <div className="feature-body">
               <div className="flex items-center gap-2 mb-2 font-mono text-xs text-[var(--lime)] font-bold tracking-wider uppercase">
-                <span>★ TOP STORY · BOLLYWOOD &amp; SEQUELS</span>
+                <span>★ TOP STORY · BOLLYWOOD &amp; BOX OFFICE</span>
               </div>
               <h1 className="disp" style={{ color: "#fff" }}>
-                Is 3 Idiots 2 Really Shelved? Here Is What We Know
+                Shraddha Kapoor Gets Teary-Eyed at Eetha Screening, Thanks Fans for Their Love
               </h1>
               <p>
-                Reports said 3 Idiots 2 is on hold, but a source says it is very much on. Here is what Hirani, Aamir Khan and the reports say so far.
+                Shraddha Kapoor got teary during a surprise Eetha theatre visit and thanked fans. Read what she said, box office update and Siddhanth&apos;s reaction.
               </p>
 
               {/* Editorial Highlights Box */}
               <div className="feature-highlights">
                 <div className="feature-highlights-header">
                   <span className="w-2 h-2 rounded-full bg-[var(--lime)] animate-pulse inline-block"></span>
-                  <span>Inside 3 Idiots 2 Buzz — Mid-Day Report, Filmfare Denial &amp; Hirani Context</span>
+                  <span>Inside Eetha Screening Moment — Fan Cheers, Siddhanth Kapoor &amp; Weekend Box Office</span>
                 </div>
                 <ul className="feature-highlights-list">
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">Shelving Claim vs Denial:</strong> Mid-Day reported Hirani paused the script over Akshay Kumar talks, but a source told Filmfare the sequel &ldquo;is very much on.&rdquo;
+                      <strong className="text-white font-medium">Surprise Theatre Visits:</strong> After Thane on Saturday, Shraddha walked into a Mumbai cinema unannounced and wiped away tears as fans cheered.
                     </span>
                   </li>
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">No Official Word Yet:</strong> Neither Rajkumar Hirani, Aamir Khan, nor Vidhu Vinod Chopra Films has released an official statement.
+                      <strong className="text-white font-medium">Brother&apos;s Tribute:</strong> Siddhanth Kapoor broke down in a viral hug clip while Randeep Hooda cheered, later posting &ldquo;Take a bow Queen.&rdquo;
                     </span>
                   </li>
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">Aamir&apos;s April Confirmation:</strong> Aamir earlier said he heard Abhijat Joshi and Hirani&apos;s story and called it &ldquo;wonderful.&rdquo;
+                      <strong className="text-white font-medium">Box Office Jump:</strong> Early trackers put the 3-day India net total at ₹28.09–₹28.90 crore as Eetha moves ahead of Maatrubhumi on Day 3.
                     </span>
                   </li>
                 </ul>
@@ -1709,7 +1723,7 @@ export default function Home() {
 
               <div className="meta-row mt-auto pt-3 border-t border-white/[0.06] flex items-center justify-between">
                 <div className="flex items-center gap-3">
-                  <span>BOLLYWOOD &amp; SEQUELS</span>
+                  <span>BOLLYWOOD &amp; BOX OFFICE</span>
                   <span className="dot-sep">◆</span>
                   <span>4 MIN READ</span>
                   <span className="dot-sep">◆</span>
@@ -1732,6 +1746,18 @@ export default function Home() {
               <span className="trend-rank">01</span>
               <div className="trend-text">
                 <Link
+                  href="/shraddha-kapoor-teary-eetha-theatre-visit-fans"
+                  style={{ color: "inherit" }}
+                >
+                  <h3>Shraddha Kapoor cries at Eetha Mumbai screening: fan quotes, Siddhanth&apos;s hug &amp; ₹28.9 Cr weekend estimates</h3>
+                  <span>BOLLYWOOD &amp; BOX OFFICE</span>
+                </Link>
+              </div>
+            </div>
+            <div className="trend-item">
+              <span className="trend-rank">02</span>
+              <div className="trend-text">
+                <Link
                   href="/3-idiots-2-not-shelved-source-denies-reports"
                   style={{ color: "inherit" }}
                 >
@@ -1741,7 +1767,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">02</span>
+              <span className="trend-rank">03</span>
               <div className="trend-text">
                 <Link
                   href="/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo"
@@ -1753,7 +1779,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">03</span>
+              <span className="trend-rank">04</span>
               <div className="trend-text">
                 <Link
                   href="/maatrubhumi-review-cast-plot-release-details"
@@ -1765,7 +1791,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">04</span>
+              <span className="trend-rank">05</span>
               <div className="trend-text">
                 <Link
                   href="/eetha-movie-review-shraddha-kapoor"
@@ -1777,7 +1803,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">05</span>
+              <span className="trend-rank">06</span>
               <div className="trend-text">
                 <Link
                   href="/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding"
@@ -1789,7 +1815,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">06</span>
+              <span className="trend-rank">07</span>
               <div className="trend-text">
                 <Link
                   href="/kabhi-khushi-kabhie-gham-re-release-date"
@@ -1801,7 +1827,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">07</span>
+              <span className="trend-rank">08</span>
               <div className="trend-text">
                 <Link
                   href="/tedhi-hain-par-meri-hain-shooting-wrap"
@@ -1813,7 +1839,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">08</span>
+              <span className="trend-rank">09</span>
               <div className="trend-text">
                 <Link
                   href="/panchayat-season-5-review"
@@ -1825,7 +1851,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">09</span>
+              <span className="trend-rank">10</span>
               <div className="trend-text">
                 <Link
                   href="/yeh-prem-mol-liya-recovers-budget-non-theatrical-deals"
@@ -1833,18 +1859,6 @@ export default function Home() {
                 >
                   <h3>Yeh Prem Mol Liya recovers ₹61 cr budget with ₹70 cr OTT, music &amp; TV deals before release: Full breakup</h3>
                   <span>BOLLYWOOD &amp; BOX OFFICE</span>
-                </Link>
-              </div>
-            </div>
-            <div className="trend-item">
-              <span className="trend-rank">10</span>
-              <div className="trend-text">
-                <Link
-                  href="/the-vvaan-2-announced-ektaa-kapoor-chhath"
-                  style={{ color: "inherit" }}
-                >
-                  <h3>The Vvaan 2 is official: Ektaa Kapoor announces sequel on Chhath with “World of Vvaan” universe plans</h3>
-                  <span>BOLLYWOOD &amp; SEQUELS</span>
                 </Link>
               </div>
             </div>

@@ -20,6 +20,16 @@ interface BollywoodArticle {
 
 const bollywoodArticles: BollywoodArticle[] = [
   {
+    id: "shraddha-kapoor-teary-eetha-theatre-visit-fans",
+    category: "Bollywood & Box Office",
+    title: "Shraddha Kapoor Gets Teary-Eyed at Eetha Screening, Thanks Fans for Their Love",
+    badge: "⚡ Theatre Reaction",
+    badgeType: "lime",
+    image: "/images/shraddha-kapoor-teary-eetha-theatre-visit-fans.jpg",
+    href: "/shraddha-kapoor-teary-eetha-theatre-visit-fans",
+    readOrTime: "4 MIN READ",
+  },
+  {
     id: "3-idiots-2-not-shelved-source-denies-reports",
     category: "Bollywood & Sequels",
     title: "Is 3 Idiots 2 Really Shelved? Here Is What We Know",
@@ -866,16 +876,16 @@ export default function BollywoodView() {
 
         {/* Lead Section: Latest Bollywood Published Article (Cover Story) + The Last 2-3 Blogs Uploaded Before It */}
         <section className="lead">
-          {/* Cover Story: Latest Published Bollywood Story (3 Idiots 2 Update) */}
+          {/* Cover Story: Latest Published Bollywood Story (Shraddha Kapoor Eetha Theatre Visit) */}
           <Link
-            href="/3-idiots-2-not-shelved-source-denies-reports"
+            href="/shraddha-kapoor-teary-eetha-theatre-visit-fans"
             className="feature-card group block"
-            aria-label="Read full cover story: Is 3 Idiots 2 Really Shelved? Here Is What We Know"
+            aria-label="Read full cover story: Shraddha Kapoor Gets Teary-Eyed at Eetha Screening, Thanks Fans for Their Love"
           >
             <div className="feature-media relative overflow-hidden">
               <Image
-                src="/images/3-idiots-2-not-shelved-source-denies-reports.jpg"
-                alt="Is 3 Idiots 2 Really Shelved — Aamir Khan, R Madhavan and Sharman Joshi"
+                src="/images/shraddha-kapoor-teary-eetha-theatre-visit-fans.jpg"
+                alt="Shraddha Kapoor Gets Teary-Eyed at Eetha Screening, Thanks Fans for Their Love"
                 fill
                 priority
                 className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
@@ -883,18 +893,18 @@ export default function BollywoodView() {
               />
               <div className="noise" />
               <span className="badge lime feature-tag z-10">
-                ⚡ SEQUEL STATUS CHECK
+                ⚡ THEATRE REACTION
               </span>
             </div>
             <div className="feature-body">
               <h2 className="disp text-white group-hover:text-[var(--lime)] transition-colors">
-                Is 3 Idiots 2 Really Shelved? Here Is What We Know
+                Shraddha Kapoor Gets Teary-Eyed at Eetha Screening, Thanks Fans for Their Love
               </h2>
               <p>
-                Reports said 3 Idiots 2 is on hold, but a source says it is very much on. Here is what Hirani, Aamir Khan and the reports say so far.
+                Shraddha Kapoor got teary during a surprise Eetha theatre visit and thanked fans. Read what she said, box office update and Siddhanth&apos;s reaction.
               </p>
               <div className="meta-row mt-3">
-                <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; SEQUELS</span>
+                <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; BOX OFFICE</span>
                 <span className="dot-sep">◆</span>
                 <span>4 MIN READ</span>
                 <span className="dot-sep">◆</span>
@@ -905,7 +915,34 @@ export default function BollywoodView() {
 
           {/* Right Stack: The last 2-3 blogs uploaded before the latest one */}
           <div className="stack">
-            {/* Card 1: KWK 9 Sara & Ibrahim */}
+            {/* Card 1: 3 Idiots 2 Update */}
+            <Link
+              href="/3-idiots-2-not-shelved-source-denies-reports"
+              className="card m1 group block"
+            >
+              <div className="card-media relative overflow-hidden">
+                <Image
+                  src="/images/3-idiots-2-not-shelved-source-denies-reports.jpg"
+                  alt="Is 3 Idiots 2 Really Shelved — Aamir Khan, R Madhavan and Sharman Joshi"
+                  fill
+                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                  sizes="(max-width: 980px) 100vw, 35vw"
+                />
+                <span className="badge lime z-10 relative">⚡ SEQUEL STATUS</span>
+              </div>
+              <div className="card-body">
+                <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
+                  Is 3 Idiots 2 Really Shelved? Here Is What We Know
+                </h3>
+                <div className="meta-row mt-2">
+                  <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; SEQUELS</span>
+                  <span className="dot-sep">◆</span>
+                  <span>4 MIN READ</span>
+                </div>
+              </div>
+            </Link>
+
+            {/* Card 2: KWK 9 Sara & Ibrahim */}
             <Link
               href="/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo"
               className="card m1 group block"
@@ -932,7 +969,7 @@ export default function BollywoodView() {
               </div>
             </Link>
 
-            {/* Card 2: Maatrubhumi Review */}
+            {/* Card 3: Maatrubhumi Review */}
             <Link
               href="/maatrubhumi-review-cast-plot-release-details"
               className="card m1 group block"
@@ -950,33 +987,6 @@ export default function BollywoodView() {
               <div className="card-body">
                 <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
                   Maatrubhumi Review: Cast, Plot, Budget, Release Details and Early Reactions
-                </h3>
-                <div className="meta-row mt-2">
-                  <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; MOVIE REVIEW</span>
-                  <span className="dot-sep">◆</span>
-                  <span>4 MIN READ</span>
-                </div>
-              </div>
-            </Link>
-
-            {/* Card 3: Eetha Movie Review */}
-            <Link
-              href="/eetha-movie-review-shraddha-kapoor"
-              className="card m1 group block"
-            >
-              <div className="card-media relative overflow-hidden">
-                <Image
-                  src="/images/eetha-movie-review-shraddha-kapoor.jpg"
-                  alt="Eetha Movie Review — Shraddha Kapoor Leads Laxman Utekar's Lavani Drama"
-                  fill
-                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
-                  sizes="(max-width: 980px) 100vw, 35vw"
-                />
-                <span className="badge lime z-10 relative">⚡ MOVIE REVIEW</span>
-              </div>
-              <div className="card-body">
-                <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
-                  Eetha Movie Review: Shraddha Kapoor Impresses, But Critics Say the Film Is Too Loud
                 </h3>
                 <div className="meta-row mt-2">
                   <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; MOVIE REVIEW</span>
