@@ -132,12 +132,12 @@ const bollywoodArticles: BollywoodArticle[] = [
   {
     id: "sharad-kapoor-hollywood-film-offer",
     category: "Comeback & Scoop",
-    title: "Sharad Kapoor Gets a Hollywood Film Offer After His Viral Video Asking for Work",
-    badge: "⚡ Exclusive Scoop",
+    title: "Sharad Kapoor Update: Hollywood Offer, 99.9% Recovery and Girlfriend Mansi Speaks",
+    badge: "⚡ 99.9% Recovery",
     badgeType: "lime",
     image: "/images/sharad-kapoor-hollywood-film-offer.jpg",
     href: "/sharad-kapoor-hollywood-film-offer",
-    readOrTime: "3 MIN READ",
+    readOrTime: "4 MIN READ",
   },
   {
     id: "diljit-dosanjh-indore-concert-kisi-ke-baap-ka-hindustan-thodi-hai",

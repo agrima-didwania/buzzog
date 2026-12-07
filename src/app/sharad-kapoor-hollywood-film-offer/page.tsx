@@ -5,19 +5,20 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Sharad Kapoor Hollywood Film Offer After Viral Video | Buzz Originals",
+  title: "Sharad Kapoor Update: Hollywood Offer, 99.9% Recovery",
   description:
-    "Josh actor Sharad Kapoor says he has a Hollywood film offer, shooting starts in January. Here is what he said about his viral video, his health and his comeback.",
+    "Sharad Kapoor says he is 99.9% recovered and has a Hollywood film offer. Here is the latest on his health, his comeback, and what girlfriend Mansi said.",
   keywords: [
     "Sharad Kapoor Hollywood film",
+    "Sharad Kapoor health update",
     "Sharad Kapoor viral video",
     "Sharad Kapoor Josh",
-    "Sharad Kapoor appeal for work",
+    "Sharad Kapoor girlfriend Mansi",
     "Sharad Kapoor news",
     "Bollywood news",
+    "Sharad Kapoor 99.9% fine",
+    "Sharad Kapoor Mansi Kapoor",
     "Sharad Kapoor comeback",
-    "Josh movie Prakash",
-    "Sharad Kapoor health",
     "AICWA Sharad Kapoor",
     "Sonu Sood Sharad Kapoor",
   ],
@@ -25,17 +26,17 @@ export const metadata: Metadata = {
     canonical: "/sharad-kapoor-hollywood-film-offer",
   },
   openGraph: {
-    title: "Sharad Kapoor Hollywood Film Offer After Viral Video | Buzz Originals",
+    title: "Sharad Kapoor Update: Hollywood Offer, 99.9% Recovery | Buzz Originals",
     description:
-      "Josh actor Sharad Kapoor says he has a Hollywood film offer, shooting starts in January. Here is what he said about his viral video, his health and his comeback.",
+      "Sharad Kapoor says he is 99.9% recovered and has a Hollywood film offer. Here is the latest on his health, his comeback, and what girlfriend Mansi said.",
     url: "https://www.buzzoriginals.com/sharad-kapoor-hollywood-film-offer",
     siteName: "Buzz Originals",
     images: [
       {
         url: "/images/sharad-kapoor-hollywood-film-offer.jpg",
-        width: 1200,
-        height: 675,
-        alt: "Sharad Kapoor Hollywood Film Offer After Viral Video",
+        width: 1024,
+        height: 576,
+        alt: "Sharad Kapoor Update — Hollywood Offer, 99.9% Recovery and Girlfriend Mansi Speaks",
       },
     ],
     locale: "en_US",
@@ -43,9 +44,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sharad Kapoor Hollywood Film Offer After Viral Video",
+    title: "Sharad Kapoor Update: Hollywood Offer, 99.9% Recovery",
     description:
-      "Josh actor Sharad Kapoor says he has a Hollywood film offer, shooting starts in January. Here is what he said about his viral video, his health and his comeback.",
+      "Sharad Kapoor says he is 99.9% recovered and has a Hollywood film offer. Here is the latest on his health, his comeback, and what girlfriend Mansi said.",
     images: ["/images/sharad-kapoor-hollywood-film-offer.jpg"],
   },
 };
@@ -54,14 +55,15 @@ export default function SharadKapoorHollywoodPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "NewsArticle",
-    headline: "Sharad Kapoor Gets a Hollywood Film Offer After His Viral Video Asking for Work",
+    headline:
+      "Sharad Kapoor Update: Hollywood Offer, 99.9% Recovery and Girlfriend Mansi Speaks",
     description:
-      "Josh actor Sharad Kapoor says he has a Hollywood film offer, shooting starts in January. Here is what he said about his viral video, his health and his comeback.",
+      "Sharad Kapoor says he is 99.9% recovered and has a Hollywood film offer. Here is the latest on his health, his comeback, and what girlfriend Mansi said.",
     image: [
       "https://www.buzzoriginals.com/images/sharad-kapoor-hollywood-film-offer.jpg",
     ],
     datePublished: "2026-11-16T06:28:00Z",
-    dateModified: "2026-11-16T06:28:00Z",
+    dateModified: "2026-12-07T05:21:00Z",
     author: {
       "@type": "Organization",
       name: "Buzz Originals Entertainment Desk",
@@ -81,10 +83,12 @@ export default function SharadKapoorHollywoodPage() {
     },
     keywords: [
       "Sharad Kapoor Hollywood film",
+      "Sharad Kapoor health update",
       "Sharad Kapoor viral video",
       "Sharad Kapoor Josh",
-      "Sharad Kapoor appeal for work",
+      "Sharad Kapoor girlfriend Mansi",
       "Sharad Kapoor news",
+      "Bollywood news",
     ],
   };
 
@@ -107,7 +111,7 @@ export default function SharadKapoorHollywoodPage() {
       {
         "@type": "ListItem",
         position: 3,
-        name: "Sharad Kapoor Hollywood Film Offer",
+        name: "Sharad Kapoor Update",
         item: "https://www.buzzoriginals.com/sharad-kapoor-hollywood-film-offer",
       },
     ],
@@ -141,16 +145,16 @@ export default function SharadKapoorHollywoodPage() {
             Bollywood
           </Link>
           <span>/</span>
-          <span className="text-[var(--lime)]">Sharad Kapoor Hollywood Film</span>
+          <span className="text-[var(--lime)]">Sharad Kapoor Update</span>
         </nav>
 
         {/* Category Badges */}
         <div className="flex flex-wrap items-center gap-2 mb-4">
-          <span className="badge lime">⚡ EXCLUSIVE SCOOP</span>
-          <span className="badge pink">Hollywood Debut</span>
+          <span className="badge lime">⚡ HEALTH &amp; COMEBACK UPDATE</span>
+          <span className="badge pink">99.9% Fine</span>
           <span className="badge">Sharad Kapoor</span>
-          <span className="badge">Josh Actor</span>
-          <span className="badge">Bollywood Comeback</span>
+          <span className="badge">Hollywood Offer</span>
+          <span className="badge">Bollywood News</span>
         </div>
 
         {/* Article Headline */}
@@ -158,25 +162,27 @@ export default function SharadKapoorHollywoodPage() {
           className="disp text-3xl sm:text-5xl lg:text-6xl font-black uppercase tracking-tight text-white mb-4"
           style={{ fontFamily: "var(--font-anton)" }}
         >
-          Sharad Kapoor Gets a Hollywood Film Offer After His Viral Video Asking for Work
+          Sharad Kapoor Update: Hollywood Offer, 99.9% Recovery and Girlfriend Mansi Speaks
         </h1>
 
         {/* Byline & Metadata */}
         <div className="flex flex-wrap items-center gap-4 text-xs font-mono text-[var(--mist)] pb-6 mb-8 border-b border-white/[0.08]">
           <span>By Buzz Originals Entertainment Desk</span>
           <span>◆</span>
-          <time dateTime="2026-11-16">November 16, 2026</time>
+          <span>
+            Updated <time dateTime="2026-12-07">December 7, 2026</time> (Published November 16, 2026)
+          </span>
           <span>◆</span>
-          <span>3 MIN READ</span>
+          <span>4 MIN READ</span>
           <span>◆</span>
-          <span className="text-[var(--lime)]">BOLLYWOOD COMEBACK</span>
+          <span className="text-[var(--lime)]">BOLLYWOOD UPDATE</span>
         </div>
 
         {/* Featured Image */}
         <div className="relative aspect-[16/9] w-full rounded-2xl overflow-hidden mb-4 border border-white/[0.08] shadow-2xl">
           <Image
             src="/images/sharad-kapoor-hollywood-film-offer.jpg"
-            alt="Sharad Kapoor Gets a Hollywood Film Offer After His Viral Video Asking for Work"
+            alt="Sharad Kapoor Update — Hollywood Offer, 99.9% Recovery and Girlfriend Mansi Speaks"
             fill
             priority
             sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 900px"
@@ -184,14 +190,16 @@ export default function SharadKapoorHollywoodPage() {
           />
         </div>
         <p className="text-xs font-mono text-[var(--mist)] text-center mb-8">
-          Sharad Kapoor, best known for his menacing role in Josh (2000), revealed he has received a Hollywood project offer after an emotional video asking for work went viral online. (Photo: Buzz Originals / HT City)
+          Sharad Kapoor says he is 99.9% recovered after his viral work appeal and upcoming January Hollywood offer, while girlfriend Mansi Kapoor shared details about their life together. (Photo: Buzz Originals)
         </p>
 
         {/* Social Share Bar */}
         <div className="flex items-center gap-3 mb-10 py-3 px-4 rounded-xl bg-white/[0.03] border border-white/[0.06]">
-          <span className="font-mono text-xs uppercase tracking-wider text-[var(--mist)]">Share Story:</span>
+          <span className="font-mono text-xs uppercase tracking-wider text-[var(--mist)]">
+            Share Story:
+          </span>
           <a
-            href="https://api.whatsapp.com/send?text=Sharad%20Kapoor%20Hollywood%20Film%20Offer%20After%20Viral%20Video%20-%20https://www.buzzoriginals.com/sharad-kapoor-hollywood-film-offer"
+            href="https://api.whatsapp.com/send?text=Sharad%20Kapoor%20Update%3A%20Hollywood%20Offer%2C%2099.9%25%20Recovery%20-%20https://www.buzzoriginals.com/sharad-kapoor-hollywood-film-offer"
             target="_blank"
             rel="noopener noreferrer"
             className="px-3 py-1 text-xs font-mono rounded-md bg-white/[0.06] hover:bg-white/[0.12] transition-colors"
@@ -199,7 +207,7 @@ export default function SharadKapoorHollywoodPage() {
             WhatsApp
           </a>
           <a
-            href="https://twitter.com/intent/tweet?text=Sharad%20Kapoor%20Hollywood%20Film%20Offer%20After%20Viral%20Video&url=https://www.buzzoriginals.com/sharad-kapoor-hollywood-film-offer"
+            href="https://twitter.com/intent/tweet?text=Sharad%20Kapoor%20Update%3A%20Hollywood%20Offer%2C%2099.9%25%20Recovery%20and%20Girlfriend%20Mansi%20Speaks&url=https://www.buzzoriginals.com/sharad-kapoor-hollywood-film-offer"
             target="_blank"
             rel="noopener noreferrer"
             className="px-3 py-1 text-xs font-mono rounded-md bg-white/[0.06] hover:bg-white/[0.12] transition-colors"
@@ -233,7 +241,7 @@ export default function SharadKapoorHollywoodPage() {
             }}
           >
             <span>⚡</span>
-            <span>Sharad Kapoor Comeback: Key Takeaways</span>
+            <span>Key Takeaways</span>
           </div>
           <ul
             style={{
@@ -248,19 +256,19 @@ export default function SharadKapoorHollywoodPage() {
             }}
           >
             <li>
-              <strong>Hollywood Debut in January:</strong> <em>Josh</em> actor Sharad Kapoor revealed he has been offered an international Hollywood film, with filming slated to kick off this January.
+              <strong>99.9% Recovery Update:</strong> In a new video posted on Bejuban Trust&apos;s Instagram alongside founder Hema Chaudhary, Sharad Kapoor says he is 99.9% fine and will return soon.
             </li>
             <li>
-              <strong>Viral Video Context:</strong> Sharad clarified that his recent video asking for industry roles was meant to seek creative engagement after returning from New York, not a plea for financial charity.
+              <strong>Hollywood Offer &amp; Bollywood Loyalty:</strong> Sharad told HT City he has a Hollywood film offer planned for January, while asserting he is not leaving Bollywood.
             </li>
             <li>
-              <strong>Mental Health &amp; Past Turmoil:</strong> The actor candidly spoke about battling deep depression and spending nearly three years bedridden following distress caused by a 2024 harassment case.
+              <strong>Industry Support:</strong> Shah Rukh Khan, Salman Khan, Sonu Sood (who met him and helped with medical support), and AICWA have backed the actor.
             </li>
             <li>
-              <strong>Injury &amp; Pets:</strong> Sharad suffered a severe leg injury while playing football in Barcelona and is currently on doctor-ordered bed rest, temporarily housing his four dogs at a shelter until moving to a Madh Island bungalow.
+              <strong>Health &amp; Injury:</strong> Opened up about spending two to three years bedridden, depression after a 2024 harassment case, and a Barcelona football leg injury.
             </li>
             <li>
-              <strong>Industry Solidarity:</strong> The All Indian Cine Workers Association (AICWA) issued an appeal to top casting directors and filmmakers, while reports indicate Sonu Sood has shown interest in collaborating.
+              <strong>Girlfriend Mansi Speaks:</strong> Mansi Kapoor told Bombay Times about their 17-year age gap, their Bandra home, their son Eklavya, and Sharad&apos;s private addiction treatment.
             </li>
           </ul>
         </div>
@@ -268,101 +276,105 @@ export default function SharadKapoorHollywoodPage() {
         {/* Article Body Content */}
         <div className="article-content">
           <p className="article-lead">
-            Sharad Kapoor is back in the spotlight, and this time, there is promising news on the horizon. Days after an emotional video clip surfaced online showing the veteran actor openly appealing to Hindi film industry peers for acting opportunities, Sharad has revealed that a Hollywood film offer has landed at his doorstep.
-          </p>
-
-          <p>
-            The surprising career development marks a dramatic turnaround for the actor, who has endured a difficult hiatus marked by severe health setbacks, depression, and personal isolation.
+            <strong>Sharad Kapoor</strong> is still one of the most talked-about names in Bollywood this month. His video asking for work went viral. Then came news of a Hollywood offer. Now he has shared a health update, and his girlfriend has opened up about their life together.
           </p>
 
           <h2>Who Is Sharad Kapoor?</h2>
           <p>
-            To an entire generation of 1990s and 2000s Bollywood filmgoers, Sharad Kapoor remains synonymous with high-voltage screen intensity. He made his striking debut in Mahesh Bhatt’s <em>Dastak</em> (1996) opposite Sushmita Sen, earning widespread acclaim.
+            Fans know Sharad from <strong>Josh (2000)</strong>, where he played a negative role opposite <strong>Shah Rukh Khan</strong> and <strong>Aishwarya Rai Bachchan</strong>. Known to many moviegoers for his standout turns in films like <strong>Dastak</strong> (1996), <strong>LOC Kargil</strong>, <strong>Hathyar</strong>, <strong>Aankhen</strong>, and <strong>Lakshya</strong>, he has been away from the screen for some time.
           </p>
 
+          <h2>The Viral Video and Hollywood Offer</h2>
           <p>
-            His most recognizable breakthrough came in Mansoor Khan’s cult action romance <em>Josh</em> (2000), where he played the fierce rival gang leader Prakash Sharma opposite Shah Rukh Khan’s Max and Aishwarya Rai Bachchan’s Shirley. Kapoor went on to star in memorable hits such as <em>LOC Kargil</em>, <em>Hathyar</em>, <em>Aankhen</em>, and <em>Lakshya</em>, before gradually receding from mainstream cinema.
+            In his viral video, Sharad spoke about his personal and work struggles. He asked people he had worked with to help him find work. Many viewers thought he was in money trouble.
           </p>
-
-          <h2>Hollywood Debut in January</h2>
           <p>
-            Speaking in an exclusive interview with <em>HT City</em>, Sharad shared that an international production house has approached him with a film offer that could serve as his Hollywood debut. Production on the project is tentatively planned to commence in January 2027.
+            Later, in an interview with <strong>HT City</strong>, he said he has a Hollywood film offer and plans to start in January. The film and studio have not been named.
           </p>
-
           <p>
-            While the title of the project and the production studio remain under wraps, Sharad firmly reiterated that he has no intention of walking away from Indian cinema:
+            He also said he is not leaving Bollywood. &ldquo;This is my country,&rdquo; he said, adding that things would get back on track once he recovers fully.
           </p>
-
           <blockquote>
-            “If we badmouth each other, it gives the public a reason to badmouth us too. I’ve already got an offer for a Hollywood film, which I’m going to start in January. I am also going to continue working on Bollywood projects. This is my country. As soon as I recover fully in two months, things will get back on track.”
+            &ldquo;I&apos;ve already got an offer for a Hollywood film, which I&apos;m going to start in January. I am also going to continue working on Bollywood projects. This is my country. As soon as I recover fully in two months, things will get back on track.&rdquo;
             <footer style={{ marginTop: "8px", fontSize: "13px", color: "var(--lime)", fontStyle: "normal" }}>
               — Sharad Kapoor in conversation with HT City
             </footer>
           </blockquote>
-
-          <h2>Why the Viral Video Happened</h2>
           <p>
-            In his recent video that circulated widely on Instagram and YouTube, Sharad addressed his prolonged absence from show business and appealed to directors, producers, and colleagues with whom he had previously worked.
+            He cleared up the money talk too. He said he lived in New York for seven years, came back only a year ago, and does not need monetary help. His video was not meant to badmouth anyone, he said, because the industry feels like family.
           </p>
 
+          <h2>New Health Update: &ldquo;99.9% Fine&rdquo;</h2>
           <p>
-            The video sparked intense speculation among netizens that the actor was facing extreme financial insolvency. Setting the record straight, Sharad emphasized that he had spent the last seven years living in New York and returned to Mumbai only a year ago:
+            Sharad has now shared a fresh video update. In it, he says he is <strong>99.9% fine</strong> and will be back on screen soon. According to <strong>Bharat Express</strong>, the video was posted on the Instagram account of <strong>Bejuban Trust</strong>, and its founder <strong>Hema Chaudhary</strong> appears with him.
+          </p>
+          <p>
+            He also thanked fans for their love and said messages are coming in from Chennai, Bengal, Gujarat, the US and even Pakistan.
+          </p>
+          <p>
+            He has not shared any official details about a new project yet.
           </p>
 
-          <blockquote>
-            “I was staying in New York for the past seven years. I came back only a year ago. The purpose of the video was not to badmouth my peers. My industry is full of my people. They’re like my family. I don’t need monetary help, and I’ve never chosen to do projects for that reason either.”
-          </blockquote>
+          <h2>Who Has Backed Him?</h2>
+          <ul>
+            <li>
+              <strong>Shah Rukh Khan:</strong> Sharad said in an interview that SRK spoke to him and told him he was with him. He also said SRK would talk to his son Aryan Khan about him.
+            </li>
+            <li>
+              <strong>Salman Khan:</strong> Reports say Salman called Sharad and offered help.
+            </li>
+            <li>
+              <strong>Sonu Sood:</strong> Earlier, a meeting was only planned. Reports now say Sonu has met Sharad and helped with medical support.
+            </li>
+            <li>
+              <strong>AICWA:</strong> The All Indian Cine Workers Association asked filmmakers, producers, casting directors, OTT platforms and TV channels to give him work.
+            </li>
+          </ul>
 
+          <h2>Health, Depression and the Injury</h2>
           <p>
-            Sharad expressed enthusiasm for exploring contemporary storytelling avenues across feature films, television, and OTT streaming platforms, explicitly expressing his eagerness to collaborate with major players like Netflix and Jio Studios.
+            In his earlier video, Sharad said he had been bedridden for two to three years. He also spoke about a 2024 sexual harassment case filed against him by Mumbai Police. He said the allegations left him feeling very low and he went into depression.
+          </p>
+          <p>
+            He told HT City that he hurt his leg badly while playing football in Barcelona. His doctor advised two months of bed rest. He left his four dogs at a shelter for now and says this is temporary. He also plans to sell his house and move to a bigger bungalow where the dogs will have more space.
           </p>
 
-          <h2>Health Struggles and Battles With Depression</h2>
+          <h2>Girlfriend Mansi Breaks Her Silence</h2>
           <p>
-            During his candid revelation, Sharad did not shy away from detailing the emotional toll the past few years took on him. He confessed that he had spent nearly two to three years largely bedridden, with family interactions dwindled down to occasional phone calls.
+            Sharad&apos;s personal life is now in the spotlight too. His girlfriend, <strong>Mansi Kapoor</strong>, spoke in an interview with <strong>Bombay Times</strong>. Here is what is reported so far:
           </p>
-
+          <ul>
+            <li>
+              Mansi is 33 and Sharad is 50, a <strong>17-year age gap</strong>. She says the gap was never a problem for them.
+            </li>
+            <li>
+              They met on Facebook in 2022. She moved into his Bandra home in November 2024.
+            </li>
+            <li>
+              They have a young son, <strong>Eklavya</strong>. They never married formally, but she says they see each other as husband and wife.
+            </li>
+            <li>
+              She said Sharad wanted to keep his private life quiet and was not sure how to introduce her.
+            </li>
+            <li>
+              When people questioned the baby&apos;s paternity, she told them to take a DNA test if they doubted it.
+            </li>
+            <li>
+              She also spoke about his addiction struggles. She said he is getting treatment away from the public eye and that she hopes he recovers.
+            </li>
+          </ul>
           <p>
-            A major catalyst for his mental decline was a distressing legal controversy in 2024, when a complaint alleging sexual harassment was filed against him by Mumbai Police following accusations from a 32-year-old actor and producer. Sharad denied the allegations, but the public fallout triggered acute clinical depression:
-          </p>
-
-          <blockquote>
-            “When somebody blames you for nothing, you obviously feel pained by it. I went into depression. I didn’t feel like working or meeting anybody. But now, I’ve decided. I appeal to the film industry; please help me. Whatever crisis I face, I want to work and get out of it. I really need help financially, morally, and mentally.”
-          </blockquote>
-
-          <p>
-            Reaffirming his reverence for his peers, he added: <em>“I’m a big fan of all my senior actors. I always look at them as heroes.”</em>
-          </p>
-
-          <h2>The Football Injury and Care for His Four Dogs</h2>
-          <p>
-            Physical adversity further complicated his comeback. Sharad revealed to <em>HT City</em> that during a recent trip to Barcelona to play football, he sustained a severe leg injury.
-          </p>
-
-          <p>
-            Due to the immobility and doctor-prescribed two months of strict bed rest, he found himself unable to physically attend to his four pet dogs. Rather than neglect them, he temporarily entrusted them to an animal care shelter.
-          </p>
-
-          <p>
-            He noted that this arrangement is strictly interim. Sharad is currently finalizing plans to sell his existing residence and move into a spacious seven-bedroom bungalow on Madh Island, which will offer ample open ground and comfort for his pets once he completes his recovery.
-          </p>
-
-          <h2>Industry Solidarity: AICWA and Sonu Sood Step Forward</h2>
-          <p>
-            Sharad’s emotional plea did not go unnoticed. The <strong>All Indian Cine Workers Association (AICWA)</strong> took immediate cognizance of the video. AICWA President Suresh Shyamla Gupta issued a public appeal urging producers, streaming executives, and casting directors across India to extend work opportunities to Kapoor, emphasizing that he remains an esteemed member of the film fraternity.
-          </p>
-
-          <p>
-            Additionally, reports from the <em>Free Press Journal</em> suggested that actor-philanthropist Sonu Sood took notice of Sharad’s situation and explored scheduling a meeting to discuss prospective film collaborations. While an official confirmation from Sood’s office is awaited, the gesture reflects widespread goodwill within the industry.
+            <em>
+              These are Mansi&apos;s own statements from interviews. Sharad has not responded to them publicly yet.
+            </em>
           </p>
 
           <h2>What Next for Sharad Kapoor?</h2>
           <p>
-            With two months of rehabilitation ahead to allow his leg to mend, Sharad is laser-focused on his physical and mental preparation for the January international production. For cinema lovers who grew up on the edgy charisma of 1990s action cinema, a potential resurgence of Sharad Kapoor across Hollywood and Bollywood is a welcome narrative of resilience.
+            For now, Sharad says he is focusing on recovery. The Hollywood film is planned for January, but no title or studio has been shared. Fans are waiting to see which project marks his real comeback.
           </p>
-
           <p>
-            Stay tuned to <strong>Buzz OG</strong> for verified updates, production details, and exclusive interviews as Sharad Kapoor prepares for his international screen comeback.
+            Follow <strong>Buzz OG</strong> for more Bollywood updates.
           </p>
 
           {/* Related Articles Box */}
@@ -401,6 +413,24 @@ export default function SharadKapoorHollywoodPage() {
             >
               <li>
                 <Link
+                  href="/maatrubhumi-review-cast-plot-release-details"
+                  style={{ color: "var(--paper)", textDecoration: "none" }}
+                  className="hover:text-[var(--lime)] transition-colors"
+                >
+                  → Maatrubhumi Review: Cast, Plot, Budget, Release Details and Early Reactions
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href="/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding"
+                  style={{ color: "var(--paper)", textDecoration: "none" }}
+                  className="hover:text-[var(--lime)] transition-colors"
+                >
+                  → Shah Rukh Khan and Gauri Khan Reach Lucknow to Bless Rinku Singh and Priya Saroj
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/diljit-dosanjh-indore-concert-kisi-ke-baap-ka-hindustan-thodi-hai"
                   style={{ color: "var(--paper)", textDecoration: "none" }}
                   className="hover:text-[var(--lime)] transition-colors"
@@ -417,40 +447,26 @@ export default function SharadKapoorHollywoodPage() {
                   → Soni Razdan Smoked 100 Cigarettes in a Day on Gumrah Set Pregnant With Alia
                 </Link>
               </li>
-              <li>
-                <Link
-                  href="/student-of-the-year-after-dark-reema-maya-class-comparison"
-                  style={{ color: "var(--paper)", textDecoration: "none" }}
-                  className="hover:text-[var(--lime)] transition-colors"
-                >
-                  → Student of the Year After Dark vs Class: Reema Maya Reacts to Copy Claims
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/ananya-panday-aarav-bhatia-my-heart-post"
-                  style={{ color: "var(--paper)", textDecoration: "none" }}
-                  className="hover:text-[var(--lime)] transition-colors"
-                >
-                  → Ananya Panday’s “My Heart” Post With Aarav Bhatia Goes Viral: Diwali Party Scoop
-                </Link>
-              </li>
             </ul>
           </div>
         </div>
 
         {/* Tags */}
         <div className="flex flex-wrap items-center gap-2 mt-10 pt-6 border-t border-white/[0.08]">
-          <span className="text-xs font-mono text-[var(--mist)] uppercase tracking-wider mr-2">Tags:</span>
+          <span className="text-xs font-mono text-[var(--mist)] uppercase tracking-wider mr-2">
+            Tags:
+          </span>
           {[
             "Sharad Kapoor",
-            "Josh Movie",
-            "Hollywood Debut",
-            "Bollywood News",
-            "AICWA",
+            "Hollywood Film",
+            "Health Update",
+            "Josh",
+            "Mansi Kapoor",
+            "Shah Rukh Khan",
+            "Salman Khan",
             "Sonu Sood",
-            "Bollywood Comeback",
-            "HT City",
+            "AICWA",
+            "Bollywood News",
           ].map((tag) => (
             <span
               key={tag}

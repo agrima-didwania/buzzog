@@ -712,7 +712,7 @@ export default function BollywoodPage() {
         {
           "@type": "ListItem",
           position: 3,
-          name: "Sharad Kapoor Gets a Hollywood Film Offer After His Viral Video Asking for Work",
+          name: "Sharad Kapoor Update: Hollywood Offer, 99.9% Recovery and Girlfriend Mansi Speaks",
           url: "https://www.buzzoriginals.com/sharad-kapoor-hollywood-film-offer",
         },
         {
