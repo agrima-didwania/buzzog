@@ -20,6 +20,16 @@ interface BollywoodArticle {
 
 const bollywoodArticles: BollywoodArticle[] = [
   {
+    id: "koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo",
+    category: "Reality TV & Bollywood",
+    title: "Koffee With Karan 9: Ibrahim Ali Khan Shows His Hearing Aid, Sara Ali Khan Gets Candid on Dating",
+    badge: "⚡ KWK 9 Promo",
+    badgeType: "lime",
+    image: "/images/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo.jpg",
+    href: "/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo",
+    readOrTime: "4 MIN READ",
+  },
+  {
     id: "maatrubhumi-review-cast-plot-release-details",
     category: "Movie Review",
     title: "Maatrubhumi Review: Cast, Plot, Budget, Release Details and Early Reactions",
@@ -846,16 +856,16 @@ export default function BollywoodView() {
 
         {/* Lead Section: Latest Bollywood Published Article (Cover Story) + The Last 2-3 Blogs Uploaded Before It */}
         <section className="lead">
-          {/* Cover Story: Latest Published Bollywood Story (Maatrubhumi Review) */}
+          {/* Cover Story: Latest Published Bollywood Story (KWK 9 Sara & Ibrahim) */}
           <Link
-            href="/maatrubhumi-review-cast-plot-release-details"
+            href="/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo"
             className="feature-card group block"
-            aria-label="Read full cover story: Maatrubhumi Review: Cast, Plot, Budget, Release Details and Early Reactions"
+            aria-label="Read full cover story: Koffee With Karan 9: Ibrahim Ali Khan Shows His Hearing Aid, Sara Ali Khan Gets Candid on Dating"
           >
             <div className="feature-media relative overflow-hidden">
               <Image
-                src="/images/maatrubhumi-review-cast-plot-release-details.jpg"
-                alt="Maatrubhumi Review — Salman Khan as Colonel Bikkumalla Santosh Babu in War Drama"
+                src="/images/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo.jpg"
+                alt="KWK 9: Ibrahim Ali Khan Shows Hearing Aid and Sara Ali Khan Gets Candid on Dating"
                 fill
                 priority
                 className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
@@ -863,18 +873,18 @@ export default function BollywoodView() {
               />
               <div className="noise" />
               <span className="badge lime feature-tag z-10">
-                ⚡ MOVIE REVIEW
+                ⚡ KWK 9 EPISODE 9
               </span>
             </div>
             <div className="feature-body">
               <h2 className="disp text-white group-hover:text-[var(--lime)] transition-colors">
-                Maatrubhumi Review: Cast, Plot, Budget, Release Details and Early Reactions
+                Koffee With Karan 9: Ibrahim Ali Khan Shows His Hearing Aid, Sara Ali Khan Gets Candid on Dating
               </h2>
               <p>
-                Salman Khan&apos;s Maatrubhumi is out in theatres. Read the cast, plot, budget, CBFC rating, early reactions and the box office clash with Eetha.
+                Ibrahim Ali Khan debuts on Koffee With Karan 9 with Sara. See what the promo shows about his hearing aid, Sara&apos;s dating reply and the release date.
               </p>
               <div className="meta-row mt-3">
-                <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; MOVIE REVIEW</span>
+                <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; REALITY SHOWS</span>
                 <span className="dot-sep">◆</span>
                 <span>4 MIN READ</span>
                 <span className="dot-sep">◆</span>
@@ -885,7 +895,34 @@ export default function BollywoodView() {
 
           {/* Right Stack: The last 2-3 blogs uploaded before the latest one */}
           <div className="stack">
-            {/* Card 1: Eetha Movie Review */}
+            {/* Card 1: Maatrubhumi Review */}
+            <Link
+              href="/maatrubhumi-review-cast-plot-release-details"
+              className="card m1 group block"
+            >
+              <div className="card-media relative overflow-hidden">
+                <Image
+                  src="/images/maatrubhumi-review-cast-plot-release-details.jpg"
+                  alt="Maatrubhumi Review — Salman Khan as Colonel Bikkumalla Santosh Babu in War Drama"
+                  fill
+                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                  sizes="(max-width: 980px) 100vw, 35vw"
+                />
+                <span className="badge lime z-10 relative">⚡ MOVIE REVIEW</span>
+              </div>
+              <div className="card-body">
+                <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
+                  Maatrubhumi Review: Cast, Plot, Budget, Release Details and Early Reactions
+                </h3>
+                <div className="meta-row mt-2">
+                  <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; MOVIE REVIEW</span>
+                  <span className="dot-sep">◆</span>
+                  <span>4 MIN READ</span>
+                </div>
+              </div>
+            </Link>
+
+            {/* Card 2: Eetha Movie Review */}
             <Link
               href="/eetha-movie-review-shraddha-kapoor"
               className="card m1 group block"
@@ -912,7 +949,7 @@ export default function BollywoodView() {
               </div>
             </Link>
 
-            {/* Card 2: SRK & Gauri Khan in Lucknow for Rinku Singh Wedding */}
+            {/* Card 3: SRK & Gauri Khan in Lucknow for Rinku Singh Wedding */}
             <Link
               href="/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding"
               className="card m1 group block"
@@ -933,33 +970,6 @@ export default function BollywoodView() {
                 </h3>
                 <div className="meta-row mt-2">
                   <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; NEWS</span>
-                  <span className="dot-sep">◆</span>
-                  <span>3 MIN READ</span>
-                </div>
-              </div>
-            </Link>
-
-            {/* Card 3: K3G 25th Anniversary Re-Release */}
-            <Link
-              href="/kabhi-khushi-kabhie-gham-re-release-date"
-              className="card m1 group block"
-            >
-              <div className="card-media relative overflow-hidden">
-                <Image
-                  src="/images/kabhi-khushi-kabhie-gham-re-release-date.jpg"
-                  alt="K3G Re-Release on December 11 — Kabhi Khushi Kabhie Gham 25th Anniversary"
-                  fill
-                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
-                  sizes="(max-width: 980px) 100vw, 35vw"
-                />
-                <span className="badge lime z-10 relative">⚡ RE-RELEASE: DEC 11</span>
-              </div>
-              <div className="card-body">
-                <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
-                  Kabhi Khushi Kabhie Gham Returns to Theatres on December 11 for Its 25th Anniversary
-                </h3>
-                <div className="meta-row mt-2">
-                  <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; MOVIES</span>
                   <span className="dot-sep">◆</span>
                   <span>3 MIN READ</span>
                 </div>

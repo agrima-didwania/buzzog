@@ -6,6 +6,14 @@ export const metadata: Metadata = {
   description:
     "Eliminations, fights, weekly ration milestones, hot seat stories and dome drama — every Bigg Boss 20, Koffee With Karan, KBC 18 and Splitsvilla moment.",
   keywords: [
+    "Koffee With Karan 9 Sara Ali Khan Ibrahim Ali Khan",
+    "KWK 9 promo",
+    "Ibrahim Ali Khan hearing aid",
+    "Ibrahim Ali Khan Koffee With Karan",
+    "Sara Ali Khan dating",
+    "Koffee With Karan 9 episode 9",
+    "Koffee With Karan release date",
+    "Koffee With Karan JioHotstar",
     "Raghu Ram Roadies return",
     "Raghu Ram Roadies",
     "Raghu Ram returns to Roadies",
@@ -138,27 +146,27 @@ export const metadata: Metadata = {
     canonical: "/reality-shows",
   },
   openGraph: {
-    title: "Reality Shows — Buzz Originals | Raw, Unfiltered Coverage",
+    title: "KWK 9: Ibrahim Ali Khan Shows Hearing Aid, Sara Talks Dating | Buzz Originals",
     description:
-      "Eliminations, fights, weekly ration milestones, hot seat stories and dome drama — every Bigg Boss 20, Koffee With Karan, KBC 18 and Splitsvilla moment.",
+      "Ibrahim Ali Khan debuts on Koffee With Karan 9 with Sara. See what the promo shows about his hearing aid, Sara's dating reply and the release date.",
     url: "https://www.buzzoriginals.com/reality-shows",
     siteName: "Buzz Originals",
     images: [
       {
-        url: "/images/raghu-ram-returns-roadies-rebirth-12-years.jpg",
-        width: 1200,
-        height: 675,
-        alt: "Raghu Ram Returns to Roadies Rebirth After 12 Years — Buzz Originals Reality Shows",
+        url: "/images/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo.jpg",
+        width: 1024,
+        height: 576,
+        alt: "KWK 9: Ibrahim Ali Khan Shows Hearing Aid and Sara Ali Khan Gets Candid on Dating",
       },
     ],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Reality Shows — Buzz Originals",
+    title: "KWK 9: Ibrahim Ali Khan Shows Hearing Aid, Sara Talks Dating",
     description:
-      "Raw, unfiltered entertainment coverage of Raghu Ram Roadies Rebirth comeback, Eisha Singh and Avinash Mishra, Roadies Rebirth, Pyaar Ka Pressure Cooker & Bigg Boss.",
-    images: ["/images/raghu-ram-returns-roadies-rebirth-12-years.jpg"],
+      "Ibrahim Ali Khan debuts on Koffee With Karan 9 with Sara. See what the promo shows about his hearing aid, Sara's dating reply and the release date.",
+    images: ["/images/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo.jpg"],
   },
 };
 
@@ -185,18 +193,24 @@ export default function RealityShowsPage() {
         {
           "@type": "ListItem",
           position: 1,
+          name: "Koffee With Karan 9: Ibrahim Ali Khan Shows His Hearing Aid, Sara Ali Khan Gets Candid on Dating",
+          url: "https://www.buzzoriginals.com/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo",
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
           name: "Raghu Ram Returns to Roadies After 12 Years With a Warning: “Be Careful What You Wish For”",
           url: "https://www.buzzoriginals.com/raghu-ram-returns-roadies-rebirth-12-years",
         },
         {
           "@type": "ListItem",
-          position: 2,
+          position: 3,
           name: "Eisha Singh Unfollows Avinash Mishra on Instagram: Are Avisha Really Over?",
           url: "https://www.buzzoriginals.com/eisha-singh-unfollows-avinash-mishra",
         },
         {
           "@type": "ListItem",
-          position: 3,
+          position: 4,
           name: "Yogesh Rawat Takes a Dig at Justin D’Cruz After Roadies Rebirth PI Round",
           url: "https://www.buzzoriginals.com/yogesh-rawat-justin-dcruz-roadies-rebirth-pi",
         },

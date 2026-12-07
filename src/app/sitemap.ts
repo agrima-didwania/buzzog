@@ -11,8 +11,8 @@ interface StaticPageConfig {
 }
 
 const STATIC_PAGES: StaticPageConfig[] = [
-  { path: "/reality-shows", priority: 0.95, changeFrequency: "daily", defaultDate: "2026-11-17T06:45:00Z" },
-  { path: "/bollywood", priority: 0.95, changeFrequency: "daily", defaultDate: "2026-12-04T07:39:00Z" },
+  { path: "/reality-shows", priority: 0.95, changeFrequency: "daily", defaultDate: "2026-12-07T06:23:00Z" },
+  { path: "/bollywood", priority: 0.95, changeFrequency: "daily", defaultDate: "2026-12-07T06:23:00Z" },
   { path: "/movies", priority: 0.95, changeFrequency: "daily", defaultDate: "2026-12-04T07:39:00Z" },
   { path: "/web-series", priority: 0.95, changeFrequency: "daily", defaultDate: "2026-12-03T09:35:00Z" },
   { path: "/news", priority: 0.95, changeFrequency: "daily", defaultDate: "2026-12-04T06:06:00Z" },

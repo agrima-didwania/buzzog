@@ -185,6 +185,20 @@ export default function Home() {
 
   const editorialArticles: EditorialArticle[] = [
     {
+      id: "koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo",
+      anchorId: "kwk-9-ibrahim-sara-story",
+      href: "/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo",
+      title: "Koffee With Karan 9: Ibrahim Ali Khan Shows His Hearing Aid, Sara Ali Khan Gets Candid on Dating",
+      excerpt: "Ibrahim Ali Khan debuts on Koffee With Karan 9 with Sara. See what the promo shows about his hearing aid, Sara's dating reply and the release date.",
+      category: "Reality TV Updates",
+      secondaryCategory: "Bollywood & Hollywood",
+      displayCategory: "BOLLYWOOD & REALITY TV",
+      badge: "KWK 9 Promo",
+      badgeType: "lime",
+      readTime: "4 MIN READ",
+      image: "/images/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo.jpg",
+    },
+    {
       id: "maatrubhumi-review-cast-plot-release-details",
       anchorId: "maatrubhumi-review-story",
       href: "/maatrubhumi-review-cast-plot-release-details",
@@ -1617,15 +1631,15 @@ export default function Home() {
         <section className="hero" id="featured">
           {/* 1. Main Featured Story (Commanding Top Story Presentation) */}
           <Link
-            href="/maatrubhumi-review-cast-plot-release-details"
+            href="/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo"
             className="feature-card flex flex-col transition-all hover:border-[var(--lime)] focus-visible:ring-2 focus-visible:ring-[var(--lime)] group"
             style={{ textDecoration: "none", color: "inherit" }}
-            aria-label="Read full article: Maatrubhumi Review: Cast, Plot, Budget, Release Details and Early Reactions"
+            aria-label="Read full article: Koffee With Karan 9: Ibrahim Ali Khan Shows His Hearing Aid, Sara Ali Khan Gets Candid on Dating"
           >
             <div className="feature-media" style={{ overflow: "hidden", position: "relative" }}>
               <Image
-                src="/images/maatrubhumi-review-cast-plot-release-details.jpg"
-                alt="Maatrubhumi Review — Salman Khan as Colonel Bikkumalla Santosh Babu in War Drama"
+                src="/images/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo.jpg"
+                alt="KWK 9: Ibrahim Ali Khan Shows Hearing Aid and Sara Ali Khan Gets Candid on Dating"
                 fill
                 priority
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 60vw, 750px"
@@ -1634,46 +1648,46 @@ export default function Home() {
               />
               <div className="noise" style={{ pointerEvents: "none" }}></div>
               <div className="feature-tag flex items-center gap-2">
-                <span className="badge lime">⚡ MOVIE REVIEW</span>
-                <span className="badge pink">In Theatres Now</span>
-                <span className="badge">Salman Khan</span>
-                <span className="badge">Galwan Valley</span>
+                <span className="badge lime">⚡ KWK 9 EPISODE 9</span>
+                <span className="badge pink">Sibling Special</span>
+                <span className="badge">Ibrahim Ali Khan</span>
+                <span className="badge">JioHotstar</span>
               </div>
             </div>
             <div className="feature-body">
               <div className="flex items-center gap-2 mb-2 font-mono text-xs text-[var(--lime)] font-bold tracking-wider uppercase">
-                <span>★ TOP STORY · BOLLYWOOD &amp; MOVIE REVIEW</span>
+                <span>★ TOP STORY · BOLLYWOOD &amp; REALITY SHOWS</span>
               </div>
               <h1 className="disp" style={{ color: "#fff" }}>
-                Maatrubhumi Review: Cast, Plot, Budget, Release Details and Early Reactions
+                Koffee With Karan 9: Ibrahim Ali Khan Shows His Hearing Aid, Sara Ali Khan Gets Candid on Dating
               </h1>
               <p>
-                Salman Khan&apos;s Maatrubhumi is out in theatres. Read the cast, plot, budget, CBFC rating, early reactions and the box office clash with Eetha.
+                Ibrahim Ali Khan debuts on Koffee With Karan 9 with Sara. See what the promo shows about his hearing aid, Sara&apos;s dating reply and the release date.
               </p>
 
               {/* Editorial Highlights Box */}
               <div className="feature-highlights">
                 <div className="feature-highlights-header">
                   <span className="w-2 h-2 rounded-full bg-[var(--lime)] animate-pulse inline-block"></span>
-                  <span>Inside Maatrubhumi — Colonel Santosh Babu Story, Rs 125 Cr Budget &amp; Eetha Clash</span>
+                  <span>Inside KWK 9 Episode 9 — Hearing Aid Reveal, Dating Reply &amp; Dec 9 Release</span>
                 </div>
                 <ul className="feature-highlights-list">
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">June 2020 Galwan Valley Story:</strong> Directed by Apoorva Lakhia on a reported Rs 125 crore budget, starring Salman Khan and Chitrangda Singh.
+                      <strong className="text-white font-medium">Candid Hearing Aid Moment:</strong> On his KWK debut, Ibrahim shows his hearing aid on camera and says, &ldquo;It has been really hard to reach where I am right now.&rdquo;
                     </span>
                   </li>
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">Industry Early Reactions:</strong> Subhash Ghai called it &ldquo;a must-watch film,&rdquo; while insiders compared Salman&apos;s turn to Bajrangi Bhaijaan and Sultan.
+                      <strong className="text-white font-medium">Sara&apos;s Quirky Replies:</strong> Calling dating &ldquo;a slippery topic,&rdquo; Sara drops a cheeky &ldquo;Baap pe gaya hai&rdquo; warning for Ibrahim&apos;s future partner.
                     </span>
                   </li>
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">Maatrubhumi vs Eetha Clash:</strong> Opened on Dec 4 after U/A 16+ clearance, selling over 1.43 lakh day-one tickets against Shraddha Kapoor&apos;s Eetha.
+                      <strong className="text-white font-medium">Streaming Details:</strong> Episode 9 of the reported final season drops Wednesday, December 9, 2026, at 7 pm on The Peacock Hub on JioHotstar.
                     </span>
                   </li>
                 </ul>
@@ -1681,14 +1695,14 @@ export default function Home() {
 
               <div className="meta-row mt-auto pt-3 border-t border-white/[0.06] flex items-center justify-between">
                 <div className="flex items-center gap-3">
-                  <span>BOLLYWOOD &amp; MOVIES</span>
+                  <span>BOLLYWOOD &amp; REALITY TV</span>
                   <span className="dot-sep">◆</span>
                   <span>4 MIN READ</span>
                   <span className="dot-sep">◆</span>
                   <span style={{ color: "var(--lime)" }}>TOP STORY</span>
                 </div>
                 <span className="text-xs font-mono font-bold text-[var(--lime)] hidden sm:inline-flex items-center gap-1 group-hover:translate-x-1 transition-transform">
-                  Read Full Review →
+                  Read Full Story →
                 </span>
               </div>
             </div>
@@ -1704,6 +1718,18 @@ export default function Home() {
               <span className="trend-rank">01</span>
               <div className="trend-text">
                 <Link
+                  href="/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo"
+                  style={{ color: "inherit" }}
+                >
+                  <h3>KWK 9 Promo: Ibrahim Ali Khan shows his hearing aid, Sara talks dating &amp; Dec 9 JioHotstar streaming details</h3>
+                  <span>BOLLYWOOD &amp; REALITY TV</span>
+                </Link>
+              </div>
+            </div>
+            <div className="trend-item">
+              <span className="trend-rank">02</span>
+              <div className="trend-text">
+                <Link
                   href="/maatrubhumi-review-cast-plot-release-details"
                   style={{ color: "inherit" }}
                 >
@@ -1713,7 +1739,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">02</span>
+              <span className="trend-rank">03</span>
               <div className="trend-text">
                 <Link
                   href="/eetha-movie-review-shraddha-kapoor"
@@ -1725,7 +1751,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">03</span>
+              <span className="trend-rank">04</span>
               <div className="trend-text">
                 <Link
                   href="/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding"
@@ -1737,7 +1763,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">04</span>
+              <span className="trend-rank">05</span>
               <div className="trend-text">
                 <Link
                   href="/kabhi-khushi-kabhie-gham-re-release-date"
@@ -1749,7 +1775,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">05</span>
+              <span className="trend-rank">06</span>
               <div className="trend-text">
                 <Link
                   href="/tedhi-hain-par-meri-hain-shooting-wrap"
@@ -1761,7 +1787,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">06</span>
+              <span className="trend-rank">07</span>
               <div className="trend-text">
                 <Link
                   href="/panchayat-season-5-review"
@@ -1773,7 +1799,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">07</span>
+              <span className="trend-rank">08</span>
               <div className="trend-text">
                 <Link
                   href="/yeh-prem-mol-liya-recovers-budget-non-theatrical-deals"
@@ -1785,7 +1811,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">08</span>
+              <span className="trend-rank">09</span>
               <div className="trend-text">
                 <Link
                   href="/the-vvaan-2-announced-ektaa-kapoor-chhath"
@@ -1797,25 +1823,13 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">09</span>
+              <span className="trend-rank">10</span>
               <div className="trend-text">
                 <Link
                   href="/raghu-ram-returns-roadies-rebirth-12-years"
                   style={{ color: "inherit" }}
                 >
                   <h3>Raghu Ram returns to Roadies after 12 years with a warning: “Be careful what you wish for!” in Roadies Rebirth</h3>
-                  <span>REALITY SHOWS</span>
-                </Link>
-              </div>
-            </div>
-            <div className="trend-item">
-              <span className="trend-rank">10</span>
-              <div className="trend-text">
-                <Link
-                  href="/eisha-singh-unfollows-avinash-mishra"
-                  style={{ color: "inherit" }}
-                >
-                  <h3>Eisha Singh unfollows Avinash Mishra on Instagram: Are Avisha really over after viral “I love you” video?</h3>
                   <span>REALITY SHOWS</span>
                 </Link>
               </div>

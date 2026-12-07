@@ -23,6 +23,19 @@ interface RealityArticle {
 // All verified reality show articles in reverse chronological order
 const realityArticles: RealityArticle[] = [
   {
+    id: "koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo",
+    show: "Koffee With Karan 9",
+    title: "Koffee With Karan 9: Ibrahim Ali Khan Shows His Hearing Aid, Sara Ali Khan Gets Candid on Dating",
+    excerpt:
+      "Ibrahim Ali Khan debuts on Koffee With Karan 9 with Sara. See what the promo shows about his hearing aid, Sara's dating reply and the release date.",
+    badge: "⚡ KWK 9 Episode 9",
+    badgeType: "lime",
+    image: "/images/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo.jpg",
+    href: "/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo",
+    readTime: "4 MIN READ",
+    timeAgo: "JUST IN",
+  },
+  {
     id: "raghu-ram-returns-roadies-rebirth-12-years",
     show: "Roadies Rebirth",
     title: "Raghu Ram Returns to Roadies After 12 Years With a Warning: “Be Careful What You Wish For”",
@@ -314,35 +327,35 @@ export default function RealityShowsView() {
 
         {/* Lead Section: Latest Reality Published Article (Cover Story) + The Last 2-3 Blogs Uploaded Before It */}
         <section className="lead">
-          {/* Featured Cover Story: Raghu Ram Returns to Roadies Rebirth After 12 Years */}
+          {/* Featured Cover Story: KWK 9 Sara Ali Khan & Ibrahim Ali Khan Promo */}
           <Link
-            href="/raghu-ram-returns-roadies-rebirth-12-years"
+            href="/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo"
             className="feature-card group block"
-            aria-label="Read full cover story: Raghu Ram Returns to Roadies After 12 Years With a Warning: “Be Careful What You Wish For”"
+            aria-label="Read full cover story: Koffee With Karan 9: Ibrahim Ali Khan Shows His Hearing Aid, Sara Ali Khan Gets Candid on Dating"
           >
             <div className="feature-media relative overflow-hidden">
               <Image
-                src="/images/raghu-ram-returns-roadies-rebirth-12-years.jpg"
-                alt="Raghu Ram Returns to Roadies Rebirth After 12 Years"
+                src="/images/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo.jpg"
+                alt="KWK 9: Ibrahim Ali Khan Shows Hearing Aid and Sara Ali Khan Gets Candid on Dating"
                 fill
                 priority
                 className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
                 sizes="(max-width: 980px) 100vw, 65vw"
               />
               <div className="noise" />
-              <span className="badge pink feature-tag z-10">
-                ⚡ ROADIES COMEBACK
+              <span className="badge lime feature-tag z-10">
+                ⚡ KWK 9 EPISODE 9
               </span>
             </div>
             <div className="feature-body">
               <h2 className="disp text-white group-hover:text-[var(--lime)] transition-colors">
-                Raghu Ram Returns to Roadies After 12 Years With a Warning: “Be Careful What You Wish For”
+                Koffee With Karan 9: Ibrahim Ali Khan Shows His Hearing Aid, Sara Ali Khan Gets Candid on Dating
               </h2>
               <p>
-                Raghu Ram is back on Roadies after 12 years. Read his “be careful what you wish for” message, the OGs vs NewGs teams and what to expect.
+                Ibrahim Ali Khan debuts on Koffee With Karan 9 with Sara. See what the promo shows about his hearing aid, Sara&apos;s dating reply and the release date.
               </p>
               <div className="meta-row mt-3">
-                <span className="text-[var(--magenta)] font-bold">MTV ROADIES REBIRTH</span>
+                <span className="text-[var(--magenta)] font-bold">KOFFEE WITH KARAN 9</span>
                 <span className="dot-sep">◆</span>
                 <span>4 MIN READ</span>
                 <span className="dot-sep">◆</span>
@@ -353,7 +366,34 @@ export default function RealityShowsView() {
 
           {/* Right Stack: The last 2-3 blogs uploaded before the latest one */}
           <div className="stack">
-            {/* Card 1: Eisha Singh Unfollows Avinash Mishra */}
+            {/* Card 1: Raghu Ram Returns to Roadies Rebirth After 12 Years */}
+            <Link
+              href="/raghu-ram-returns-roadies-rebirth-12-years"
+              className="card m1 group block"
+            >
+              <div className="card-media relative overflow-hidden">
+                <Image
+                  src="/images/raghu-ram-returns-roadies-rebirth-12-years.jpg"
+                  alt="Raghu Ram Returns to Roadies Rebirth After 12 Years"
+                  fill
+                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                  sizes="(max-width: 980px) 100vw, 35vw"
+                />
+                <span className="badge pink z-10 relative">⚡ Roadies Comeback</span>
+              </div>
+              <div className="card-body">
+                <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
+                  Raghu Ram Returns to Roadies After 12 Years With a Warning: “Be Careful What You Wish For”
+                </h3>
+                <div className="meta-row mt-2">
+                  <span className="text-[var(--magenta)] font-bold">MTV ROADIES REBIRTH</span>
+                  <span className="dot-sep">◆</span>
+                  <span>4 MIN READ</span>
+                </div>
+              </div>
+            </Link>
+
+            {/* Card 2: Eisha Singh Unfollows Avinash Mishra */}
             <Link
               href="/eisha-singh-unfollows-avinash-mishra"
               className="card m1 group block"
@@ -380,7 +420,7 @@ export default function RealityShowsView() {
               </div>
             </Link>
 
-            {/* Card 2: Yogesh Rawat Roadies Rebirth PI */}
+            {/* Card 3: Yogesh Rawat Roadies Rebirth PI */}
             <Link
               href="/yogesh-rawat-justin-dcruz-roadies-rebirth-pi"
               className="card m1 group block"
@@ -406,33 +446,6 @@ export default function RealityShowsView() {
                 </div>
               </div>
             </Link>
-
-            {/* Card 3: Shilpa Shetty to Host Pyaar Ka Pressure Cooker */}
-            <Link
-              href="/shilpa-shetty-host-pyaar-ka-pressure-cooker"
-              className="card m1 group block"
-            >
-              <div className="card-media relative overflow-hidden">
-                <Image
-                  src="/images/shilpa-shetty-host-pyaar-ka-pressure-cooker.jpg"
-                  alt="Shilpa Shetty to Host Pyaar Ka Pressure Cooker Colors TV"
-                  fill
-                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
-                  sizes="(max-width: 980px) 100vw, 35vw"
-                />
-                <span className="badge lime z-10 relative">⚡ New Reality Show</span>
-              </div>
-              <div className="card-body">
-                <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
-                  Shilpa Shetty to Host Pyaar Ka Pressure Cooker on Colors
-                </h3>
-                <div className="meta-row mt-2">
-                  <span className="text-[var(--magenta)] font-bold">COLORS &amp; JIOHOTSTAR</span>
-                  <span className="dot-sep">◆</span>
-                  <span>3 MIN READ</span>
-                </div>
-              </div>
-            </Link>
           </div>
         </section>
 
@@ -445,7 +458,7 @@ export default function RealityShowsView() {
               </h2>
             </div>
             <span className="text-xs font-mono text-[var(--lime)] font-bold">
-              8 STORIES PUBLISHED
+              {realityArticles.length} STORIES PUBLISHED
             </span>
           </div>
 

@@ -6,6 +6,12 @@ export const metadata: Metadata = {
   description:
     "Bollywood coverage from Buzz Originals — raw, unfiltered, built for the group chat. Red carpets, rumours, airport looks and exclusives.",
   keywords: [
+    "Koffee With Karan 9 Sara Ali Khan Ibrahim Ali Khan",
+    "KWK 9 promo",
+    "Ibrahim Ali Khan hearing aid",
+    "Sara Ali Khan dating",
+    "Koffee With Karan 9 episode 9",
+    "Koffee With Karan JioHotstar",
     "Maatrubhumi review",
     "Maatrubhumi vs Eetha",
     "Salman Khan Chitrangda Singh",
@@ -629,27 +635,27 @@ export const metadata: Metadata = {
     canonical: "/bollywood",
   },
   openGraph: {
-    title: "Maatrubhumi Review: Cast, Plot, Budget & Release Details | Buzz Originals",
+    title: "KWK 9: Ibrahim Ali Khan Shows Hearing Aid, Sara Talks Dating | Buzz Originals",
     description:
-      "Salman Khan's Maatrubhumi is out in theatres. Read the cast, plot, budget, CBFC rating, early reactions and the box office clash with Eetha.",
+      "Ibrahim Ali Khan debuts on Koffee With Karan 9 with Sara. See what the promo shows about his hearing aid, Sara's dating reply and the release date.",
     url: "https://www.buzzoriginals.com/bollywood",
     siteName: "Buzz Originals",
     images: [
       {
-        url: "/images/maatrubhumi-review-cast-plot-release-details.jpg",
+        url: "/images/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo.jpg",
         width: 1024,
         height: 576,
-        alt: "Maatrubhumi Review — Salman Khan as Colonel Bikkumalla Santosh Babu",
+        alt: "KWK 9: Ibrahim Ali Khan Shows Hearing Aid and Sara Ali Khan Gets Candid on Dating",
       },
     ],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Maatrubhumi Review: Cast, Plot, Budget & Release Details",
+    title: "KWK 9: Ibrahim Ali Khan Shows Hearing Aid, Sara Talks Dating",
     description:
-      "Salman Khan's Maatrubhumi is out in theatres. Read the cast, plot, budget, CBFC rating, early reactions and the box office clash with Eetha.",
-    images: ["/images/maatrubhumi-review-cast-plot-release-details.jpg"],
+      "Ibrahim Ali Khan debuts on Koffee With Karan 9 with Sara. See what the promo shows about his hearing aid, Sara's dating reply and the release date.",
+    images: ["/images/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo.jpg"],
   },
 };
 
@@ -676,26 +682,26 @@ export default function BollywoodPage() {
         {
           "@type": "ListItem",
           position: 1,
+          name: "Koffee With Karan 9: Ibrahim Ali Khan Shows His Hearing Aid, Sara Ali Khan Gets Candid on Dating",
+          url: "https://www.buzzoriginals.com/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo",
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
           name: "Maatrubhumi Review: Cast, Plot, Budget, Release Details and Early Reactions",
           url: "https://www.buzzoriginals.com/maatrubhumi-review-cast-plot-release-details",
         },
         {
           "@type": "ListItem",
-          position: 2,
+          position: 3,
           name: "Eetha Movie Review: Shraddha Kapoor Impresses, But Critics Say the Film Is Too Loud",
           url: "https://www.buzzoriginals.com/eetha-movie-review-shraddha-kapoor",
         },
         {
           "@type": "ListItem",
-          position: 3,
+          position: 4,
           name: "Shah Rukh Khan and Gauri Khan Reach Lucknow to Bless Rinku Singh and Priya Saroj",
           url: "https://www.buzzoriginals.com/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding",
-        },
-        {
-          "@type": "ListItem",
-          position: 4,
-          name: "Kabhi Khushi Kabhie Gham Returns to Theatres on December 11 for Its 25th Anniversary",
-          url: "https://www.buzzoriginals.com/kabhi-khushi-kabhie-gham-re-release-date",
         },
         {
           "@type": "ListItem",
