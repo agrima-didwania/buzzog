@@ -20,6 +20,16 @@ interface MovieArticle {
 
 const movieArticles: MovieArticle[] = [
   {
+    id: "stree-3-biggest-film-dinesh-vijan-maddock-universe-characters",
+    category: "Bollywood & Movies",
+    title: "Stree 3 Will Be the Biggest Film in the Franchise, Promises Dinesh Vijan",
+    badge: "⚡ MHCU Crossover",
+    badgeType: "lime",
+    image: "/images/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters.jpg",
+    href: "/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters",
+    readOrTime: "4 MIN READ",
+  },
+  {
     id: "maatrubhumi-review-cast-plot-release-details",
     category: "Movie Review",
     title: "Maatrubhumi Review: Cast, Plot, Budget, Release Details and Early Reactions",
@@ -276,16 +286,16 @@ export default function MoviesView() {
 
         {/* Lead Section: Latest Movie Published Article (Cover Story) + The Last 2 Blogs Uploaded Before It */}
         <section className="lead">
-          {/* Featured Card: Maatrubhumi Review */}
+          {/* Featured Card: Stree 3 Update */}
           <Link
-            href="/maatrubhumi-review-cast-plot-release-details"
+            href="/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters"
             className="feature-card group block"
-            aria-label="Read full article: Maatrubhumi Review: Cast, Plot, Budget, Release Details and Early Reactions"
+            aria-label="Read full article: Stree 3 Will Be the Biggest Film in the Franchise, Promises Dinesh Vijan"
           >
             <div className="feature-media relative overflow-hidden">
               <Image
-                src="/images/maatrubhumi-review-cast-plot-release-details.jpg"
-                alt="Maatrubhumi Review — Salman Khan as Colonel Bikkumalla Santosh Babu in War Drama"
+                src="/images/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters.jpg"
+                alt="Stree 3 Will Be the Biggest Film Yet, Says Dinesh Vijan — Rajkummar Rao, Shraddha Kapoor, Pankaj Tripathi, Aparshakti Khurana and Abhishek Banerjee"
                 fill
                 priority
                 className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
@@ -293,29 +303,56 @@ export default function MoviesView() {
               />
               <div className="noise" />
               <span className="badge lime feature-tag z-10">
-                ⚡ Movie Review
+                ⚡ MHCU Crossover
               </span>
             </div>
             <div className="feature-body">
               <h2 className="disp text-white group-hover:text-[var(--lime)] transition-colors">
-                Maatrubhumi Review: Cast, Plot, Budget, Release Details and Early Reactions
+                Stree 3 Will Be the Biggest Film in the Franchise, Promises Dinesh Vijan
               </h2>
               <p>
-                Salman Khan&apos;s Maatrubhumi is out in theatres. Read the cast, plot, budget, CBFC rating, early reactions and the box office clash with Eetha.
+                Dinesh Vijan says Stree 3 will be the franchise&apos;s biggest film, with Maddock universe characters uniting. Script is ready. Here&apos;s what we know so far.
               </p>
               <div className="meta-row mt-3">
-                <span className="text-[var(--lime)] font-bold">BOLLYWOOD &amp; MOVIE REVIEW</span>
+                <span className="text-[var(--lime)] font-bold">BOLLYWOOD &amp; MOVIES</span>
                 <span className="dot-sep">·</span>
                 <span>4 MIN READ</span>
                 <span className="dot-sep">·</span>
-                <span className="text-[var(--magenta)] font-bold">IN THEATRES NOW</span>
+                <span className="text-[var(--magenta)] font-bold">JUST IN</span>
               </div>
             </div>
           </Link>
 
           {/* Right Stack: The last movie blogs uploaded before this one */}
           <div className="stack">
-            {/* Card 1: Eetha Movie Review */}
+            {/* Card 1: Maatrubhumi Review */}
+            <Link
+              href="/maatrubhumi-review-cast-plot-release-details"
+              className="card m1 group block"
+            >
+              <div className="card-media relative overflow-hidden">
+                <Image
+                  src="/images/maatrubhumi-review-cast-plot-release-details.jpg"
+                  alt="Maatrubhumi Review — Salman Khan as Colonel Bikkumalla Santosh Babu in War Drama"
+                  fill
+                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                  sizes="(max-width: 980px) 100vw, 35vw"
+                />
+                <span className="badge lime z-10 relative">⚡ Movie Review</span>
+              </div>
+              <div className="card-body">
+                <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
+                  Maatrubhumi Review: Cast, Plot, Budget, Release Details and Early Reactions
+                </h3>
+                <div className="meta-row mt-2">
+                  <span className="text-[var(--lime)] font-bold">BOLLYWOOD &amp; MOVIE REVIEW</span>
+                  <span className="dot-sep">◆</span>
+                  <span>4 MIN READ</span>
+                </div>
+              </div>
+            </Link>
+
+            {/* Card 2: Eetha Movie Review */}
             <Link
               href="/eetha-movie-review-shraddha-kapoor"
               className="card m1 group block"
@@ -342,7 +379,7 @@ export default function MoviesView() {
               </div>
             </Link>
 
-            {/* Card 2: K3G 25th Anniversary Re-Release */}
+            {/* Card 3: K3G 25th Anniversary Re-Release */}
             <Link
               href="/kabhi-khushi-kabhie-gham-re-release-date"
               className="card m1 group block"
@@ -369,7 +406,7 @@ export default function MoviesView() {
               </div>
             </Link>
 
-            {/* Card 3: Tedhi Hain Par Meri Hain Shoot Wrap */}
+            {/* Card 4: Tedhi Hain Par Meri Hain Shoot Wrap */}
             <Link
               href="/tedhi-hain-par-meri-hain-shooting-wrap"
               className="card m1 group block"
@@ -392,33 +429,6 @@ export default function MoviesView() {
                   <span className="text-[var(--lime)] font-bold">BOLLYWOOD &amp; MOVIES</span>
                   <span className="dot-sep">◆</span>
                   <span>3 MIN READ</span>
-                </div>
-              </div>
-            </Link>
-
-            {/* Card 4: Sai Pallavi Sita Fight Scene in Ramayana */}
-            <Link
-              href="/sai-pallavi-sita-fight-scene-ramayana-controversy"
-              className="card m1 group block"
-            >
-              <div className="card-media relative overflow-hidden">
-                <Image
-                  src="/images/sai-pallavi-sita-fight-scene-ramayana-controversy.jpg"
-                  alt="Sai Pallavi Sita Fight Scene in Ramayana Sparks Debate"
-                  fill
-                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
-                  sizes="(max-width: 980px) 100vw, 35vw"
-                />
-                <span className="badge lime z-10 relative">⚡ Viral Debate</span>
-              </div>
-              <div className="card-body">
-                <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
-                  Sai Pallavi’s Sita Fight Scene in Ramayana Divides the Internet
-                </h3>
-                <div className="meta-row mt-2">
-                  <span className="text-[var(--lime)] font-bold">MOVIES &amp; RAMAYANA</span>
-                  <span className="dot-sep">◆</span>
-                  <span>4 MIN READ</span>
                 </div>
               </div>
             </Link>

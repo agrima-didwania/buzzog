@@ -185,6 +185,20 @@ export default function Home() {
 
   const editorialArticles: EditorialArticle[] = [
     {
+      id: "stree-3-biggest-film-dinesh-vijan-maddock-universe-characters",
+      anchorId: "stree-3-dinesh-vijan-story",
+      href: "/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters",
+      title: "Stree 3 Will Be the Biggest Film in the Franchise, Promises Dinesh Vijan",
+      excerpt: "Dinesh Vijan says Stree 3 will be the franchise's biggest film, with Maddock universe characters uniting. Script is ready. Here's what we know so far.",
+      category: "Bollywood",
+      secondaryCategory: "Latest",
+      displayCategory: "BOLLYWOOD & MOVIES",
+      badge: "MHCU Crossover",
+      badgeType: "lime",
+      readTime: "4 MIN READ",
+      image: "/images/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters.jpg",
+    },
+    {
       id: "top-5-indian-web-series-2026-ranked",
       anchorId: "top-5-web-series-2026-story",
       href: "/top-5-indian-web-series-2026-ranked",
@@ -1673,15 +1687,15 @@ export default function Home() {
         <section className="hero" id="featured">
           {/* 1. Main Featured Story (Commanding Top Story Presentation) */}
           <Link
-            href="/top-5-indian-web-series-2026-ranked"
+            href="/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters"
             className="feature-card flex flex-col transition-all hover:border-[var(--lime)] focus-visible:ring-2 focus-visible:ring-[var(--lime)] group"
             style={{ textDecoration: "none", color: "inherit" }}
-            aria-label="Read full article: Top 5 Indian Web Series of 2026: We Compared the Lists and Ranked Them"
+            aria-label="Read full article: Stree 3 Will Be the Biggest Film in the Franchise, Promises Dinesh Vijan"
           >
             <div className="feature-media" style={{ overflow: "hidden", position: "relative" }}>
               <Image
-                src="/images/top-5-indian-web-series-2026-ranked.jpg"
-                alt="Top 5 Indian Web Series of 2026: Made in India A Titan Story, Taskaree, Operation Safed Sagar, Pritam and Pedro, and Chiraiya"
+                src="/images/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters.jpg"
+                alt="Stree 3 Will Be the Biggest Film Yet, Says Dinesh Vijan — Rajkummar Rao, Shraddha Kapoor, Pankaj Tripathi, Aparshakti Khurana and Abhishek Banerjee"
                 fill
                 priority
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 60vw, 750px"
@@ -1690,45 +1704,45 @@ export default function Home() {
               />
               <div className="noise" style={{ pointerEvents: "none" }}></div>
               <div className="feature-tag flex items-center gap-2">
-                <span className="badge lime">📺 WEB SERIES &amp; OTT</span>
-                <span className="badge pink">2026 Rankings</span>
-                <span className="badge">Ormax · Filmfare · THR India</span>
+                <span className="badge lime">⚡ BOLLYWOOD &amp; MOVIES</span>
+                <span className="badge pink">MHCU Crossover</span>
+                <span className="badge">Stree 3 · Dinesh Vijan</span>
               </div>
             </div>
             <div className="feature-body">
               <div className="flex items-center gap-2 mb-2 font-mono text-xs text-[var(--lime)] font-bold tracking-wider uppercase">
-                <span>★ TOP STORY · WEB SERIES &amp; OTT</span>
+                <span>★ TOP STORY · BOLLYWOOD &amp; MOVIES</span>
               </div>
               <h1 className="disp" style={{ color: "#fff" }}>
-                Top 5 Indian Web Series of 2026: We Compared the Lists and Ranked Them
+                Stree 3 Will Be the Biggest Film in the Franchise, Promises Dinesh Vijan
               </h1>
               <p>
-                We compared Filmfare, Ormax and Hollywood Reporter India to rank the top 5 Indian web series of 2026. See why Made in India: A Titan Story is number one.
+                Dinesh Vijan says Stree 3 will be the franchise&apos;s biggest film, with Maddock universe characters uniting. Script is ready. Here&apos;s what we know so far.
               </p>
 
               {/* Editorial Highlights Box */}
               <div className="feature-highlights">
                 <div className="feature-highlights-header">
                   <span className="w-2 h-2 rounded-full bg-[var(--lime)] animate-pulse inline-block"></span>
-                  <span>2026 OTT Scorecard — Experts vs Viewers Across Prime Video, Netflix &amp; JioHotstar</span>
+                  <span>Inside Stree 3 Update — Script Status, MHCU Crossover &amp; 2027–2028 Release Window</span>
                 </div>
                 <ul className="feature-highlights-list">
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">#1 Made in India – A Titan Story:</strong> Tops Filmfare &amp; THR India, ranks #2 on Ormax, and won Best Web Series (OTT) at IFFI 2026.
+                      <strong className="text-white font-medium">Script Ready &amp; Universe Reunion:</strong> At Agenda AajTak 2026, Vijan confirmed writing is complete and teased &ldquo;Iss bar Stree 3 mein sab milege.&rdquo;
                     </span>
                   </li>
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">Viewers&apos; Choice vs Critics:</strong> Rajkumar Hirani&apos;s Pritam and Pedro leads Ormax with 23.5M viewers but lands at #4 due to split reviews.
+                      <strong className="text-white font-medium">Why the Wait:</strong> Makers want Amar Kaushik to finish his current film first so audiences miss the characters before the biggest instalment yet.
                     </span>
                   </li>
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">Zero Returning Franchises:</strong> Taskaree (#2), Operation Safed Sagar (#3), and Chiraiya (#5) join a year where original stories beat sequels.
+                      <strong className="text-white font-medium">Release Window:</strong> August 13, 2027 no longer looks likely; recent reports differ between December 2027 and 2028.
                     </span>
                   </li>
                 </ul>
@@ -1736,9 +1750,9 @@ export default function Home() {
 
               <div className="meta-row mt-auto pt-3 border-t border-white/[0.06] flex items-center justify-between">
                 <div className="flex items-center gap-3">
-                  <span>WEB SERIES &amp; OTT</span>
+                  <span>BOLLYWOOD &amp; MOVIES</span>
                   <span className="dot-sep">◆</span>
-                  <span>5 MIN READ</span>
+                  <span>4 MIN READ</span>
                   <span className="dot-sep">◆</span>
                   <span style={{ color: "var(--lime)" }}>TOP STORY</span>
                 </div>
@@ -1759,6 +1773,18 @@ export default function Home() {
               <span className="trend-rank">01</span>
               <div className="trend-text">
                 <Link
+                  href="/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters"
+                  style={{ color: "inherit" }}
+                >
+                  <h3>Stree 3 biggest film yet: Dinesh Vijan says script is ready, teases MHCU crossover &amp; 2027–2028 release window</h3>
+                  <span>BOLLYWOOD &amp; MOVIES</span>
+                </Link>
+              </div>
+            </div>
+            <div className="trend-item">
+              <span className="trend-rank">02</span>
+              <div className="trend-text">
+                <Link
                   href="/top-5-indian-web-series-2026-ranked"
                   style={{ color: "inherit" }}
                 >
@@ -1768,7 +1794,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">02</span>
+              <span className="trend-rank">03</span>
               <div className="trend-text">
                 <Link
                   href="/shraddha-kapoor-teary-eetha-theatre-visit-fans"
@@ -1780,7 +1806,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">03</span>
+              <span className="trend-rank">04</span>
               <div className="trend-text">
                 <Link
                   href="/3-idiots-2-not-shelved-source-denies-reports"
@@ -1792,7 +1818,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">04</span>
+              <span className="trend-rank">05</span>
               <div className="trend-text">
                 <Link
                   href="/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo"
@@ -1804,7 +1830,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">05</span>
+              <span className="trend-rank">06</span>
               <div className="trend-text">
                 <Link
                   href="/maatrubhumi-review-cast-plot-release-details"
@@ -1816,7 +1842,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">06</span>
+              <span className="trend-rank">07</span>
               <div className="trend-text">
                 <Link
                   href="/eetha-movie-review-shraddha-kapoor"
@@ -1828,7 +1854,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">07</span>
+              <span className="trend-rank">08</span>
               <div className="trend-text">
                 <Link
                   href="/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding"
@@ -1840,7 +1866,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">08</span>
+              <span className="trend-rank">09</span>
               <div className="trend-text">
                 <Link
                   href="/kabhi-khushi-kabhie-gham-re-release-date"
@@ -1852,7 +1878,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">09</span>
+              <span className="trend-rank">10</span>
               <div className="trend-text">
                 <Link
                   href="/tedhi-hain-par-meri-hain-shooting-wrap"
@@ -1860,18 +1886,6 @@ export default function Home() {
                 >
                   <h3>Tedhi Hain Par Meri Hain wraps shoot in Rajasthan: Jitendra Kumar, Mahvash, story, crew &amp; mid-2027 plan</h3>
                   <span>BOLLYWOOD &amp; MOVIES</span>
-                </Link>
-              </div>
-            </div>
-            <div className="trend-item">
-              <span className="trend-rank">10</span>
-              <div className="trend-text">
-                <Link
-                  href="/panchayat-season-5-review"
-                  style={{ color: "inherit" }}
-                >
-                  <h3>Panchayat Season 5 Review: Story, Cast, Critic Ratings (2.5–3.5/5) &amp; Is It Worth Watching?</h3>
-                  <span>WEB SERIES REVIEW</span>
                 </Link>
               </div>
             </div>

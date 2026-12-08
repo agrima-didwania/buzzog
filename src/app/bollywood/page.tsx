@@ -6,6 +6,12 @@ export const metadata: Metadata = {
   description:
     "Bollywood coverage from Buzz Originals — raw, unfiltered, built for the group chat. Red carpets, rumours, airport looks and exclusives.",
   keywords: [
+    "Stree 3",
+    "Stree 3 release date",
+    "Dinesh Vijan",
+    "Maddock Horror Comedy Universe",
+    "MHCU",
+    "Stree 3 biggest film",
     "Shraddha Kapoor Eetha",
     "Eetha theatre visit",
     "Shraddha Kapoor emotional video",
@@ -646,27 +652,29 @@ export const metadata: Metadata = {
     canonical: "/bollywood",
   },
   openGraph: {
-    title: "Shraddha Kapoor Cries at Eetha Theatre Visit, Thanks Fans | Buzz Originals",
+    title: "Stree 3 Will Be the Biggest Film Yet, Says Dinesh Vijan | Buzz Originals",
     description:
-      "Shraddha Kapoor got teary during a surprise Eetha theatre visit and thanked fans. Read what she said, box office update and Siddhanth's reaction.",
+      "Dinesh Vijan says Stree 3 will be the franchise's biggest film, with Maddock universe characters uniting. Script is ready. Here's what we know so far.",
     url: "https://www.buzzoriginals.com/bollywood",
     siteName: "Buzz Originals",
     images: [
       {
-        url: "/images/shraddha-kapoor-teary-eetha-theatre-visit-fans.jpg",
+        url: "/images/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters.jpg",
         width: 1024,
         height: 576,
-        alt: "Shraddha Kapoor Gets Teary-Eyed at Eetha Screening, Thanks Fans for Their Love",
+        alt: "Stree 3 Will Be the Biggest Film Yet, Says Dinesh Vijan",
       },
     ],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Shraddha Kapoor Cries at Eetha Theatre Visit, Thanks Fans",
+    title: "Stree 3 Will Be the Biggest Film Yet, Says Dinesh Vijan",
     description:
-      "Shraddha Kapoor got teary during a surprise Eetha theatre visit and thanked fans. Read what she said, box office update and Siddhanth's reaction.",
-    images: ["/images/shraddha-kapoor-teary-eetha-theatre-visit-fans.jpg"],
+      "Dinesh Vijan says Stree 3 will be the franchise's biggest film, with Maddock universe characters uniting. Script is ready. Here's what we know so far.",
+    images: [
+      "/images/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters.jpg",
+    ],
   },
 };
 
@@ -693,24 +701,30 @@ export default function BollywoodPage() {
         {
           "@type": "ListItem",
           position: 1,
+          name: "Stree 3 Will Be the Biggest Film in the Franchise, Promises Dinesh Vijan",
+          url: "https://www.buzzoriginals.com/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters",
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
           name: "Shraddha Kapoor Gets Teary-Eyed at Eetha Screening, Thanks Fans for Their Love",
           url: "https://www.buzzoriginals.com/shraddha-kapoor-teary-eetha-theatre-visit-fans",
         },
         {
           "@type": "ListItem",
-          position: 2,
+          position: 3,
           name: "Is 3 Idiots 2 Really Shelved? Here Is What We Know",
           url: "https://www.buzzoriginals.com/3-idiots-2-not-shelved-source-denies-reports",
         },
         {
           "@type": "ListItem",
-          position: 3,
+          position: 4,
           name: "Koffee With Karan 9: Ibrahim Ali Khan Shows His Hearing Aid, Sara Ali Khan Gets Candid on Dating",
           url: "https://www.buzzoriginals.com/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo",
         },
         {
           "@type": "ListItem",
-          position: 4,
+          position: 5,
           name: "Maatrubhumi Review: Cast, Plot, Budget, Release Details and Early Reactions",
           url: "https://www.buzzoriginals.com/maatrubhumi-review-cast-plot-release-details",
         },

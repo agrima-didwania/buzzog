@@ -6,6 +6,12 @@ export const metadata: Metadata = {
   description:
     "Movies coverage from Buzz Originals — raw, unfiltered, built for the group chat. Box office numbers, trailer breakdowns, clashes and spoiler-free verdicts.",
   keywords: [
+    "Stree 3",
+    "Stree 3 release date",
+    "Dinesh Vijan",
+    "Maddock Horror Comedy Universe",
+    "MHCU",
+    "Stree 3 biggest film",
     "Maatrubhumi review",
     "Maatrubhumi vs Eetha",
     "Salman Khan Chitrangda Singh",
@@ -129,27 +135,29 @@ export const metadata: Metadata = {
     canonical: "/movies",
   },
   openGraph: {
-    title: "Maatrubhumi Review: Cast, Plot, Budget & Release Details | Buzz Originals",
+    title: "Stree 3 Will Be the Biggest Film Yet, Says Dinesh Vijan | Buzz Originals",
     description:
-      "Salman Khan's Maatrubhumi is out in theatres. Read the cast, plot, budget, CBFC rating, early reactions and the box office clash with Eetha.",
+      "Dinesh Vijan says Stree 3 will be the franchise's biggest film, with Maddock universe characters uniting. Script is ready. Here's what we know so far.",
     url: "https://www.buzzoriginals.com/movies",
     siteName: "Buzz Originals",
     images: [
       {
-        url: "/images/maatrubhumi-review-cast-plot-release-details.jpg",
+        url: "/images/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters.jpg",
         width: 1024,
         height: 576,
-        alt: "Maatrubhumi Review — Salman Khan as Colonel Bikkumalla Santosh Babu",
+        alt: "Stree 3 Will Be the Biggest Film Yet, Says Dinesh Vijan",
       },
     ],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Maatrubhumi Review: Cast, Plot, Budget & Release Details",
+    title: "Stree 3 Will Be the Biggest Film Yet, Says Dinesh Vijan",
     description:
-      "Salman Khan's Maatrubhumi is out in theatres. Read the cast, plot, budget, CBFC rating, early reactions and the box office clash with Eetha.",
-    images: ["/images/maatrubhumi-review-cast-plot-release-details.jpg"],
+      "Dinesh Vijan says Stree 3 will be the franchise's biggest film, with Maddock universe characters uniting. Script is ready. Here's what we know so far.",
+    images: [
+      "/images/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters.jpg",
+    ],
   },
 };
 
@@ -176,24 +184,30 @@ export default function MoviesPage() {
         {
           "@type": "ListItem",
           position: 1,
+          name: "Stree 3 Will Be the Biggest Film in the Franchise, Promises Dinesh Vijan",
+          url: "https://www.buzzoriginals.com/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters",
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
           name: "Maatrubhumi Review: Cast, Plot, Budget, Release Details and Early Reactions",
           url: "https://www.buzzoriginals.com/maatrubhumi-review-cast-plot-release-details",
         },
         {
           "@type": "ListItem",
-          position: 2,
+          position: 3,
           name: "Eetha Movie Review: Shraddha Kapoor Impresses, But Critics Say the Film Is Too Loud",
           url: "https://www.buzzoriginals.com/eetha-movie-review-shraddha-kapoor",
         },
         {
           "@type": "ListItem",
-          position: 3,
+          position: 4,
           name: "Kabhi Khushi Kabhie Gham Returns to Theatres on December 11 for Its 25th Anniversary",
           url: "https://www.buzzoriginals.com/kabhi-khushi-kabhie-gham-re-release-date",
         },
         {
           "@type": "ListItem",
-          position: 4,
+          position: 5,
           name: "Tedhi Hain Par Meri Hain: Jitendra Kumar and Mahvash Finish Shooting Their Romantic Comedy",
           url: "https://www.buzzoriginals.com/tedhi-hain-par-meri-hain-shooting-wrap",
         },

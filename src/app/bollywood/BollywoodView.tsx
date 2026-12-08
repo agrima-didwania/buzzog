@@ -20,6 +20,16 @@ interface BollywoodArticle {
 
 const bollywoodArticles: BollywoodArticle[] = [
   {
+    id: "stree-3-biggest-film-dinesh-vijan-maddock-universe-characters",
+    category: "Bollywood & Movies",
+    title: "Stree 3 Will Be the Biggest Film in the Franchise, Promises Dinesh Vijan",
+    badge: "⚡ MHCU Crossover",
+    badgeType: "lime",
+    image: "/images/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters.jpg",
+    href: "/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters",
+    readOrTime: "4 MIN READ",
+  },
+  {
     id: "shraddha-kapoor-teary-eetha-theatre-visit-fans",
     category: "Bollywood & Box Office",
     title: "Shraddha Kapoor Gets Teary-Eyed at Eetha Screening, Thanks Fans for Their Love",
@@ -876,16 +886,16 @@ export default function BollywoodView() {
 
         {/* Lead Section: Latest Bollywood Published Article (Cover Story) + The Last 2-3 Blogs Uploaded Before It */}
         <section className="lead">
-          {/* Cover Story: Latest Published Bollywood Story (Shraddha Kapoor Eetha Theatre Visit) */}
+          {/* Cover Story: Latest Published Bollywood Story (Stree 3 Update) */}
           <Link
-            href="/shraddha-kapoor-teary-eetha-theatre-visit-fans"
+            href="/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters"
             className="feature-card group block"
-            aria-label="Read full cover story: Shraddha Kapoor Gets Teary-Eyed at Eetha Screening, Thanks Fans for Their Love"
+            aria-label="Read full cover story: Stree 3 Will Be the Biggest Film in the Franchise, Promises Dinesh Vijan"
           >
             <div className="feature-media relative overflow-hidden">
               <Image
-                src="/images/shraddha-kapoor-teary-eetha-theatre-visit-fans.jpg"
-                alt="Shraddha Kapoor Gets Teary-Eyed at Eetha Screening, Thanks Fans for Their Love"
+                src="/images/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters.jpg"
+                alt="Stree 3 Will Be the Biggest Film Yet, Says Dinesh Vijan — Rajkummar Rao, Shraddha Kapoor, Pankaj Tripathi, Aparshakti Khurana and Abhishek Banerjee"
                 fill
                 priority
                 className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
@@ -893,18 +903,18 @@ export default function BollywoodView() {
               />
               <div className="noise" />
               <span className="badge lime feature-tag z-10">
-                ⚡ THEATRE REACTION
+                ⚡ MHCU CROSSOVER
               </span>
             </div>
             <div className="feature-body">
               <h2 className="disp text-white group-hover:text-[var(--lime)] transition-colors">
-                Shraddha Kapoor Gets Teary-Eyed at Eetha Screening, Thanks Fans for Their Love
+                Stree 3 Will Be the Biggest Film in the Franchise, Promises Dinesh Vijan
               </h2>
               <p>
-                Shraddha Kapoor got teary during a surprise Eetha theatre visit and thanked fans. Read what she said, box office update and Siddhanth&apos;s reaction.
+                Dinesh Vijan says Stree 3 will be the franchise&apos;s biggest film, with Maddock universe characters uniting. Script is ready. Here&apos;s what we know so far.
               </p>
               <div className="meta-row mt-3">
-                <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; BOX OFFICE</span>
+                <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; MOVIES</span>
                 <span className="dot-sep">◆</span>
                 <span>4 MIN READ</span>
                 <span className="dot-sep">◆</span>
@@ -915,7 +925,34 @@ export default function BollywoodView() {
 
           {/* Right Stack: The last 2-3 blogs uploaded before the latest one */}
           <div className="stack">
-            {/* Card 1: 3 Idiots 2 Update */}
+            {/* Card 1: Shraddha Kapoor Eetha Theatre Visit */}
+            <Link
+              href="/shraddha-kapoor-teary-eetha-theatre-visit-fans"
+              className="card m1 group block"
+            >
+              <div className="card-media relative overflow-hidden">
+                <Image
+                  src="/images/shraddha-kapoor-teary-eetha-theatre-visit-fans.jpg"
+                  alt="Shraddha Kapoor Gets Teary-Eyed at Eetha Screening, Thanks Fans for Their Love"
+                  fill
+                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                  sizes="(max-width: 980px) 100vw, 35vw"
+                />
+                <span className="badge lime z-10 relative">⚡ THEATRE REACTION</span>
+              </div>
+              <div className="card-body">
+                <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
+                  Shraddha Kapoor Gets Teary-Eyed at Eetha Screening, Thanks Fans for Their Love
+                </h3>
+                <div className="meta-row mt-2">
+                  <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; BOX OFFICE</span>
+                  <span className="dot-sep">◆</span>
+                  <span>4 MIN READ</span>
+                </div>
+              </div>
+            </Link>
+
+            {/* Card 2: 3 Idiots 2 Update */}
             <Link
               href="/3-idiots-2-not-shelved-source-denies-reports"
               className="card m1 group block"
@@ -942,7 +979,7 @@ export default function BollywoodView() {
               </div>
             </Link>
 
-            {/* Card 2: KWK 9 Sara & Ibrahim */}
+            {/* Card 3: KWK 9 Sara & Ibrahim */}
             <Link
               href="/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo"
               className="card m1 group block"
@@ -963,33 +1000,6 @@ export default function BollywoodView() {
                 </h3>
                 <div className="meta-row mt-2">
                   <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; REALITY SHOWS</span>
-                  <span className="dot-sep">◆</span>
-                  <span>4 MIN READ</span>
-                </div>
-              </div>
-            </Link>
-
-            {/* Card 3: Maatrubhumi Review */}
-            <Link
-              href="/maatrubhumi-review-cast-plot-release-details"
-              className="card m1 group block"
-            >
-              <div className="card-media relative overflow-hidden">
-                <Image
-                  src="/images/maatrubhumi-review-cast-plot-release-details.jpg"
-                  alt="Maatrubhumi Review — Salman Khan as Colonel Bikkumalla Santosh Babu in War Drama"
-                  fill
-                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
-                  sizes="(max-width: 980px) 100vw, 35vw"
-                />
-                <span className="badge lime z-10 relative">⚡ MOVIE REVIEW</span>
-              </div>
-              <div className="card-body">
-                <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
-                  Maatrubhumi Review: Cast, Plot, Budget, Release Details and Early Reactions
-                </h3>
-                <div className="meta-row mt-2">
-                  <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; MOVIE REVIEW</span>
                   <span className="dot-sep">◆</span>
                   <span>4 MIN READ</span>
                 </div>
