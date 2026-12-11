@@ -5,7 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Diljit Dosanjh Aura India Tour: Chandigarh and Kolkata Dates | Buzz Originals",
+  title: "Diljit Dosanjh Aura India Tour: Chandigarh and Kolkata Dates",
   description:
     "Diljit Dosanjh's Aura India Tour now includes Chandigarh on December 12 and Kolkata on December 19. See the full 2026 schedule, venues and ticket sale dates.",
   keywords: [
@@ -72,7 +72,7 @@ export default function DiljitAuraTourChandigarhKolkataPage() {
       name: "Buzz Originals",
       logo: {
         "@type": "ImageObject",
-        url: "https://www.buzzoriginals.com/images/logo.png",
+        url: "https://www.buzzoriginals.com/assets/buzzog-logo.png",
       },
     },
     mainEntityOfPage: {
@@ -138,7 +138,7 @@ export default function DiljitAuraTourChandigarhKolkataPage() {
 
       <Header activeNav="Bollywood" />
 
-      <main className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 pb-16">
+      <main id="main-content" className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 pb-16">
         {/* Breadcrumb Navigation */}
         <nav
           aria-label="Breadcrumb"

@@ -146,7 +146,7 @@ export default function HimeshDeepikaVangaPage() {
       <Header activeNav="Bollywood" />
 
       {/* Main Content Area */}
-      <main
+      <main id="main-content"
         style={{
           maxWidth: "860px",
           margin: "0 auto",

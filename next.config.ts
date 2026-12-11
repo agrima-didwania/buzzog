@@ -12,6 +12,37 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  async redirects() {
+    return [
+      {
+        source: "/page/1",
+        destination: "/",
+        permanent: true,
+      },
+      {
+        source: "/:path*",
+        has: [
+          {
+            type: "host",
+            value: "buzzoriginals.in",
+          },
+        ],
+        destination: "https://www.buzzoriginals.com/:path*",
+        permanent: true,
+      },
+      {
+        source: "/:path*",
+        has: [
+          {
+            type: "host",
+            value: "www.buzzoriginals.in",
+          },
+        ],
+        destination: "https://www.buzzoriginals.com/:path*",
+        permanent: true,
+      },
+    ];
+  },
   async rewrites() {
     return [
       {

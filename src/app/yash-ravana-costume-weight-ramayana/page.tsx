@@ -5,7 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Yash’s Ravana Costume in Ramayana Weighed Up to 33 kg | Buzz Originals",
+  title: "Yash’s Ravana Costume in Ramayana Weighed Up to 33 kg",
   description:
     "Costume designer Saniya Sardhariya reveals Yash’s Ravana looks in Ramayana weighed up to 33 kg, and his crown alone was 1.8 kg. Read the full details.",
   keywords: [
@@ -71,7 +71,7 @@ export default function YashRavanaCostumeWeightPage() {
       name: "Buzz Originals",
       logo: {
         "@type": "ImageObject",
-        url: "https://www.buzzoriginals.com/images/logo.png",
+        url: "https://www.buzzoriginals.com/assets/buzzog-logo.png",
       },
     },
     mainEntityOfPage: {
@@ -126,7 +126,7 @@ export default function YashRavanaCostumeWeightPage() {
 
       <Header activeNav="Bollywood" />
 
-      <main className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 pb-16">
+      <main id="main-content" className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 pb-16">
         {/* Breadcrumb Navigation */}
         <nav
           aria-label="Breadcrumb"

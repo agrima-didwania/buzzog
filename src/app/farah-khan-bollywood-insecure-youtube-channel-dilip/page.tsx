@@ -5,7 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Farah Khan on Bollywood Insecurity & Her YouTube Channel | Buzz Originals",
+  title: "Farah Khan on Bollywood Insecurity & Her YouTube Channel",
   description:
     "Farah Khan opens up about insecurity in Bollywood and why she started her YouTube channel with cook Dilip. Read what she told Neha Dhupia and Angad Bedi.",
   keywords: [
@@ -73,7 +73,7 @@ export default function FarahKhanYouTubePage() {
       name: "Buzz Originals",
       logo: {
         "@type": "ImageObject",
-        url: "https://www.buzzoriginals.com/images/logo.png",
+        url: "https://www.buzzoriginals.com/assets/buzzog-logo.png",
       },
     },
     mainEntityOfPage: {
@@ -126,7 +126,7 @@ export default function FarahKhanYouTubePage() {
 
       <Header />
 
-      <main className="max-w-4xl mx-auto px-4 py-8 md:py-12">
+      <main id="main-content" className="max-w-4xl mx-auto px-4 py-8 md:py-12">
         {/* Breadcrumb Navigation */}
         <nav
           aria-label="Breadcrumb"

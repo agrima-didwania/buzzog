@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 import SocialShare from "@/components/SocialShare";
 
 export const metadata: Metadata = {
-  title: "Mirzapur: The Movie Now Streaming on Prime With Extended Cut | Buzz Originals",
+  title: "Mirzapur: The Movie Now Streaming on Prime With Extended Cut",
   description:
     "Mirzapur: The Movie is now on Prime Video with an extended cut and unseen scenes. Check the runtime, cast, language and how to watch.",
   keywords: [
@@ -133,7 +133,7 @@ export default function MirzapurMovieArticlePage() {
       <Header activeNav="Web Series" />
 
       {/* Article Container */}
-      <main className="article-wrap">
+      <main id="main-content" className="article-wrap">
         {/* Breadcrumb Navigation */}
         <nav className="article-breadcrumb" aria-label="Breadcrumb">
           <Link href="/">HOME</Link>

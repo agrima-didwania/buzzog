@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 import SocialShare from "@/components/SocialShare";
 
 export const metadata: Metadata = {
-  title: "Patrick Stewart Dies at 86: Professor X's Final Role | Buzz Originals",
+  title: "Patrick Stewart Dies at 86: Professor X's Final Role",
   description:
     "Patrick Stewart, Star Trek's Picard and X-Men's Professor X, died at 86. Marvel confirms Avengers: Doomsday is his final on-screen role.",
   keywords: [
@@ -131,7 +131,7 @@ export default function PatrickStewartArticlePage() {
       <Header activeNav="Movies" />
 
       {/* Article Container */}
-      <main className="article-wrap">
+      <main id="main-content" className="article-wrap">
         {/* Breadcrumb Navigation */}
         <nav className="article-breadcrumb" aria-label="Breadcrumb">
           <Link href="/">HOME</Link>

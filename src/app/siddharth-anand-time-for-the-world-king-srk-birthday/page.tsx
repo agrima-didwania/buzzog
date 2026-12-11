@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 import SocialShare from "@/components/SocialShare";
 
 export const metadata: Metadata = {
-  title: "SRK’s King Update? Siddharth Anand’s Cryptic Post Explained | Buzz Originals",
+  title: "SRK’s King Update? Siddharth Anand’s Cryptic Post Explained",
   description:
     "Siddharth Anand posted “It’s” and then “Time For The World” about King. Is a surprise coming on Shah Rukh Khan’s 61st birthday? Here’s what we know.",
   keywords: [
@@ -133,7 +133,7 @@ export default function KingArticlePage() {
       <Header activeNav="Bollywood" />
 
       {/* Article Container */}
-      <main className="article-wrap">
+      <main id="main-content" className="article-wrap">
         {/* Breadcrumb Navigation */}
         <nav className="article-breadcrumb" aria-label="Breadcrumb">
           <Link href="/">HOME</Link>

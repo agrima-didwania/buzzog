@@ -5,7 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Ranbir Kapoor Directorial Debut Plans: 2-3 Years Away | Buzz Originals",
+  title: "Ranbir Kapoor Directorial Debut Plans: 2-3 Years Away",
   description:
     "Ranbir Kapoor plans to direct his first film in 2-3 years. Here’s what he really meant by “last decade as an actor” and the kind of film he wants to make.",
   keywords: [
@@ -73,7 +73,7 @@ export default function RanbirKapoorDirectorialDebutPage() {
       name: "Buzz Originals",
       logo: {
         "@type": "ImageObject",
-        url: "https://www.buzzoriginals.com/images/logo.png",
+        url: "https://www.buzzoriginals.com/assets/buzzog-logo.png",
       },
     },
     mainEntityOfPage: {
@@ -127,7 +127,7 @@ export default function RanbirKapoorDirectorialDebutPage() {
 
       <Header activeNav="Bollywood" />
 
-      <main className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 pb-16">
+      <main id="main-content" className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 pb-16">
         {/* Breadcrumb Navigation */}
         <nav
           aria-label="Breadcrumb"

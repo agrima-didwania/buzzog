@@ -5,7 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Eisha Singh Unfollows Avinash Mishra: What Fans Are Saying | Buzz Originals",
+  title: "Eisha Singh Unfollows Avinash Mishra: What Fans Are Saying",
   description:
     "Eisha Singh has reportedly unfollowed Avinash Mishra on Instagram after their viral “I love you” moment. Here is what we know so far.",
   keywords: [
@@ -76,7 +76,7 @@ export default function EishaAvinashUnfollowPage() {
       name: "Buzz Originals",
       logo: {
         "@type": "ImageObject",
-        url: "https://www.buzzoriginals.com/images/logo.png",
+        url: "https://www.buzzoriginals.com/assets/buzzog-logo.png",
       },
     },
     mainEntityOfPage: {
@@ -132,7 +132,7 @@ export default function EishaAvinashUnfollowPage() {
 
       <Header activeNav="Reality Shows" />
 
-      <main className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 pb-16">
+      <main id="main-content" className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 pb-16">
         {/* Breadcrumb Navigation */}
         <nav
           aria-label="Breadcrumb"

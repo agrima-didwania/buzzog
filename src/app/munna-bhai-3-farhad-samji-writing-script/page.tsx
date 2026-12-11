@@ -5,7 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Munna Bhai 3 Update: Farhad Samji Begins Writing | Buzz Originals",
+  title: "Munna Bhai 3 Update: Farhad Samji Begins Writing",
   description:
     "Munna Bhai 3 is moving ahead. Farhad Samji is reportedly writing the script for Rajkumar Hirani’s film. Read all the details here.",
   keywords: [
@@ -77,7 +77,7 @@ export default function MunnaBhai3UpdatePage() {
       name: "Buzz Originals",
       logo: {
         "@type": "ImageObject",
-        url: "https://www.buzzoriginals.com/images/logo.png",
+        url: "https://www.buzzoriginals.com/assets/buzzog-logo.png",
       },
     },
     mainEntityOfPage: {
@@ -133,7 +133,7 @@ export default function MunnaBhai3UpdatePage() {
 
       <Header />
 
-      <main className="max-w-4xl mx-auto px-4 py-8 md:py-12">
+      <main id="main-content" className="max-w-4xl mx-auto px-4 py-8 md:py-12">
         {/* Breadcrumb Navigation */}
         <nav
           aria-label="Breadcrumb"

@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 import SocialShare from "@/components/SocialShare";
 
 export const metadata: Metadata = {
-  title: "Bhumi Pednekar Joins Akshay Kumar in Priyadarshan’s Next Film | Buzz Originals",
+  title: "Bhumi Pednekar Joins Akshay Kumar in Priyadarshan’s Next Film",
   description:
     "Bhumi Pednekar is set to star opposite Akshay Kumar in Priyadarshan’s next film. Know the cast, genre, shoot plan and what we know so far.",
   keywords: [
@@ -141,7 +141,7 @@ export default function BhumiAkshayArticlePage() {
       <Header activeNav="Bollywood" />
 
       {/* Article Container */}
-      <main className="article-wrap">
+      <main id="main-content" className="article-wrap">
         {/* Breadcrumb Navigation */}
         <nav className="article-breadcrumb" aria-label="Breadcrumb">
           <Link href="/">HOME</Link>

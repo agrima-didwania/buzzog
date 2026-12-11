@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import MoviesView from "./MoviesView";
 
 export const metadata: Metadata = {
-  title: "Movies — Buzz Originals | Box Office, Reviews & Big Screen Clashes",
+  title: "Movies: Box Office, Reviews & Big Screen Clashes",
   description:
     "Movies coverage from Buzz Originals — raw, unfiltered, built for the group chat. Box office numbers, trailer breakdowns, clashes and spoiler-free verdicts.",
   keywords: [
@@ -135,9 +135,9 @@ export const metadata: Metadata = {
     canonical: "/movies",
   },
   openGraph: {
-    title: "Stree 3 Will Be the Biggest Film Yet, Says Dinesh Vijan | Buzz Originals",
+    title: "Movies: Box Office, Reviews & Big Screen Clashes | Buzz Originals",
     description:
-      "Dinesh Vijan says Stree 3 will be the franchise's biggest film, with Maddock universe characters uniting. Script is ready. Here's what we know so far.",
+      "Movies coverage from Buzz Originals — raw, unfiltered, built for the group chat. Box office numbers, trailer breakdowns, clashes and spoiler-free verdicts.",
     url: "https://www.buzzoriginals.com/movies",
     siteName: "Buzz Originals",
     images: [
@@ -145,16 +145,16 @@ export const metadata: Metadata = {
         url: "/images/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters.jpg",
         width: 1024,
         height: 576,
-        alt: "Stree 3 Will Be the Biggest Film Yet, Says Dinesh Vijan",
+        alt: "Movies Coverage — Buzz Originals",
       },
     ],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Stree 3 Will Be the Biggest Film Yet, Says Dinesh Vijan",
+    title: "Movies: Box Office, Reviews & Big Screen Clashes | Buzz Originals",
     description:
-      "Dinesh Vijan says Stree 3 will be the franchise's biggest film, with Maddock universe characters uniting. Script is ready. Here's what we know so far.",
+      "Movies coverage from Buzz Originals — raw, unfiltered, built for the group chat. Box office numbers, trailer breakdowns, clashes and spoiler-free verdicts.",
     images: [
       "/images/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters.jpg",
     ],
@@ -213,85 +213,85 @@ export default function MoviesPage() {
         },
         {
           "@type": "ListItem",
-          position: 3,
+          position: 6,
           name: "King First Song ‘Tu Mil Jaaye’ Is Out: SRK and Deepika Light Up His 61st Birthday",
           url: "https://www.buzzoriginals.com/king-first-song-tu-mil-jaaye-shah-rukh-khan-deepika-padukone",
         },
         {
           "@type": "ListItem",
-          position: 4,
+          position: 7,
           name: "Robert Downey Jr. and Pedro Pascal Swap Marvel Costumes for Halloween",
           url: "https://www.buzzoriginals.com/robert-downey-jr-pedro-pascal-halloween-costume-swap",
         },
         {
           "@type": "ListItem",
-          position: 5,
+          position: 8,
           name: "IIFA 2026 Winners List: Dhurandhar Wins 12 Awards",
           url: "https://www.buzzoriginals.com/iifa-2026-winners-list",
         },
         {
           "@type": "ListItem",
-          position: 3,
+          position: 9,
           name: "Parivarik ManuRanjan Release Date: Pankaj Tripathi and Aditi Rao Hydari’s Film Is Coming to Sony LIV",
           url: "https://www.buzzoriginals.com/parivarik-manuranjan-ott-release-date-sony-liv",
         },
         {
           "@type": "ListItem",
-          position: 4,
+          position: 10,
           name: "Ramayana Advance Booking: US Sales Jump 27% After LA Premiere",
           url: "https://www.buzzoriginals.com/ramayana-advance-booking-us-jump-la-premiere",
         },
         {
           "@type": "ListItem",
-          position: 5,
+          position: 11,
           name: "Priyanka Chopra Joins Oscar-Qualified Short Film We Were Here",
           url: "https://www.buzzoriginals.com/priyanka-chopra-we-were-here-executive-producer",
         },
         {
           "@type": "ListItem",
-          position: 6,
+          position: 12,
           name: "Eetha Trailer Out: Shraddha Kapoor Becomes Tamasha Queen Vithabai Narayangaonkar",
           url: "https://www.buzzoriginals.com/eetha-trailer-shraddha-kapoor-vithabai-narayangaonkar",
         },
         {
           "@type": "ListItem",
-          position: 7,
+          position: 13,
           name: "Patrick Stewart Dies at 86: Avengers: Doomsday Will Be His Final Screen Role",
           url: "https://www.buzzoriginals.com/patrick-stewart-dies-at-86-avengers-doomsday-final-role",
         },
         {
           "@type": "ListItem",
-          position: 8,
+          position: 14,
           name: "Siddharth Anand’s “Time For The World” Post Has SRK Fans Guessing: Is a King Update Coming?",
           url: "https://www.buzzoriginals.com/siddharth-anand-time-for-the-world-king-srk-birthday",
         },
         {
           "@type": "ListItem",
-          position: 9,
+          position: 15,
           name: "Junglywood Trailer Out: Shaan R Grover Takes On Bollywood's Insider vs Outsider Debate",
           url: "https://www.buzzoriginals.com/junglywood-trailer-shaan-r-grover",
         },
         {
           "@type": "ListItem",
-          position: 10,
+          position: 16,
           name: "Bhumi Pednekar Joins Akshay Kumar in Priyadarshan’s Next Film",
           url: "https://www.buzzoriginals.com/bhumi-pednekar-akshay-kumar-priyadarshan-next-film",
         },
         {
           "@type": "ListItem",
-          position: 11,
+          position: 17,
           name: "Janhvi Kapoor Breaks Silence on Peddi Controversy",
           url: "https://www.buzzoriginals.com/janhvi-kapoor-peddi-controversy-koffee-with-karan-9",
         },
         {
           "@type": "ListItem",
-          position: 12,
+          position: 18,
           name: "Ramayana LA Premiere: Actors Steal the Red Carpet",
           url: "https://www.buzzoriginals.com/ramayana-la-premiere-ranbir-kapoor-yash-sai-pallavi",
         },
         {
           "@type": "ListItem",
-          position: 13,
+          position: 19,
           name: "Godzilla Minus Zero India Release Delayed Over Ramayana IMAX Battle",
           url: "https://www.buzzoriginals.com/godzilla-minus-zero-india-release-delayed-ramayana",
         },

@@ -125,6 +125,24 @@ export const ShimmerButton = React.forwardRef<
     );
 
     if (href) {
+      const isExternal = /^(https?:|mailto:|tel:)/.test(href);
+      if (isExternal) {
+        return (
+          <a
+            href={href}
+            target={target}
+            rel={rel}
+            ref={ref as React.Ref<HTMLAnchorElement>}
+            style={buttonStyle}
+            className={baseClassName}
+            onClick={onClick as React.MouseEventHandler<HTMLAnchorElement>}
+            {...(props as React.AnchorHTMLAttributes<HTMLAnchorElement>)}
+          >
+            {innerContent}
+          </a>
+        );
+      }
+
       return (
         <Link
           href={href}

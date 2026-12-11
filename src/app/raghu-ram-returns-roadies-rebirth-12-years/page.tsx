@@ -5,7 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Raghu Ram Returns to Roadies Rebirth After 12 Years | Buzz Originals",
+  title: "Raghu Ram Returns to Roadies Rebirth After 12 Years",
   description:
     "Raghu Ram is back on Roadies after 12 years. Read his “be careful what you wish for” message, the OGs vs NewGs teams and what to expect.",
   keywords: [
@@ -79,7 +79,7 @@ export default function RaghuRamRoadiesReturnPage() {
       name: "Buzz Originals",
       logo: {
         "@type": "ImageObject",
-        url: "https://www.buzzoriginals.com/images/logo.png",
+        url: "https://www.buzzoriginals.com/assets/buzzog-logo.png",
       },
     },
     mainEntityOfPage: {
@@ -135,7 +135,7 @@ export default function RaghuRamRoadiesReturnPage() {
 
       <Header activeNav="Reality Shows" />
 
-      <main className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 pb-16">
+      <main id="main-content" className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 pb-16">
         {/* Breadcrumb Navigation */}
         <nav
           aria-label="Breadcrumb"

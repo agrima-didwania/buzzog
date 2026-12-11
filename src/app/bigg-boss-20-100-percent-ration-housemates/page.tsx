@@ -1,5 +1,5 @@
-import { redirect } from "next/navigation";
+import { permanentRedirect } from "next/navigation";
 
 export default function Page() {
-  redirect("/bigg-boss-20-100-per-cent-ration-housemates");
+  permanentRedirect("/bigg-boss-20-100-per-cent-ration-housemates");
 }

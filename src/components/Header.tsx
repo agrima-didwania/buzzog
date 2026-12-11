@@ -70,6 +70,9 @@ export default function Header({ activeNav = "Home" }: HeaderProps) {
         {/* Right CTA Button & Mobile Burger */}
         <div className="navcta flex items-center gap-3 flex-shrink-0">
           <ShimmerButton
+            href="https://www.instagram.com/buzzoriginals?exln=MWdhNTk5dWdlYnF5cg=="
+            target="_blank"
+            rel="noopener noreferrer"
             shimmerColor="#6FCF4A"
             shimmerSize="2px"
             shimmerDuration="2.5s"
@@ -77,12 +80,6 @@ export default function Header({ activeNav = "Home" }: HeaderProps) {
             borderRadius="9999px"
             background="linear-gradient(135deg, var(--magenta), var(--magenta-dim))"
             className="hidden sm:inline-flex h-11 px-7 text-[13.5px] font-bold text-white shadow-[0_4px_20px_rgba(228,34,46,0.35)] hover:shadow-[0_4px_24px_rgba(111,207,74,0.4)] transition-all shrink-0"
-            onClick={() =>
-              window.open(
-                "https://www.instagram.com/buzzoriginals?exln=MWdhNTk5dWdlYnF5cg==",
-                "_blank"
-              )
-            }
           >
             <span className="flex items-center gap-2">
               <svg
@@ -146,15 +143,12 @@ export default function Header({ activeNav = "Home" }: HeaderProps) {
           })}
 
           <div className="mt-2 pt-2 border-t border-[var(--line)]">
-            <button
+            <a
+              href="https://www.instagram.com/buzzoriginals?exln=MWdhNTk5dWdlYnF5cg=="
+              target="_blank"
+              rel="noopener noreferrer"
               className="w-full btn-follow justify-center py-3 text-sm flex items-center gap-2"
-              onClick={() => {
-                setMobileMenuOpen(false);
-                window.open(
-                  "https://www.instagram.com/buzzoriginals?exln=MWdhNTk5dWdlYnF5cg==",
-                  "_blank"
-                );
-              }}
+              onClick={() => setMobileMenuOpen(false)}
             >
               <svg
                 width="17"
@@ -173,7 +167,7 @@ export default function Header({ activeNav = "Home" }: HeaderProps) {
                 <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
               </svg>
               <span>Follow the Buzz</span>
-            </button>
+            </a>
           </div>
         </div>
       )}

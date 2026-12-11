@@ -414,7 +414,7 @@ export default function NewsView() {
       {/* Main Navigation Header with News Marked Active */}
       <Header activeNav="News" />
 
-      <main className="min-h-screen bg-[var(--ink)]">
+      <main id="main-content" className="min-h-screen bg-[var(--ink)]">
         {/* Page Hero Header Banner */}
         <section className="ph-wrap">
           <div className="ph">

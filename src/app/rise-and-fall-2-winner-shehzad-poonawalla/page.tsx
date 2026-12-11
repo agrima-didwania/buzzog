@@ -5,7 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Rise and Fall 2 Winner: Shehzad Poonawalla Wins ₹35 Lakh | Buzz Originals",
+  title: "Rise and Fall 2 Winner: Shehzad Poonawalla Wins ₹35 Lakh",
   description:
     "Shehzad Poonawalla is the Rise and Fall 2 winner! Priyanka Chahar Choudhary is first runner-up, Gautam Gulati is third. Read the finale details and prize money.",
   keywords: [
@@ -76,7 +76,7 @@ export default function RiseAndFall2WinnerPage() {
       name: "Buzz Originals",
       logo: {
         "@type": "ImageObject",
-        url: "https://www.buzzoriginals.com/images/logo.png",
+        url: "https://www.buzzoriginals.com/assets/buzzog-logo.png",
       },
     },
     mainEntityOfPage: {
@@ -130,7 +130,7 @@ export default function RiseAndFall2WinnerPage() {
 
       <Header />
 
-      <main className="max-w-4xl mx-auto px-4 py-8 md:py-12">
+      <main id="main-content" className="max-w-4xl mx-auto px-4 py-8 md:py-12">
         {/* Breadcrumb Navigation */}
         <nav
           aria-label="Breadcrumb"

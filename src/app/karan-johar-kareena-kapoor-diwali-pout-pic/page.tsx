@@ -5,7 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Karan Johar Calls Kareena Kapoor Pout Queen in Diwali Pic | Buzz Originals",
+  title: "Karan Johar Calls Kareena Kapoor Pout Queen in Diwali Pic",
   description:
     "Karan Johar shared a Diwali photo with Kareena Kapoor and said it was \"The yearly pout pose pic.\" See the pic details, fan love, and Kareena's King update.",
   keywords: [
@@ -71,7 +71,7 @@ export default function KaranKareenaDiwaliPoutPage() {
       name: "Buzz Originals",
       logo: {
         "@type": "ImageObject",
-        url: "https://www.buzzoriginals.com/images/logo.png",
+        url: "https://www.buzzoriginals.com/assets/buzzog-logo.png",
       },
     },
     mainEntityOfPage: {
@@ -125,7 +125,7 @@ export default function KaranKareenaDiwaliPoutPage() {
 
       <Header activeNav="Bollywood" />
 
-      <main className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 pb-16">
+      <main id="main-content" className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 pb-16">
         {/* Breadcrumb Navigation */}
         <nav
           aria-label="Breadcrumb"

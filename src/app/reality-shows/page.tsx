@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import RealityShowsView from "./RealityShowsView";
 
 export const metadata: Metadata = {
-  title: "Reality Shows — Buzz Originals | Bigg Boss 20, KWK 9, KBC 18, Splitsvilla & KKK",
+  title: "Reality Shows: Bigg Boss 20, KWK 9, KBC 18, Splitsvilla & KKK",
   description:
     "Eliminations, fights, weekly ration milestones, hot seat stories and dome drama — every Bigg Boss 20, Koffee With Karan, KBC 18 and Splitsvilla moment.",
   keywords: [
@@ -146,9 +146,9 @@ export const metadata: Metadata = {
     canonical: "/reality-shows",
   },
   openGraph: {
-    title: "KWK 9: Ibrahim Ali Khan Shows Hearing Aid, Sara Talks Dating | Buzz Originals",
+    title: "Reality Shows: Bigg Boss 20, KWK 9, KBC 18, Splitsvilla & KKK | Buzz Originals",
     description:
-      "Ibrahim Ali Khan debuts on Koffee With Karan 9 with Sara. See what the promo shows about his hearing aid, Sara's dating reply and the release date.",
+      "Eliminations, fights, weekly ration milestones, hot seat stories and dome drama — every Bigg Boss 20, Koffee With Karan, KBC 18 and Splitsvilla moment.",
     url: "https://www.buzzoriginals.com/reality-shows",
     siteName: "Buzz Originals",
     images: [
@@ -156,16 +156,16 @@ export const metadata: Metadata = {
         url: "/images/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo.jpg",
         width: 1024,
         height: 576,
-        alt: "KWK 9: Ibrahim Ali Khan Shows Hearing Aid and Sara Ali Khan Gets Candid on Dating",
+        alt: "Reality Shows Coverage — Buzz Originals",
       },
     ],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "KWK 9: Ibrahim Ali Khan Shows Hearing Aid, Sara Talks Dating",
+    title: "Reality Shows: Bigg Boss 20, KWK 9, KBC 18, Splitsvilla & KKK | Buzz Originals",
     description:
-      "Ibrahim Ali Khan debuts on Koffee With Karan 9 with Sara. See what the promo shows about his hearing aid, Sara's dating reply and the release date.",
+      "Eliminations, fights, weekly ration milestones, hot seat stories and dome drama — every Bigg Boss 20, Koffee With Karan, KBC 18 and Splitsvilla moment.",
     images: ["/images/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo.jpg"],
   },
 };
@@ -216,85 +216,85 @@ export default function RealityShowsPage() {
         },
         {
           "@type": "ListItem",
-          position: 3,
+          position: 5,
           name: "Rise and Fall 2 Winner: Shehzad Poonawalla Wins ₹35 Lakh",
           url: "https://www.buzzoriginals.com/rise-and-fall-2-winner-shehzad-poonawalla",
         },
         {
           "@type": "ListItem",
-          position: 3,
+          position: 6,
           name: "Saif Ali Khan Stabbing: Kareena Opens Up on KWK 9",
           url: "https://www.buzzoriginals.com/saif-ali-khan-kareena-kapoor-koffee-with-karan-stabbing-night",
         },
         {
           "@type": "ListItem",
-          position: 3,
+          position: 7,
           name: "Mira Rajput Says Shahid Kapoor Loves Gossip",
           url: "https://www.buzzoriginals.com/mira-rajput-shahid-kapoor-gossip-kapil-sharma-show",
         },
         {
           "@type": "ListItem",
-          position: 4,
+          position: 8,
           name: "Koffee With Karan 9: Kareena Kapoor Calls Herself No. 1, Saif Ali Khan Says He Is “Miscast”",
           url: "https://www.buzzoriginals.com/koffee-with-karan-9-kareena-kapoor-saif-ali-khan-teaser",
         },
         {
           "@type": "ListItem",
-          position: 5,
+          position: 9,
           name: "Bigg Boss 20: Salman Khan Slams ScoutOP for Not Standing Up for Love Gill",
           url: "https://www.buzzoriginals.com/bigg-boss-20-salman-khan-slams-scoutop-love-gill",
         },
         {
           "@type": "ListItem",
-          position: 6,
+          position: 10,
           name: "Bigg Boss 20: Aasif Khan Evicted, Scout and Yung DSA Cry as He Leaves",
           url: "https://www.buzzoriginals.com/bigg-boss-20-aasif-khan-evicted",
         },
         {
           "@type": "ListItem",
-          position: 2,
+          position: 11,
           name: "Jiya Shankar Follows Fiancé KD Again After Breakup Rumours: Full Timeline",
           url: "https://www.buzzoriginals.com/jiya-shankar-unfollows-fiance-kd-instagram",
         },
         {
           "@type": "ListItem",
-          position: 2,
+          position: 12,
           name: "Bigg Boss 20: Will Gullu Be Evicted After Yung DSA Fight?",
           url: "https://www.buzzoriginals.com/bigg-boss-20-gullu-evicted-yung-dsa-fight",
         },
         {
           "@type": "ListItem",
-          position: 3,
+          position: 13,
           name: "Bigg Boss 20: Housemates Get 100% Ration for the First Time, and the House Is Celebrating",
           url: "https://www.buzzoriginals.com/bigg-boss-20-100-per-cent-ration-housemates",
         },
         {
           "@type": "ListItem",
-          position: 4,
+          position: 14,
           name: "Janhvi Kapoor's \"Concert\" Advice for Veer Pahariya on Koffee With Karan Is Going Viral",
           url: "https://www.buzzoriginals.com/janhvi-kapoor-veer-pahariya-concert-advice-koffee-with-karan",
         },
         {
           "@type": "ListItem",
-          position: 4,
+          position: 15,
           name: "Bigg Boss 20: Scout-Love Talk Brings Back Uditi Singh’s Painful Breakup Memory",
           url: "https://www.buzzoriginals.com/bigg-boss-20-uditi-singh-painful-breakup-scout-love",
         },
         {
           "@type": "ListItem",
-          position: 5,
+          position: 16,
           name: "KBC 18 Diwali Special: Ramayana Cast Joins Big B, Ranbir Shares Alia Bhatt Proposal Story",
           url: "https://www.buzzoriginals.com/kbc-18-diwali-special-ranbir-kapoor-alia-bhatt-proposal-story",
         },
         {
           "@type": "ListItem",
-          position: 6,
+          position: 17,
           name: "Janhvi Kapoor Breaks Silence on Peddi Controversy: “A Violating Experience”",
           url: "https://www.buzzoriginals.com/janhvi-kapoor-peddi-controversy-koffee-with-karan-9",
         },
         {
           "@type": "ListItem",
-          position: 7,
+          position: 18,
           name: "Shreya Kalra Hits Back at Karan Patel Over His Reels Comment",
           url: "https://www.buzzoriginals.com/shreya-kalra-karan-patel-reels-comment-rise-and-fall-2",
         },

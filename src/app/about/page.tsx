@@ -4,11 +4,27 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "About Us | Buzz Originals",
+  title: "About Us",
   description:
     "Learn about Buzz Originals — our mission, editorial team, and unfiltered coverage of Reality Shows, Bollywood, Movies, Web Series, and News.",
   alternates: {
     canonical: "/about",
+  },
+  openGraph: {
+    title: "About Us | Buzz Originals",
+    description:
+      "Learn about Buzz Originals — our mission, editorial team, and unfiltered coverage of Reality Shows, Bollywood, Movies, Web Series, and News.",
+    url: "https://www.buzzoriginals.com/about",
+    siteName: "Buzz Originals",
+    type: "website",
+    images: [{ url: "/assets/buzzog-logo.png", width: 1200, height: 630, alt: "Buzz Originals" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "About Us | Buzz Originals",
+    description:
+      "Learn about Buzz Originals — our mission, editorial team, and unfiltered coverage of Reality Shows, Bollywood, Movies, Web Series, and News.",
+    images: ["/assets/buzzog-logo.png"],
   },
 };
 
@@ -17,7 +33,7 @@ export default function AboutPage() {
     <div className="min-h-screen bg-[var(--ink)] text-[var(--lavender)] flex flex-col justify-between">
       <Header />
 
-      <main className="article-wrap" style={{ maxWidth: "840px" }}>
+      <main id="main-content" className="article-wrap" style={{ maxWidth: "840px" }}>
         <nav className="article-breadcrumb" aria-label="Breadcrumb">
           <Link href="/">HOME</Link>
           <span>/</span>

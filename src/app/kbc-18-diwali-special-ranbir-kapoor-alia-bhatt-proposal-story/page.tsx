@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 import SocialShare from "@/components/SocialShare";
 
 export const metadata: Metadata = {
-  title: "KBC 18 Diwali Special: Ranbir Kapoor’s Proposal Story | Buzz Originals",
+  title: "KBC 18 Diwali Special: Ranbir Kapoor’s Proposal Story",
   description:
     "The KBC 18 Diwali special has the Ramayana cast on the hot seat. Ranbir Kapoor shared how he proposed to Alia Bhatt with lions 100 meters away.",
   keywords: [
@@ -141,7 +141,7 @@ export default function KbcRanbirAliaProposalArticlePage() {
       <Header activeNav="Bollywood" />
 
       {/* Article Container */}
-      <main className="article-wrap">
+      <main id="main-content" className="article-wrap">
         {/* Breadcrumb Navigation */}
         <nav className="article-breadcrumb" aria-label="Breadcrumb">
           <Link href="/">HOME</Link>

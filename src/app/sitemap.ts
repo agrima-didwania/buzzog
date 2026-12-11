@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
-import { headers } from "next/headers";
 import fs from "fs";
 import path from "path";
+import { editorialArticles, getTotalHomePages } from "@/data/editorial-articles";
 
 interface StaticPageConfig {
   path: string;
@@ -25,6 +25,7 @@ const STATIC_PAGES: StaticPageConfig[] = [
 
 const EXCLUDED_DIRS = new Set([
   "api",
+  "page",
   "about",
   "contact",
   "editorial-policy",
@@ -40,20 +41,8 @@ const EXCLUDED_DIRS = new Set([
   "panchayat-season-5-not-releasing-2026",
 ]);
 
-export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  // Determine canonical domain dynamically based on incoming request host
-  let baseUrl = "https://www.buzzoriginals.in";
-  try {
-    const reqHeaders = await headers();
-    const host = reqHeaders.get("x-forwarded-host") || reqHeaders.get("host") || "";
-    if (host.includes("buzzoriginals.com")) {
-      baseUrl = "https://www.buzzoriginals.com";
-    } else if (host.includes("buzzoriginals.in")) {
-      baseUrl = "https://www.buzzoriginals.in";
-    }
-  } catch {
-    // Fallback to https://www.buzzoriginals.in
-  }
+export default function sitemap(): MetadataRoute.Sitemap {
+  const baseUrl = "https://www.buzzoriginals.com";
 
   const articleEntries: MetadataRoute.Sitemap = [];
   const articleDateMap = new Map<string, Date>();
@@ -214,6 +203,17 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       lastModified: pageDate,
       changeFrequency: staticPage.changeFrequency,
       priority: staticPage.priority,
+    });
+  }
+
+  // Add paginated homepage archive pages (/page/2 .. /page/N)
+  const totalHomePages = getTotalHomePages(editorialArticles.length);
+  for (let p = 2; p <= totalHomePages; p++) {
+    finalSitemap.push({
+      url: `${baseUrl}/page/${p}`,
+      lastModified: latestDate,
+      changeFrequency: "daily",
+      priority: 0.7,
     });
   }
 

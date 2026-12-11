@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import NewsView from "./NewsView";
 
 export const metadata: Metadata = {
-  title: "News — Buzz Originals | Breaking Entertainment Scoops, Reality TV & Bollywood Updates",
+  title: "News: Breaking Entertainment Scoops, Reality TV & Bollywood Updates",
   description:
     "News coverage from Buzz Originals — raw, unfiltered, built for the group chat. Everything breaking across reality TV, Bollywood, movies and OTT — newest first, updated hourly.",
   keywords: [
@@ -206,9 +206,9 @@ export const metadata: Metadata = {
     canonical: "/news",
   },
   openGraph: {
-    title: "Did Shah Rukh Khan Attend Rinku Singh's Wedding? Full Story | Buzz Originals News",
+    title: "News: Breaking Entertainment Scoops, Reality TV & Bollywood Updates | Buzz Originals",
     description:
-      "SRK was spotted at the airport, but reports say he missed Rinku Singh's wedding. Read the 2023 promise, who attended and the unfollow buzz.",
+      "News coverage from Buzz Originals — raw, unfiltered, built for the group chat. Everything breaking across reality TV, Bollywood, movies and OTT — newest first, updated hourly.",
     url: "https://www.buzzoriginals.com/news",
     siteName: "Buzz Originals",
     images: [
@@ -216,16 +216,16 @@ export const metadata: Metadata = {
         url: "/images/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding.jpg",
         width: 1024,
         height: 576,
-        alt: "Did Shah Rukh Khan Attend Rinku Singh's Wedding? Full Story",
+        alt: "News Coverage — Buzz Originals",
       },
     ],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Did Shah Rukh Khan Attend Rinku Singh's Wedding? Full Story",
+    title: "News: Breaking Entertainment Scoops, Reality TV & Bollywood Updates | Buzz Originals",
     description:
-      "SRK was spotted at the airport, but reports say he missed Rinku Singh's wedding. Read the 2023 promise, who attended and the unfollow buzz.",
+      "News coverage from Buzz Originals — raw, unfiltered, built for the group chat. Everything breaking across reality TV, Bollywood, movies and OTT — newest first, updated hourly.",
     images: ["/images/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding.jpg"],
   },
 };

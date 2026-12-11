@@ -4,11 +4,27 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | Buzz Originals",
+  title: "Privacy Policy",
   description:
     "Buzz Originals Privacy Policy: Learn how we protect subscriber emails, collect non-personal analytics, and ensure transparent data privacy.",
   alternates: {
     canonical: "/privacy",
+  },
+  openGraph: {
+    title: "Privacy Policy | Buzz Originals",
+    description:
+      "Buzz Originals Privacy Policy: Learn how we protect subscriber emails, collect non-personal analytics, and ensure transparent data privacy.",
+    url: "https://www.buzzoriginals.com/privacy",
+    siteName: "Buzz Originals",
+    type: "website",
+    images: [{ url: "/assets/buzzog-logo.png", width: 1200, height: 630, alt: "Buzz Originals" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Privacy Policy | Buzz Originals",
+    description:
+      "Buzz Originals Privacy Policy: Learn how we protect subscriber emails, collect non-personal analytics, and ensure transparent data privacy.",
+    images: ["/assets/buzzog-logo.png"],
   },
 };
 
@@ -17,7 +33,7 @@ export default function PrivacyPolicyPage() {
     <div className="min-h-screen bg-[var(--ink)] text-[var(--lavender)] flex flex-col justify-between">
       <Header />
 
-      <main className="article-wrap" style={{ maxWidth: "840px" }}>
+      <main id="main-content" className="article-wrap" style={{ maxWidth: "840px" }}>
         <nav className="article-breadcrumb" aria-label="Breadcrumb">
           <Link href="/">HOME</Link>
           <span>/</span>

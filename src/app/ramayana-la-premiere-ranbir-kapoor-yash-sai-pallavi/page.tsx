@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 import SocialShare from "@/components/SocialShare";
 
 export const metadata: Metadata = {
-  title: "Ramayana LA Premiere: Actors Steal the Red Carpet | Buzz Originals",
+  title: "Ramayana LA Premiere: Actors Steal the Red Carpet",
   description:
     "Ranbir Kapoor, Yash and Sai Pallavi walked the red carpet at the Ramayana LA premiere. See who attended, what they wore, and the release date.",
   keywords: [
@@ -133,7 +133,7 @@ export default function RamayanaArticlePage() {
       <Header activeNav="Bollywood" />
 
       {/* Article Container */}
-      <main className="article-wrap">
+      <main id="main-content" className="article-wrap">
         {/* Breadcrumb Navigation */}
         <nav className="article-breadcrumb" aria-label="Breadcrumb">
           <Link href="/">HOME</Link>

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import WebSeriesView from "./WebSeriesView";
 
 export const metadata: Metadata = {
-  title: "Web Series — Buzz Originals | OTT Binge Guides, Recaps & Streaming Reviews",
+  title: "Web Series: OTT Binge Guides, Recaps & Streaming Reviews",
   description:
     "Web Series coverage from Buzz Originals — raw, unfiltered, built for the group chat. OTT releases, streaming scoops, recaps and verdicts across Prime Video, Netflix, JioHotstar, ZEE5 and SonyLIV.",
   keywords: [
@@ -98,9 +98,9 @@ export const metadata: Metadata = {
     canonical: "/web-series",
   },
   openGraph: {
-    title: "Top 5 Indian Web Series 2026: Ranked by Experts and Viewers | Buzz Originals",
+    title: "Web Series: OTT Binge Guides, Recaps & Streaming Reviews | Buzz Originals",
     description:
-      "We compared Filmfare, Ormax and Hollywood Reporter India to rank the top 5 Indian web series of 2026. See why Made in India: A Titan Story is number one.",
+      "Web Series coverage from Buzz Originals — raw, unfiltered, built for the group chat. OTT releases, streaming scoops, recaps and verdicts across Prime Video, Netflix, JioHotstar, ZEE5 and SonyLIV.",
     url: "https://www.buzzoriginals.com/web-series",
     siteName: "Buzz Originals",
     images: [
@@ -108,16 +108,16 @@ export const metadata: Metadata = {
         url: "/images/top-5-indian-web-series-2026-ranked.jpg",
         width: 1024,
         height: 576,
-        alt: "Top 5 Indian Web Series of 2026: Made in India A Titan Story, Taskaree, Operation Safed Sagar, Pritam and Pedro, and Chiraiya",
+        alt: "Web Series Coverage — Buzz Originals",
       },
     ],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Top 5 Indian Web Series 2026: Ranked by Experts and Viewers",
+    title: "Web Series: OTT Binge Guides, Recaps & Streaming Reviews | Buzz Originals",
     description:
-      "We compared Filmfare, Ormax and Hollywood Reporter India to rank the top 5 Indian web series of 2026. See why Made in India: A Titan Story is number one.",
+      "Web Series coverage from Buzz Originals — raw, unfiltered, built for the group chat. OTT releases, streaming scoops, recaps and verdicts across Prime Video, Netflix, JioHotstar, ZEE5 and SonyLIV.",
     images: ["/images/top-5-indian-web-series-2026-ranked.jpg"],
   },
 };
@@ -168,55 +168,55 @@ export default function WebSeriesPage() {
         },
         {
           "@type": "ListItem",
-          position: 3,
+          position: 5,
           name: "Student of the Year After Dark vs Class: Reema Maya Reacts",
           url: "https://www.buzzoriginals.com/student-of-the-year-after-dark-reema-maya-class-comparison",
         },
         {
           "@type": "ListItem",
-          position: 2,
+          position: 6,
           name: "Amyra Dastur Reveals Farah Khan’s “Titanic” Remark",
           url: "https://www.buzzoriginals.com/amyra-dastur-farah-khan-titanic-kung-fu-yoga",
         },
         {
           "@type": "ListItem",
-          position: 2,
+          position: 7,
           name: "The Royals Season 2 Goes on Floors: Ishaan Khatter and Zeenat Aman Return",
           url: "https://www.buzzoriginals.com/the-royals-season-2-goes-on-floors",
         },
         {
           "@type": "ListItem",
-          position: 3,
+          position: 8,
           name: "Maharani Season 5 Release Date: Jan 2027 Expected",
           url: "https://www.buzzoriginals.com/maharani-season-5-release-date-january-2027",
         },
         {
           "@type": "ListItem",
-          position: 2,
+          position: 9,
           name: "Radhika Apte on Her Akka Role Rudra: Never Played Before",
           url: "https://www.buzzoriginals.com/radhika-apte-rudra-akka-netflix",
         },
         {
           "@type": "ListItem",
-          position: 3,
+          position: 10,
           name: "IIFA 2026 Winners List: Dhurandhar Wins 12 Awards, The Ba***ds of Bollywood Best Series",
           url: "https://www.buzzoriginals.com/iifa-2026-winners-list",
         },
         {
           "@type": "ListItem",
-          position: 4,
+          position: 11,
           name: "Parivarik ManuRanjan: Pankaj Tripathi & Aditi Rao Hydari's Rom-Com Sets Sony LIV Date",
           url: "https://www.buzzoriginals.com/parivarik-manuranjan-ott-release-date-sony-liv",
         },
         {
           "@type": "ListItem",
-          position: 5,
+          position: 12,
           name: "Mirzapur: The Movie Is Now Streaming on Prime Video With an Extended Cut",
           url: "https://www.buzzoriginals.com/mirzapur-the-movie-prime-video-extended-cut",
         },
         {
           "@type": "ListItem",
-          position: 6,
+          position: 13,
           name: "Priyanka Chopra Joins Oscar-Qualified Short Film We Were Here",
           url: "https://www.buzzoriginals.com/priyanka-chopra-we-were-here-executive-producer",
         },

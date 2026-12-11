@@ -878,7 +878,7 @@ export default function BollywoodView() {
       {/* Main Navigation Header with Bollywood Marked Active */}
       <Header activeNav="Bollywood" />
 
-      <main className="min-h-screen bg-[var(--ink)]">
+      <main id="main-content" className="min-h-screen bg-[var(--ink)]">
         {/* Page Hero Header Banner */}
         <section className="ph-wrap">
           <div className="ph">

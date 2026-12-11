@@ -5,7 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Godzilla Minus Zero Release Date in India: Nov 20 (IMAX) | Buzz Originals",
+  title: "Godzilla Minus Zero Release Date in India: Nov 20 (IMAX)",
   description:
     "Godzilla Minus Zero will release in Indian cinemas on November 20, including IMAX screens. Here’s what PVR INOX confirmed and why fans waited.",
   keywords: [
@@ -75,7 +75,7 @@ export default function GodzillaArticlePage() {
       name: "Buzz Originals",
       logo: {
         "@type": "ImageObject",
-        url: "https://www.buzzoriginals.com/images/logo.png",
+        url: "https://www.buzzoriginals.com/assets/buzzog-logo.png",
       },
     },
     description:
@@ -137,7 +137,7 @@ export default function GodzillaArticlePage() {
       <Header activeNav="Movies" />
 
       {/* Article Container */}
-      <main className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 pb-16">
+      <main id="main-content" className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 pb-16">
         {/* Breadcrumb Navigation */}
         <nav
           aria-label="Breadcrumb"

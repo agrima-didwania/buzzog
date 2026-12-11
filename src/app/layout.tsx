@@ -46,33 +46,6 @@ export const metadata: Metadata = {
     address: false,
     telephone: false,
   },
-  alternates: {
-    canonical: "/",
-  },
-  openGraph: {
-    type: "website",
-    locale: "en_IN",
-    url: "https://www.buzzoriginals.com",
-    siteName: "Buzz Originals",
-    title: "Buzz Originals — The Buzz Never Sleeps",
-    description:
-      "Raw, unfiltered entertainment coverage of Indian reality TV, Bigg Boss, Splitsvilla, Bollywood & Web Series — built for the group chat.",
-    images: [
-      {
-        url: "/assets/buzzog-logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Buzz Originals Entertainment Portal",
-      },
-    ],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Buzz Originals — The Buzz Never Sleeps",
-    description:
-      "Raw, unfiltered entertainment coverage of Indian reality TV, Bollywood & Web Series.",
-    images: ["/assets/buzzog-logo.png"],
-  },
   icons: {
     icon: [
       { url: "/favicon.ico" },
@@ -144,7 +117,7 @@ export default function RootLayout({
       </head>
       <body className="antialiased">
         <a
-          href="#news"
+          href="#main-content"
           className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[999999] focus:px-4 focus:py-2 focus:bg-[var(--lime)] focus:text-black focus:font-bold focus:rounded-md"
         >
           Skip to main content

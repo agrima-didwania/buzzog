@@ -216,7 +216,7 @@ export default function WebSeriesView() {
       {/* Main Navigation Header with Web Series Marked Active */}
       <Header activeNav="Web Series" />
 
-      <main className="min-h-screen bg-[var(--ink)]">
+      <main id="main-content" className="min-h-screen bg-[var(--ink)]">
         {/* Page Hero Header Banner */}
         <section className="ph-wrap">
           <div className="ph">

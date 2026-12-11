@@ -5,7 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Dia Mirza Diwali Video: HC Orders BMC to Re-Upload | Buzz Originals",
+  title: "Dia Mirza Diwali Video: HC Orders BMC to Re-Upload",
   description:
     "BMC deleted Dia Mirza’s no-firecracker Diwali video after a political row. The Bombay High Court said put it back. Here’s the full story, in simple words.",
   keywords: [
@@ -75,7 +75,7 @@ export default function DiaMirzaDiwaliVideoPage() {
       name: "Buzz Originals",
       logo: {
         "@type": "ImageObject",
-        url: "https://www.buzzoriginals.com/images/logo.png",
+        url: "https://www.buzzoriginals.com/assets/buzzog-logo.png",
       },
     },
     mainEntityOfPage: {
@@ -129,7 +129,7 @@ export default function DiaMirzaDiwaliVideoPage() {
 
       <Header />
 
-      <main className="max-w-4xl mx-auto px-4 py-8 md:py-12">
+      <main id="main-content" className="max-w-4xl mx-auto px-4 py-8 md:py-12">
         {/* Breadcrumb Navigation */}
         <nav
           aria-label="Breadcrumb"

@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 import SocialShare from "@/components/SocialShare";
 
 export const metadata: Metadata = {
-  title: "Bigg Boss 20: Housemates Get 100% Ration for the First Time | Buzz Originals",
+  title: "Bigg Boss 20: Housemates Get 100% Ration for the First Time",
   description:
     "Bigg Boss 20 housemates have got the full 100% ration this week. Here is what happened, why ration is such a big issue, and what comes next.",
   keywords: [
@@ -138,7 +138,7 @@ export default function BiggBoss100PercentRationPage() {
       <Header activeNav="Reality Shows" />
 
       {/* Article Container */}
-      <main className="article-wrap">
+      <main id="main-content" className="article-wrap">
         {/* Breadcrumb Navigation */}
         <nav className="article-breadcrumb" aria-label="Breadcrumb">
           <Link href="/">HOME</Link>

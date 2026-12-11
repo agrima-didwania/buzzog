@@ -132,7 +132,7 @@ export default function DiljitAuraTourHurdlesPage() {
       <Header activeNav="Bollywood" />
 
       {/* Article Container */}
-      <main className="article-wrap">
+      <main id="main-content" className="article-wrap">
         {/* Breadcrumb Navigation */}
         <nav className="article-breadcrumb" aria-label="Breadcrumb">
           <Link href="/">HOME</Link>

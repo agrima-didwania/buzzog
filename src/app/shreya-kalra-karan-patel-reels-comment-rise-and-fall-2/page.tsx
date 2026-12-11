@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 import SocialShare from "@/components/SocialShare";
 
 export const metadata: Metadata = {
-  title: "Shreya Kalra Hits Back at Karan Patel | Rise and Fall 2 | Buzz Originals",
+  title: "Shreya Kalra Hits Back at Karan Patel | Rise and Fall 2",
   description:
     "Karan Patel asked Shreya Kalra and Rishabh Jaiswal how long they will stay in reels. Shreya has replied. Read what happened on Rise and Fall 2.",
   keywords: [
@@ -129,7 +129,7 @@ export default function ShreyaArticlePage() {
       <Header activeNav="Reality Shows" />
 
       {/* Article Container */}
-      <main className="article-wrap">
+      <main id="main-content" className="article-wrap">
         {/* Breadcrumb Navigation */}
         <nav className="article-breadcrumb" aria-label="Breadcrumb">
           <Link href="/">HOME</Link>

@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 import SocialShare from "@/components/SocialShare";
 
 export const metadata: Metadata = {
-  title: "Bigg Boss 20: Uditi Singh Opens Up About Painful Breakup | Buzz Originals",
+  title: "Bigg Boss 20: Uditi Singh Opens Up About Painful Breakup",
   description:
     "Scout OP spoke to Love Gill in Bigg Boss 20, and Uditi Singh shared her own heartbreak story with Arishfa Khan. Here’s what happened.",
   keywords: [
@@ -141,7 +141,7 @@ export default function BiggBossUditiBreakupArticlePage() {
       <Header activeNav="Reality Shows" />
 
       {/* Article Container */}
-      <main className="article-wrap">
+      <main id="main-content" className="article-wrap">
         {/* Breadcrumb Navigation */}
         <nav className="article-breadcrumb" aria-label="Breadcrumb">
           <Link href="/">HOME</Link>

@@ -4,11 +4,27 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Terms of Service | Buzz Originals",
+  title: "Terms of Service",
   description:
     "Terms and conditions for accessing Buzz Originals entertainment articles, newsletters, community polls, and multimedia coverage.",
   alternates: {
     canonical: "/terms",
+  },
+  openGraph: {
+    title: "Terms of Service | Buzz Originals",
+    description:
+      "Terms and conditions for accessing Buzz Originals entertainment articles, newsletters, community polls, and multimedia coverage.",
+    url: "https://www.buzzoriginals.com/terms",
+    siteName: "Buzz Originals",
+    type: "website",
+    images: [{ url: "/assets/buzzog-logo.png", width: 1200, height: 630, alt: "Buzz Originals" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Terms of Service | Buzz Originals",
+    description:
+      "Terms and conditions for accessing Buzz Originals entertainment articles, newsletters, community polls, and multimedia coverage.",
+    images: ["/assets/buzzog-logo.png"],
   },
 };
 
@@ -17,7 +33,7 @@ export default function TermsPage() {
     <div className="min-h-screen bg-[var(--ink)] text-[var(--lavender)] flex flex-col justify-between">
       <Header />
 
-      <main className="article-wrap" style={{ maxWidth: "840px" }}>
+      <main id="main-content" className="article-wrap" style={{ maxWidth: "840px" }}>
         <nav className="article-breadcrumb" aria-label="Breadcrumb">
           <Link href="/">HOME</Link>
           <span>/</span>

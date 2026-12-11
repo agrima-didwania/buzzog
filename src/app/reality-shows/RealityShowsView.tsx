@@ -308,7 +308,7 @@ export default function RealityShowsView() {
       {/* Main Navigation Header with Reality Shows Marked Active */}
       <Header activeNav="Reality Shows" />
 
-      <main className="min-h-screen bg-[var(--ink)]">
+      <main id="main-content" className="min-h-screen bg-[var(--ink)]">
         {/* Page Hero Header Banner */}
         <section className="ph-wrap">
           <div className="ph">

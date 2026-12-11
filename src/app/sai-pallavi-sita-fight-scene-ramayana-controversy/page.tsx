@@ -5,7 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Sai Pallavi Sita Fight Scene in Ramayana Sparks Debate | Buzz Originals",
+  title: "Sai Pallavi Sita Fight Scene in Ramayana Sparks Debate",
   description:
     "Sita fights demons in Ramayana: Rise of a Legend and fans are divided. See what scriptures say and what Nitesh Tiwari explained.",
   keywords: [
@@ -73,7 +73,7 @@ export default function SaiPallaviSitaFightScenePage() {
       name: "Buzz Originals",
       logo: {
         "@type": "ImageObject",
-        url: "https://www.buzzoriginals.com/images/logo.png",
+        url: "https://www.buzzoriginals.com/assets/buzzog-logo.png",
       },
     },
     mainEntityOfPage: {
@@ -133,7 +133,7 @@ export default function SaiPallaviSitaFightScenePage() {
 
       <Header />
 
-      <main className="max-w-4xl mx-auto px-4 py-8 md:py-12">
+      <main id="main-content" className="max-w-4xl mx-auto px-4 py-8 md:py-12">
         {/* Breadcrumb Navigation */}
         <nav
           aria-label="Breadcrumb"

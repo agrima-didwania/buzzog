@@ -144,7 +144,7 @@ export default function HoneySinghNephewAccidentPage() {
       <Header activeNav="News" />
 
       {/* Main Content Area */}
-      <main
+      <main id="main-content"
         style={{
           maxWidth: "860px",
           margin: "0 auto",

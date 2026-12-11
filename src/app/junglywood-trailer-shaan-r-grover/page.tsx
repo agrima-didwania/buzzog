@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 import SocialShare from "@/components/SocialShare";
 
 export const metadata: Metadata = {
-  title: "Junglywood Trailer Out: Shaan R Grover's Bollywood Thriller | Buzz Originals",
+  title: "Junglywood Trailer Out: Shaan R Grover's Bollywood Thriller",
   description:
     "The Junglywood trailer is out. See the cast, story, no-VFX claim and what the film says about Bollywood's insider vs outsider debate.",
   keywords: [
@@ -132,7 +132,7 @@ export default function JunglywoodArticlePage() {
       <Header activeNav="Movies" />
 
       {/* Article Container */}
-      <main className="article-wrap">
+      <main id="main-content" className="article-wrap">
         {/* Breadcrumb Navigation */}
         <nav className="article-breadcrumb" aria-label="Breadcrumb">
           <Link href="/">HOME</Link>

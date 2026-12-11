@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 import SocialShare from "@/components/SocialShare";
 
 export const metadata: Metadata = {
-  title: "Priyanka Chopra’s DIY Karwa Chauth Mehendi | Buzz Originals",
+  title: "Priyanka Chopra’s DIY Karwa Chauth Mehendi",
   description:
     "Priyanka Chopra made her own Karwa Chauth mehendi for Nick Jonas and added a sweet touch for daughter Malti Marie. See what she wrote.",
   keywords: [
@@ -131,7 +131,7 @@ export default function PriyankaMehendiArticlePage() {
       <Header activeNav="Bollywood" />
 
       {/* Article Container */}
-      <main className="article-wrap">
+      <main id="main-content" className="article-wrap">
         {/* Breadcrumb Navigation */}
         <nav className="article-breadcrumb" aria-label="Breadcrumb">
           <Link href="/">HOME</Link>

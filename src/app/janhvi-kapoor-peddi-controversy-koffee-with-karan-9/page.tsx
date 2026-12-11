@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 import SocialShare from "@/components/SocialShare";
 
 export const metadata: Metadata = {
-  title: "Janhvi Kapoor Breaks Silence on Peddi Controversy | Buzz Originals",
+  title: "Janhvi Kapoor Breaks Silence on Peddi Controversy",
   description:
     "Janhvi Kapoor opens up on the Peddi objectification row on KWK 9. Read what she said, the director’s apology and reactions from Rashmika, Vijay and others.",
   keywords: [
@@ -137,7 +137,7 @@ export default function JanhviArticlePage() {
       <Header activeNav="Bollywood" />
 
       {/* Article Container */}
-      <main className="article-wrap">
+      <main id="main-content" className="article-wrap">
         {/* Breadcrumb Navigation */}
         <nav className="article-breadcrumb" aria-label="Breadcrumb">
           <Link href="/">HOME</Link>

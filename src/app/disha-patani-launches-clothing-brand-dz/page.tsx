@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 import SocialShare from "@/components/SocialShare";
 
 export const metadata: Metadata = {
-  title: "Disha Patani Launches Her Own Clothing Brand DZ | Buzz Originals",
+  title: "Disha Patani Launches Her Own Clothing Brand DZ",
   description:
     "Disha Patani is now a fashion entrepreneur! Know all about DZ, her new clothing brand with baggy fits, alien-themed designs and a bold new music video.",
   keywords: [
@@ -132,7 +132,7 @@ export default function DishaPataniDZArticlePage() {
       <Header activeNav="Bollywood" />
 
       {/* Article Container */}
-      <main className="article-wrap">
+      <main id="main-content" className="article-wrap">
         {/* Breadcrumb Navigation */}
         <nav className="article-breadcrumb" aria-label="Breadcrumb">
           <Link href="/">HOME</Link>

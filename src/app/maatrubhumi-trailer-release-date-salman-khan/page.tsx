@@ -5,7 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Maatrubhumi Trailer Gets CBFC Nod: Release Date Update | Buzz Originals",
+  title: "Maatrubhumi Trailer Gets CBFC Nod: Release Date Update",
   description:
     "Salman Khan’s Maatrubhumi trailer is cleared by CBFC and may release on Nov 6. Check runtime, certificate and release date buzz.",
   keywords: [
@@ -78,7 +78,7 @@ export default function MaatrubhumiTrailerPage() {
       name: "Buzz Originals",
       logo: {
         "@type": "ImageObject",
-        url: "https://www.buzzoriginals.com/images/logo.png",
+        url: "https://www.buzzoriginals.com/assets/buzzog-logo.png",
       },
     },
     mainEntityOfPage: {
@@ -138,7 +138,7 @@ export default function MaatrubhumiTrailerPage() {
 
       <Header />
 
-      <main className="max-w-4xl mx-auto px-4 py-8 md:py-12">
+      <main id="main-content" className="max-w-4xl mx-auto px-4 py-8 md:py-12">
         {/* Breadcrumb Navigation */}
         <nav
           aria-label="Breadcrumb"
