@@ -6,6 +6,12 @@ export const metadata: Metadata = {
   description:
     "Movies coverage from Buzz Originals — raw, unfiltered, built for the group chat. Box office numbers, trailer breakdowns, clashes and spoiler-free verdicts.",
   keywords: [
+    "Vicky Kaushal Love & War",
+    "Love & War trailer",
+    "Love & War release date",
+    "Sanjay Leela Bhansali new film",
+    "Ranbir Kapoor Alia Bhatt Vicky Kaushal",
+    "Love & War January 2027",
     "Stree 3",
     "Stree 3 release date",
     "Dinesh Vijan",
@@ -135,28 +141,28 @@ export const metadata: Metadata = {
     canonical: "/movies",
   },
   openGraph: {
-    title: "Movies: Box Office, Reviews & Big Screen Clashes | Buzz Originals",
+    title: "Vicky Kaushal on Love & War: What Ranbir Warned Him | Buzz Originals",
     description:
-      "Movies coverage from Buzz Originals — raw, unfiltered, built for the group chat. Box office numbers, trailer breakdowns, clashes and spoiler-free verdicts.",
+      "Vicky Kaushal says Ranbir warned him about Bhansali's script changes. Here's what he said at the Love & War trailer launch, plus plot and release date.",
     url: "https://www.buzzoriginals.com/movies",
     siteName: "Buzz Originals",
     images: [
       {
-        url: "/images/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters.jpg",
+        url: "/images/vicky-kaushal-love-and-war-ranbir-warning-bhansali.jpg",
         width: 1024,
         height: 576,
-        alt: "Movies Coverage — Buzz Originals",
+        alt: "Vicky Kaushal on Love & War: What Ranbir Kapoor Warned Him About Sanjay Leela Bhansali",
       },
     ],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Movies: Box Office, Reviews & Big Screen Clashes | Buzz Originals",
+    title: "Vicky Kaushal on Love & War: What Ranbir Warned Him",
     description:
-      "Movies coverage from Buzz Originals — raw, unfiltered, built for the group chat. Box office numbers, trailer breakdowns, clashes and spoiler-free verdicts.",
+      "Vicky Kaushal says Ranbir warned him about Bhansali's script changes. Here's what he said at the Love & War trailer launch, plus plot and release date.",
     images: [
-      "/images/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters.jpg",
+      "/images/vicky-kaushal-love-and-war-ranbir-warning-bhansali.jpg",
     ],
   },
 };
@@ -184,32 +190,32 @@ export default function MoviesPage() {
         {
           "@type": "ListItem",
           position: 1,
+          name: "Vicky Kaushal says Ranbir warned him about SLB's script changes on Love & War",
+          url: "https://www.buzzoriginals.com/vicky-kaushal-love-and-war-ranbir-warning-bhansali",
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
           name: "Stree 3 Will Be the Biggest Film in the Franchise, Promises Dinesh Vijan",
           url: "https://www.buzzoriginals.com/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters",
         },
         {
           "@type": "ListItem",
-          position: 2,
+          position: 3,
           name: "Maatrubhumi Review: Cast, Plot, Budget, Release Details and Early Reactions",
           url: "https://www.buzzoriginals.com/maatrubhumi-review-cast-plot-release-details",
         },
         {
           "@type": "ListItem",
-          position: 3,
+          position: 4,
           name: "Eetha Movie Review: Shraddha Kapoor Impresses, But Critics Say the Film Is Too Loud",
           url: "https://www.buzzoriginals.com/eetha-movie-review-shraddha-kapoor",
         },
         {
           "@type": "ListItem",
-          position: 4,
+          position: 5,
           name: "Kabhi Khushi Kabhie Gham Returns to Theatres on December 11 for Its 25th Anniversary",
           url: "https://www.buzzoriginals.com/kabhi-khushi-kabhie-gham-re-release-date",
-        },
-        {
-          "@type": "ListItem",
-          position: 5,
-          name: "Tedhi Hain Par Meri Hain: Jitendra Kumar and Mahvash Finish Shooting Their Romantic Comedy",
-          url: "https://www.buzzoriginals.com/tedhi-hain-par-meri-hain-shooting-wrap",
         },
         {
           "@type": "ListItem",

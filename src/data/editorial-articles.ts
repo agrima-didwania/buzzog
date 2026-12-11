@@ -18,6 +18,20 @@ export interface EditorialArticle {
 
 export const editorialArticles: EditorialArticle[] = [
   {
+    id: "vicky-kaushal-love-and-war-ranbir-warning-bhansali",
+    anchorId: "vicky-kaushal-love-war-story",
+    href: "/vicky-kaushal-love-and-war-ranbir-warning-bhansali",
+    title: "Vicky Kaushal says Ranbir warned him about SLB's script changes on Love & War",
+    excerpt: "Vicky Kaushal says Ranbir warned him about Bhansali's script changes. Here's what he said at the Love & War trailer launch, plus plot and release date.",
+    category: "Bollywood",
+    secondaryCategory: "Latest",
+    displayCategory: "BOLLYWOOD & MOVIES",
+    badge: "Trailer Launch",
+    badgeType: "lime",
+    readTime: "5 MIN READ",
+    image: "/images/vicky-kaushal-love-and-war-ranbir-warning-bhansali.jpg",
+  },
+  {
     id: "orry-reacts-sara-ali-khan-koffee-with-karan-9",
     anchorId: "orry-kwk9-reaction-story",
     href: "/orry-reacts-sara-ali-khan-koffee-with-karan-9",

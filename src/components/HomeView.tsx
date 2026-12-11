@@ -216,15 +216,15 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
         <section className="hero" id="featured">
           {/* 1. Main Featured Story (Commanding Top Story Presentation) */}
           <Link
-            href="/orry-reacts-sara-ali-khan-koffee-with-karan-9"
+            href="/vicky-kaushal-love-and-war-ranbir-warning-bhansali"
             className="feature-card flex flex-col transition-all hover:border-[var(--lime)] focus-visible:ring-2 focus-visible:ring-[var(--lime)] group"
             style={{ textDecoration: "none", color: "inherit" }}
-            aria-label="Read full article: Orry Says “Game Has Only Just Begun” After Sara and Ibrahim Ali Khan Speak on Koffee With Karan 9"
+            aria-label="Read full article: Vicky Kaushal says Ranbir warned him about SLB's script changes on Love & War"
           >
             <div className="feature-media" style={{ overflow: "hidden", position: "relative" }}>
               <Image
-                src="/images/orry-reacts-sara-ali-khan-koffee-with-karan-9.jpg"
-                alt="Orry Reacts to Sara Ali Khan and Ibrahim Ali Khan on Koffee With Karan 9"
+                src="/images/vicky-kaushal-love-and-war-ranbir-warning-bhansali.jpg"
+                alt="Vicky Kaushal on Love & War: What Ranbir Kapoor Warned Him About Sanjay Leela Bhansali"
                 fill
                 priority
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 60vw, 750px"
@@ -233,45 +233,45 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               />
               <div className="noise" style={{ pointerEvents: "none" }}></div>
               <div className="feature-tag flex items-center gap-2">
-                <span className="badge lime">⚡ BOLLYWOOD &amp; GOSSIP</span>
-                <span className="badge pink">KWK 9 Fallout</span>
-                <span className="badge">Orry · Sara · Ibrahim</span>
+                <span className="badge lime">⚡ BOLLYWOOD &amp; MOVIES</span>
+                <span className="badge pink">Trailer Launch</span>
+                <span className="badge">Love &amp; War · Jan 21, 2027</span>
               </div>
             </div>
             <div className="feature-body">
               <div className="flex items-center gap-2 mb-2 font-mono text-xs text-[var(--lime)] font-bold tracking-wider uppercase">
-                <span>★ TOP STORY · BOLLYWOOD &amp; GOSSIP</span>
+                <span>★ TOP STORY · BOLLYWOOD &amp; MOVIES</span>
               </div>
               <h1 className="disp" style={{ color: "#fff" }}>
-                Orry Says &ldquo;Game Has Only Just Begun&rdquo; After Sara and Ibrahim Ali Khan Speak on Koffee With Karan 9
+                Vicky Kaushal says Ranbir warned him about SLB&apos;s script changes on Love &amp; War
               </h1>
               <p>
-                Sara Ali Khan said she regrets introducing Orry to her family on Koffee With Karan 9. Orry replied, &ldquo;Game has only just begun.&rdquo; Here is the full story.
+                Vicky Kaushal says Ranbir warned him about Bhansali&apos;s script changes. Here&apos;s what he said at the Love &amp; War trailer launch, plus plot and release date.
               </p>
 
               {/* Editorial Highlights Box */}
               <div className="feature-highlights">
                 <div className="feature-highlights-header">
                   <span className="w-2 h-2 rounded-full bg-[var(--lime)] animate-pulse inline-block"></span>
-                  <span>Inside the KWK 9 Fallout — Sara&apos;s Apology, Ibrahim&apos;s One Word &amp; Orry&apos;s Reply</span>
+                  <span>Inside Love &amp; War Trailer Launch — Ranbir&apos;s Advice, 1971 Plot &amp; IMAX Release</span>
                 </div>
                 <ul className="feature-highlights-list">
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">Sara&apos;s Regret:</strong> Sara said she feels sorry for &ldquo;inflicting him on my family&rdquo; and wished him peace and distance from her.
+                      <strong className="text-white font-medium">Ranbir&apos;s Warning on Set:</strong> Vicky says Ranbir told him every evening, &ldquo;Everything is going to change tomorrow&rdquo; — and Bhansali kept reshaping scenes.
                     </span>
                   </li>
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">Ibrahim Calls Him &ldquo;Irrelevant&rdquo;:</strong> After initially saying &ldquo;no comment,&rdquo; Ibrahim picked one word for Orry in the rapid-fire round.
+                      <strong className="text-white font-medium">1971 Fighter Pilot Triangle:</strong> Ranbir (Samar) and Vicky (Karam) play IAF pilots who fall for cabaret performer Rozy (Alia Bhatt).
                     </span>
                   </li>
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">Orry Responds on Instagram:</strong> Replying to a fan telling him to leave them alone, Orry wrote: &ldquo;Game has only just begun and they have opened the door to it (sic).&rdquo;
+                      <strong className="text-white font-medium">Release Date &amp; Formats:</strong> Unveiled in a 3m 36s Mumbai trailer launch; opens worldwide on January 21, 2027, including IMAX.
                     </span>
                   </li>
                 </ul>
@@ -279,7 +279,7 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
 
               <div className="meta-row mt-auto pt-3 border-t border-white/[0.06] flex items-center justify-between">
                 <div className="flex items-center gap-3">
-                  <span>BOLLYWOOD &amp; GOSSIP</span>
+                  <span>BOLLYWOOD &amp; MOVIES</span>
                   <span className="dot-sep">◆</span>
                   <span>5 MIN READ</span>
                   <span className="dot-sep">◆</span>
@@ -302,6 +302,18 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               <span className="trend-rank">01</span>
               <div className="trend-text">
                 <Link
+                  href="/vicky-kaushal-love-and-war-ranbir-warning-bhansali"
+                  style={{ color: "inherit" }}
+                >
+                  <h3>Vicky Kaushal on Love &amp; War trailer launch: Ranbir Kapoor&apos;s SLB script warning, 1971 plot &amp; Jan 21, 2027 release</h3>
+                  <span>BOLLYWOOD &amp; MOVIES</span>
+                </Link>
+              </div>
+            </div>
+            <div className="trend-item">
+              <span className="trend-rank">02</span>
+              <div className="trend-text">
+                <Link
                   href="/orry-reacts-sara-ali-khan-koffee-with-karan-9"
                   style={{ color: "inherit" }}
                 >
@@ -311,7 +323,7 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">02</span>
+              <span className="trend-rank">03</span>
               <div className="trend-text">
                 <Link
                   href="/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters"
@@ -323,7 +335,7 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">03</span>
+              <span className="trend-rank">04</span>
               <div className="trend-text">
                 <Link
                   href="/top-5-indian-web-series-2026-ranked"
@@ -335,7 +347,7 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">04</span>
+              <span className="trend-rank">05</span>
               <div className="trend-text">
                 <Link
                   href="/shraddha-kapoor-teary-eetha-theatre-visit-fans"
@@ -347,7 +359,7 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">05</span>
+              <span className="trend-rank">06</span>
               <div className="trend-text">
                 <Link
                   href="/3-idiots-2-not-shelved-source-denies-reports"
@@ -359,7 +371,7 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">06</span>
+              <span className="trend-rank">07</span>
               <div className="trend-text">
                 <Link
                   href="/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo"
@@ -371,7 +383,7 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">07</span>
+              <span className="trend-rank">08</span>
               <div className="trend-text">
                 <Link
                   href="/maatrubhumi-review-cast-plot-release-details"
@@ -383,7 +395,7 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">08</span>
+              <span className="trend-rank">09</span>
               <div className="trend-text">
                 <Link
                   href="/eetha-movie-review-shraddha-kapoor"
@@ -395,7 +407,7 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">09</span>
+              <span className="trend-rank">10</span>
               <div className="trend-text">
                 <Link
                   href="/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding"
@@ -403,18 +415,6 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
                 >
                   <h3>Did SRK attend Rinku Singh&apos;s wedding? Reports say he skipped ceremony despite 2023 promise &amp; unfollow buzz</h3>
                   <span>BOLLYWOOD &amp; NEWS</span>
-                </Link>
-              </div>
-            </div>
-            <div className="trend-item">
-              <span className="trend-rank">10</span>
-              <div className="trend-text">
-                <Link
-                  href="/kabhi-khushi-kabhie-gham-re-release-date"
-                  style={{ color: "inherit" }}
-                >
-                  <h3>K3G re-releases on December 11 for 25th anniversary: Karan Johar&apos;s note, cast &amp; Hrithik–Kareena reunion</h3>
-                  <span>BOLLYWOOD &amp; MOVIES</span>
                 </Link>
               </div>
             </div>

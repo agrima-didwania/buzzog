@@ -20,6 +20,16 @@ interface BollywoodArticle {
 
 const bollywoodArticles: BollywoodArticle[] = [
   {
+    id: "vicky-kaushal-love-and-war-ranbir-warning-bhansali",
+    category: "Bollywood & Movies",
+    title: "Vicky Kaushal says Ranbir warned him about SLB's script changes on Love & War",
+    badge: "⚡ Trailer Launch",
+    badgeType: "lime",
+    image: "/images/vicky-kaushal-love-and-war-ranbir-warning-bhansali.jpg",
+    href: "/vicky-kaushal-love-and-war-ranbir-warning-bhansali",
+    readOrTime: "5 MIN READ",
+  },
+  {
     id: "orry-reacts-sara-ali-khan-koffee-with-karan-9",
     category: "Bollywood & Gossip",
     title: "Orry Says “Game Has Only Just Begun” After Sara and Ibrahim Ali Khan Speak on Koffee With Karan 9",
@@ -896,16 +906,16 @@ export default function BollywoodView() {
 
         {/* Lead Section: Latest Bollywood Published Article (Cover Story) + The Last 2-3 Blogs Uploaded Before It */}
         <section className="lead">
-          {/* Cover Story: Latest Published Bollywood Story (Orry KWK 9 Fallout) */}
+          {/* Cover Story: Latest Published Bollywood Story (Love & War Trailer Launch) */}
           <Link
-            href="/orry-reacts-sara-ali-khan-koffee-with-karan-9"
+            href="/vicky-kaushal-love-and-war-ranbir-warning-bhansali"
             className="feature-card group block"
-            aria-label="Read full cover story: Orry Says “Game Has Only Just Begun” After Sara and Ibrahim Ali Khan Speak on Koffee With Karan 9"
+            aria-label="Read full cover story: Vicky Kaushal says Ranbir warned him about SLB's script changes on Love & War"
           >
             <div className="feature-media relative overflow-hidden">
               <Image
-                src="/images/orry-reacts-sara-ali-khan-koffee-with-karan-9.jpg"
-                alt="Orry Reacts to Sara Ali Khan and Ibrahim Ali Khan on Koffee With Karan 9"
+                src="/images/vicky-kaushal-love-and-war-ranbir-warning-bhansali.jpg"
+                alt="Vicky Kaushal on Love & War: What Ranbir Kapoor Warned Him About Sanjay Leela Bhansali"
                 fill
                 priority
                 className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
@@ -913,18 +923,18 @@ export default function BollywoodView() {
               />
               <div className="noise" />
               <span className="badge lime feature-tag z-10">
-                ⚡ KWK 9 FALLOUT
+                ⚡ TRAILER LAUNCH
               </span>
             </div>
             <div className="feature-body">
               <h2 className="disp text-white group-hover:text-[var(--lime)] transition-colors">
-                Orry Says &ldquo;Game Has Only Just Begun&rdquo; After Sara and Ibrahim Ali Khan Speak on Koffee With Karan 9
+                Vicky Kaushal says Ranbir warned him about SLB&apos;s script changes on Love &amp; War
               </h2>
               <p>
-                Sara Ali Khan said she regrets introducing Orry to her family on Koffee With Karan 9. Orry replied, &ldquo;Game has only just begun.&rdquo; Here is the full story.
+                Vicky Kaushal says Ranbir warned him about Bhansali&apos;s script changes. Here&apos;s what he said at the Love &amp; War trailer launch, plus plot and release date.
               </p>
               <div className="meta-row mt-3">
-                <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; GOSSIP</span>
+                <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; MOVIES</span>
                 <span className="dot-sep">◆</span>
                 <span>5 MIN READ</span>
                 <span className="dot-sep">◆</span>
@@ -935,7 +945,34 @@ export default function BollywoodView() {
 
           {/* Right Stack: The last 2-3 blogs uploaded before the latest one */}
           <div className="stack">
-            {/* Card 1: Stree 3 Update */}
+            {/* Card 1: Orry KWK 9 Fallout */}
+            <Link
+              href="/orry-reacts-sara-ali-khan-koffee-with-karan-9"
+              className="card m1 group block"
+            >
+              <div className="card-media relative overflow-hidden">
+                <Image
+                  src="/images/orry-reacts-sara-ali-khan-koffee-with-karan-9.jpg"
+                  alt="Orry Reacts to Sara Ali Khan and Ibrahim Ali Khan on Koffee With Karan 9"
+                  fill
+                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                  sizes="(max-width: 980px) 100vw, 35vw"
+                />
+                <span className="badge lime z-10 relative">⚡ KWK 9 FALLOUT</span>
+              </div>
+              <div className="card-body">
+                <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
+                  Orry Says &ldquo;Game Has Only Just Begun&rdquo; After Sara and Ibrahim Ali Khan Speak on Koffee With Karan 9
+                </h3>
+                <div className="meta-row mt-2">
+                  <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; GOSSIP</span>
+                  <span className="dot-sep">◆</span>
+                  <span>5 MIN READ</span>
+                </div>
+              </div>
+            </Link>
+
+            {/* Card 2: Stree 3 Update */}
             <Link
               href="/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters"
               className="card m1 group block"
@@ -962,7 +999,7 @@ export default function BollywoodView() {
               </div>
             </Link>
 
-            {/* Card 2: Shraddha Kapoor Eetha Theatre Visit */}
+            {/* Card 3: Shraddha Kapoor Eetha Theatre Visit */}
             <Link
               href="/shraddha-kapoor-teary-eetha-theatre-visit-fans"
               className="card m1 group block"
@@ -983,33 +1020,6 @@ export default function BollywoodView() {
                 </h3>
                 <div className="meta-row mt-2">
                   <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; BOX OFFICE</span>
-                  <span className="dot-sep">◆</span>
-                  <span>4 MIN READ</span>
-                </div>
-              </div>
-            </Link>
-
-            {/* Card 3: 3 Idiots 2 Update */}
-            <Link
-              href="/3-idiots-2-not-shelved-source-denies-reports"
-              className="card m1 group block"
-            >
-              <div className="card-media relative overflow-hidden">
-                <Image
-                  src="/images/3-idiots-2-not-shelved-source-denies-reports.jpg"
-                  alt="Is 3 Idiots 2 Really Shelved — Aamir Khan, R Madhavan and Sharman Joshi"
-                  fill
-                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
-                  sizes="(max-width: 980px) 100vw, 35vw"
-                />
-                <span className="badge lime z-10 relative">⚡ SEQUEL STATUS</span>
-              </div>
-              <div className="card-body">
-                <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
-                  Is 3 Idiots 2 Really Shelved? Here Is What We Know
-                </h3>
-                <div className="meta-row mt-2">
-                  <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; SEQUELS</span>
                   <span className="dot-sep">◆</span>
                   <span>4 MIN READ</span>
                 </div>

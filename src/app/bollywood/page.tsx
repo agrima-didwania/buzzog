@@ -6,6 +6,12 @@ export const metadata: Metadata = {
   description:
     "Bollywood coverage from Buzz Originals — raw, unfiltered, built for the group chat. Red carpets, rumours, airport looks and exclusives.",
   keywords: [
+    "Vicky Kaushal Love & War",
+    "Love & War trailer",
+    "Love & War release date",
+    "Sanjay Leela Bhansali new film",
+    "Ranbir Kapoor Alia Bhatt Vicky Kaushal",
+    "Love & War January 2027",
     "Orry Sara Ali Khan",
     "Orry Sara Ali Khan fight",
     "Sara Ali Khan Orry fallout",
@@ -658,27 +664,29 @@ export const metadata: Metadata = {
     canonical: "/bollywood",
   },
   openGraph: {
-    title: "Bollywood: Red Carpets, Gossip & Exclusive Scoops | Buzz Originals",
+    title: "Vicky Kaushal on Love & War: What Ranbir Warned Him | Buzz Originals",
     description:
-      "Bollywood coverage from Buzz Originals — raw, unfiltered, built for the group chat. Red carpets, rumours, airport looks and exclusives.",
+      "Vicky Kaushal says Ranbir warned him about Bhansali's script changes. Here's what he said at the Love & War trailer launch, plus plot and release date.",
     url: "https://www.buzzoriginals.com/bollywood",
     siteName: "Buzz Originals",
     images: [
       {
-        url: "/images/orry-reacts-sara-ali-khan-koffee-with-karan-9.jpg",
+        url: "/images/vicky-kaushal-love-and-war-ranbir-warning-bhansali.jpg",
         width: 1024,
         height: 576,
-        alt: "Bollywood Coverage — Buzz Originals",
+        alt: "Vicky Kaushal on Love & War: What Ranbir Kapoor Warned Him About Sanjay Leela Bhansali",
       },
     ],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Bollywood: Red Carpets, Gossip & Exclusive Scoops | Buzz Originals",
+    title: "Vicky Kaushal on Love & War: What Ranbir Warned Him",
     description:
-      "Bollywood coverage from Buzz Originals — raw, unfiltered, built for the group chat. Red carpets, rumours, airport looks and exclusives.",
-    images: ["/images/orry-reacts-sara-ali-khan-koffee-with-karan-9.jpg"],
+      "Vicky Kaushal says Ranbir warned him about Bhansali's script changes. Here's what he said at the Love & War trailer launch, plus plot and release date.",
+    images: [
+      "/images/vicky-kaushal-love-and-war-ranbir-warning-bhansali.jpg",
+    ],
   },
 };
 
@@ -705,32 +713,32 @@ export default function BollywoodPage() {
         {
           "@type": "ListItem",
           position: 1,
+          name: "Vicky Kaushal says Ranbir warned him about SLB's script changes on Love & War",
+          url: "https://www.buzzoriginals.com/vicky-kaushal-love-and-war-ranbir-warning-bhansali",
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
           name: "Orry Says “Game Has Only Just Begun” After Sara and Ibrahim Ali Khan Speak on Koffee With Karan 9",
           url: "https://www.buzzoriginals.com/orry-reacts-sara-ali-khan-koffee-with-karan-9",
         },
         {
           "@type": "ListItem",
-          position: 2,
+          position: 3,
           name: "Stree 3 Will Be the Biggest Film in the Franchise, Promises Dinesh Vijan",
           url: "https://www.buzzoriginals.com/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters",
         },
         {
           "@type": "ListItem",
-          position: 3,
+          position: 4,
           name: "Shraddha Kapoor Gets Teary-Eyed at Eetha Screening, Thanks Fans for Their Love",
           url: "https://www.buzzoriginals.com/shraddha-kapoor-teary-eetha-theatre-visit-fans",
         },
         {
           "@type": "ListItem",
-          position: 4,
+          position: 5,
           name: "Is 3 Idiots 2 Really Shelved? Here Is What We Know",
           url: "https://www.buzzoriginals.com/3-idiots-2-not-shelved-source-denies-reports",
-        },
-        {
-          "@type": "ListItem",
-          position: 5,
-          name: "Koffee With Karan 9: Ibrahim Ali Khan Shows His Hearing Aid, Sara Ali Khan Gets Candid on Dating",
-          url: "https://www.buzzoriginals.com/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo",
         },
         {
           "@type": "ListItem",
