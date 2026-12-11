@@ -216,15 +216,15 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
         <section className="hero" id="featured">
           {/* 1. Main Featured Story (Commanding Top Story Presentation) */}
           <Link
-            href="/vicky-kaushal-love-and-war-ranbir-warning-bhansali"
+            href="/gauri-khan-torii-licence-suspended-fda"
             className="feature-card flex flex-col transition-all hover:border-[var(--lime)] focus-visible:ring-2 focus-visible:ring-[var(--lime)] group"
             style={{ textDecoration: "none", color: "inherit" }}
-            aria-label="Read full article: Vicky Kaushal says Ranbir warned him about SLB's script changes on Love & War"
+            aria-label="Read full article: Gauri Khan's restaurant Torii gets its licence suspended by Maharashtra FDA"
           >
             <div className="feature-media" style={{ overflow: "hidden", position: "relative" }}>
               <Image
-                src="/images/vicky-kaushal-love-and-war-ranbir-warning-bhansali.jpg"
-                alt="Vicky Kaushal on Love & War: What Ranbir Kapoor Warned Him About Sanjay Leela Bhansali"
+                src="/images/gauri-khan-torii-licence-suspended-fda.jpg"
+                alt="Gauri Khan's Torii Restaurant in Khar Gets Food Licence Suspended by Maharashtra FDA"
                 fill
                 priority
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 60vw, 750px"
@@ -233,45 +233,45 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               />
               <div className="noise" style={{ pointerEvents: "none" }}></div>
               <div className="feature-tag flex items-center gap-2">
-                <span className="badge lime">⚡ BOLLYWOOD &amp; MOVIES</span>
-                <span className="badge pink">Trailer Launch</span>
-                <span className="badge">Love &amp; War · Jan 21, 2027</span>
+                <span className="badge lime">⚡ BOLLYWOOD &amp; NEWS</span>
+                <span className="badge pink">FDA Crackdown</span>
+                <span className="badge">Gauri Khan · Torii</span>
               </div>
             </div>
             <div className="feature-body">
               <div className="flex items-center gap-2 mb-2 font-mono text-xs text-[var(--lime)] font-bold tracking-wider uppercase">
-                <span>★ TOP STORY · BOLLYWOOD &amp; MOVIES</span>
+                <span>★ TOP STORY · BOLLYWOOD &amp; NEWS</span>
               </div>
               <h1 className="disp" style={{ color: "#fff" }}>
-                Vicky Kaushal says Ranbir warned him about SLB&apos;s script changes on Love &amp; War
+                Gauri Khan&apos;s restaurant Torii gets its licence suspended by Maharashtra FDA
               </h1>
               <p>
-                Vicky Kaushal says Ranbir warned him about Bhansali&apos;s script changes. Here&apos;s what he said at the Love &amp; War trailer launch, plus plot and release date.
+                FDA suspended Gauri Khan&apos;s restaurant Torii in Khar on December 9. See what inspectors found, what the co-founder said earlier and what happens next.
               </p>
 
               {/* Editorial Highlights Box */}
               <div className="feature-highlights">
                 <div className="feature-highlights-header">
                   <span className="w-2 h-2 rounded-full bg-[var(--lime)] animate-pulse inline-block"></span>
-                  <span>Inside Love &amp; War Trailer Launch — Ranbir&apos;s Advice, 1971 Plot &amp; IMAX Release</span>
+                  <span>Inside Maharashtra FDA Action — Khar Inspection Findings &amp; Co-Founder Comment</span>
                 </div>
                 <ul className="feature-highlights-list">
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">Ranbir&apos;s Warning on Set:</strong> Vicky says Ranbir told him every evening, &ldquo;Everything is going to change tomorrow&rdquo; — and Bhansali kept reshaping scenes.
+                      <strong className="text-white font-medium">Suspended With Immediate Effect:</strong> Torii was among 25 Mumbai food outlets hit with suspensions on December 9 during Tukaram Mundhe&apos;s 54-site sweep.
                     </span>
                   </li>
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">1971 Fighter Pilot Triangle:</strong> Ranbir (Samar) and Vicky (Karam) play IAF pilots who fall for cabaret performer Rozy (Alia Bhatt).
+                      <strong className="text-white font-medium">What Inspectors Reported:</strong> Ants and pests, raw/cooked and veg/non-veg stored together, uncovered food, faulty fridge temps, and missing records.
                     </span>
                   </li>
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">Release Date &amp; Formats:</strong> Unveiled in a 3m 36s Mumbai trailer launch; opens worldwide on January 21, 2027, including IMAX.
+                      <strong className="text-white font-medium">What Happens Next:</strong> Torii cannot serve or sell food until an FDA re-inspection confirms every violation has been fixed.
                     </span>
                   </li>
                 </ul>
@@ -279,9 +279,9 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
 
               <div className="meta-row mt-auto pt-3 border-t border-white/[0.06] flex items-center justify-between">
                 <div className="flex items-center gap-3">
-                  <span>BOLLYWOOD &amp; MOVIES</span>
+                  <span>BOLLYWOOD &amp; NEWS</span>
                   <span className="dot-sep">◆</span>
-                  <span>5 MIN READ</span>
+                  <span>4 MIN READ</span>
                   <span className="dot-sep">◆</span>
                   <span style={{ color: "var(--lime)" }}>TOP STORY</span>
                 </div>
@@ -302,6 +302,18 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               <span className="trend-rank">01</span>
               <div className="trend-text">
                 <Link
+                  href="/gauri-khan-torii-licence-suspended-fda"
+                  style={{ color: "inherit" }}
+                >
+                  <h3>Gauri Khan&apos;s restaurant Torii suspended by Maharashtra FDA: inspection findings, 25 Mumbai actions &amp; co-founder quote</h3>
+                  <span>BOLLYWOOD &amp; NEWS</span>
+                </Link>
+              </div>
+            </div>
+            <div className="trend-item">
+              <span className="trend-rank">02</span>
+              <div className="trend-text">
+                <Link
                   href="/vicky-kaushal-love-and-war-ranbir-warning-bhansali"
                   style={{ color: "inherit" }}
                 >
@@ -311,7 +323,7 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">02</span>
+              <span className="trend-rank">03</span>
               <div className="trend-text">
                 <Link
                   href="/orry-reacts-sara-ali-khan-koffee-with-karan-9"
@@ -323,7 +335,7 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">03</span>
+              <span className="trend-rank">04</span>
               <div className="trend-text">
                 <Link
                   href="/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters"
@@ -335,7 +347,7 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">04</span>
+              <span className="trend-rank">05</span>
               <div className="trend-text">
                 <Link
                   href="/top-5-indian-web-series-2026-ranked"
@@ -347,7 +359,7 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">05</span>
+              <span className="trend-rank">06</span>
               <div className="trend-text">
                 <Link
                   href="/shraddha-kapoor-teary-eetha-theatre-visit-fans"
@@ -359,7 +371,7 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">06</span>
+              <span className="trend-rank">07</span>
               <div className="trend-text">
                 <Link
                   href="/3-idiots-2-not-shelved-source-denies-reports"
@@ -371,7 +383,7 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">07</span>
+              <span className="trend-rank">08</span>
               <div className="trend-text">
                 <Link
                   href="/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo"
@@ -383,7 +395,7 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">08</span>
+              <span className="trend-rank">09</span>
               <div className="trend-text">
                 <Link
                   href="/maatrubhumi-review-cast-plot-release-details"
@@ -395,7 +407,7 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">09</span>
+              <span className="trend-rank">10</span>
               <div className="trend-text">
                 <Link
                   href="/eetha-movie-review-shraddha-kapoor"
@@ -403,18 +415,6 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
                 >
                   <h3>Eetha Review: Shraddha Kapoor&apos;s Lavani drama divides critics (up to 4.5★), family legal row &amp; Maatrubhumi clash</h3>
                   <span>BOLLYWOOD &amp; MOVIES</span>
-                </Link>
-              </div>
-            </div>
-            <div className="trend-item">
-              <span className="trend-rank">10</span>
-              <div className="trend-text">
-                <Link
-                  href="/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding"
-                  style={{ color: "inherit" }}
-                >
-                  <h3>Did SRK attend Rinku Singh&apos;s wedding? Reports say he skipped ceremony despite 2023 promise &amp; unfollow buzz</h3>
-                  <span>BOLLYWOOD &amp; NEWS</span>
                 </Link>
               </div>
             </div>

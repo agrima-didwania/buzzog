@@ -6,6 +6,12 @@ export const metadata: Metadata = {
   description:
     "News coverage from Buzz Originals — raw, unfiltered, built for the group chat. Everything breaking across reality TV, Bollywood, movies and OTT — newest first, updated hourly.",
   keywords: [
+    "Gauri Khan Torii licence suspended",
+    "Torii restaurant FDA action",
+    "Gauri Khan restaurant Mumbai",
+    "Torii Khar licence suspended",
+    "Tukaram Mundhe FDA Mumbai",
+    "Maharashtra FDA crackdown",
     "Shah Rukh Khan Rinku Singh wedding",
     "Shah Rukh Khan missed Rinku Singh wedding",
     "Rinku Singh unfollow Virat Kohli",
@@ -206,27 +212,27 @@ export const metadata: Metadata = {
     canonical: "/news",
   },
   openGraph: {
-    title: "News: Breaking Entertainment Scoops, Reality TV & Bollywood Updates | Buzz Originals",
+    title: "Gauri Khan's Torii Licence Suspended by FDA: What Happened | Buzz Originals News",
     description:
-      "News coverage from Buzz Originals — raw, unfiltered, built for the group chat. Everything breaking across reality TV, Bollywood, movies and OTT — newest first, updated hourly.",
+      "FDA suspended Gauri Khan's restaurant Torii in Khar on December 9. See what inspectors found, what the co-founder said earlier and what happens next.",
     url: "https://www.buzzoriginals.com/news",
     siteName: "Buzz Originals",
     images: [
       {
-        url: "/images/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding.jpg",
+        url: "/images/gauri-khan-torii-licence-suspended-fda.jpg",
         width: 1024,
         height: 576,
-        alt: "News Coverage — Buzz Originals",
+        alt: "Gauri Khan's Torii Restaurant in Khar Gets Food Licence Suspended by Maharashtra FDA",
       },
     ],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "News: Breaking Entertainment Scoops, Reality TV & Bollywood Updates | Buzz Originals",
+    title: "Gauri Khan's Torii Licence Suspended by FDA: What Happened",
     description:
-      "News coverage from Buzz Originals — raw, unfiltered, built for the group chat. Everything breaking across reality TV, Bollywood, movies and OTT — newest first, updated hourly.",
-    images: ["/images/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding.jpg"],
+      "FDA suspended Gauri Khan's restaurant Torii in Khar on December 9. See what inspectors found, what the co-founder said earlier and what happens next.",
+    images: ["/images/gauri-khan-torii-licence-suspended-fda.jpg"],
   },
 };
 

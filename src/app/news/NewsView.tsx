@@ -22,6 +22,18 @@ interface NewsArticle {
 // Only verified breaking entertainment news stories (fatwas, obituaries, police complaints, eviction rows, box-office shifts)
 const newsArticles: NewsArticle[] = [
   {
+    id: "gauri-khan-torii-licence-suspended-fda",
+    category: "Bollywood",
+    title: "Gauri Khan's restaurant Torii gets its licence suspended by Maharashtra FDA",
+    badge: "FDA Crackdown",
+    badgeType: "lime",
+    image: "/images/gauri-khan-torii-licence-suspended-fda.jpg",
+    href: "/gauri-khan-torii-licence-suspended-fda",
+    readOrTime: "4 MIN READ",
+    excerpt:
+      "FDA suspended Gauri Khan's restaurant Torii in Khar on December 9. See what inspectors found, what the co-founder said earlier and what happens next.",
+  },
+  {
     id: "shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding",
     category: "Bollywood",
     title: "Shah Rukh Khan Skips Rinku Singh's Wedding Despite 2023 Promise, Reports Say",

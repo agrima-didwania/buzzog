@@ -20,6 +20,16 @@ interface BollywoodArticle {
 
 const bollywoodArticles: BollywoodArticle[] = [
   {
+    id: "gauri-khan-torii-licence-suspended-fda",
+    category: "Bollywood & News",
+    title: "Gauri Khan's restaurant Torii gets its licence suspended by Maharashtra FDA",
+    badge: "⚡ FDA Crackdown",
+    badgeType: "lime",
+    image: "/images/gauri-khan-torii-licence-suspended-fda.jpg",
+    href: "/gauri-khan-torii-licence-suspended-fda",
+    readOrTime: "4 MIN READ",
+  },
+  {
     id: "vicky-kaushal-love-and-war-ranbir-warning-bhansali",
     category: "Bollywood & Movies",
     title: "Vicky Kaushal says Ranbir warned him about SLB's script changes on Love & War",
@@ -906,16 +916,16 @@ export default function BollywoodView() {
 
         {/* Lead Section: Latest Bollywood Published Article (Cover Story) + The Last 2-3 Blogs Uploaded Before It */}
         <section className="lead">
-          {/* Cover Story: Latest Published Bollywood Story (Love & War Trailer Launch) */}
+          {/* Cover Story: Latest Published Bollywood Story (Gauri Khan Torii FDA Action) */}
           <Link
-            href="/vicky-kaushal-love-and-war-ranbir-warning-bhansali"
+            href="/gauri-khan-torii-licence-suspended-fda"
             className="feature-card group block"
-            aria-label="Read full cover story: Vicky Kaushal says Ranbir warned him about SLB's script changes on Love & War"
+            aria-label="Read full cover story: Gauri Khan's restaurant Torii gets its licence suspended by Maharashtra FDA"
           >
             <div className="feature-media relative overflow-hidden">
               <Image
-                src="/images/vicky-kaushal-love-and-war-ranbir-warning-bhansali.jpg"
-                alt="Vicky Kaushal on Love & War: What Ranbir Kapoor Warned Him About Sanjay Leela Bhansali"
+                src="/images/gauri-khan-torii-licence-suspended-fda.jpg"
+                alt="Gauri Khan's Torii Restaurant in Khar Gets Food Licence Suspended by Maharashtra FDA"
                 fill
                 priority
                 className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
@@ -923,20 +933,20 @@ export default function BollywoodView() {
               />
               <div className="noise" />
               <span className="badge lime feature-tag z-10">
-                ⚡ TRAILER LAUNCH
+                ⚡ FDA CRACKDOWN
               </span>
             </div>
             <div className="feature-body">
               <h2 className="disp text-white group-hover:text-[var(--lime)] transition-colors">
-                Vicky Kaushal says Ranbir warned him about SLB&apos;s script changes on Love &amp; War
+                Gauri Khan&apos;s restaurant Torii gets its licence suspended by Maharashtra FDA
               </h2>
               <p>
-                Vicky Kaushal says Ranbir warned him about Bhansali&apos;s script changes. Here&apos;s what he said at the Love &amp; War trailer launch, plus plot and release date.
+                FDA suspended Gauri Khan&apos;s restaurant Torii in Khar on December 9. See what inspectors found, what the co-founder said earlier and what happens next.
               </p>
               <div className="meta-row mt-3">
-                <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; MOVIES</span>
+                <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; NEWS</span>
                 <span className="dot-sep">◆</span>
-                <span>5 MIN READ</span>
+                <span>4 MIN READ</span>
                 <span className="dot-sep">◆</span>
                 <span className="text-[var(--lime)] font-bold">JUST IN</span>
               </div>
@@ -945,7 +955,34 @@ export default function BollywoodView() {
 
           {/* Right Stack: The last 2-3 blogs uploaded before the latest one */}
           <div className="stack">
-            {/* Card 1: Orry KWK 9 Fallout */}
+            {/* Card 1: Love & War Trailer Launch */}
+            <Link
+              href="/vicky-kaushal-love-and-war-ranbir-warning-bhansali"
+              className="card m1 group block"
+            >
+              <div className="card-media relative overflow-hidden">
+                <Image
+                  src="/images/vicky-kaushal-love-and-war-ranbir-warning-bhansali.jpg"
+                  alt="Vicky Kaushal on Love & War: What Ranbir Kapoor Warned Him About Sanjay Leela Bhansali"
+                  fill
+                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                  sizes="(max-width: 980px) 100vw, 35vw"
+                />
+                <span className="badge lime z-10 relative">⚡ TRAILER LAUNCH</span>
+              </div>
+              <div className="card-body">
+                <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
+                  Vicky Kaushal says Ranbir warned him about SLB&apos;s script changes on Love &amp; War
+                </h3>
+                <div className="meta-row mt-2">
+                  <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; MOVIES</span>
+                  <span className="dot-sep">◆</span>
+                  <span>5 MIN READ</span>
+                </div>
+              </div>
+            </Link>
+
+            {/* Card 2: Orry KWK 9 Fallout */}
             <Link
               href="/orry-reacts-sara-ali-khan-koffee-with-karan-9"
               className="card m1 group block"
@@ -972,7 +1009,7 @@ export default function BollywoodView() {
               </div>
             </Link>
 
-            {/* Card 2: Stree 3 Update */}
+            {/* Card 3: Stree 3 Update */}
             <Link
               href="/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters"
               className="card m1 group block"
@@ -993,33 +1030,6 @@ export default function BollywoodView() {
                 </h3>
                 <div className="meta-row mt-2">
                   <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; MOVIES</span>
-                  <span className="dot-sep">◆</span>
-                  <span>4 MIN READ</span>
-                </div>
-              </div>
-            </Link>
-
-            {/* Card 3: Shraddha Kapoor Eetha Theatre Visit */}
-            <Link
-              href="/shraddha-kapoor-teary-eetha-theatre-visit-fans"
-              className="card m1 group block"
-            >
-              <div className="card-media relative overflow-hidden">
-                <Image
-                  src="/images/shraddha-kapoor-teary-eetha-theatre-visit-fans.jpg"
-                  alt="Shraddha Kapoor Gets Teary-Eyed at Eetha Screening, Thanks Fans for Their Love"
-                  fill
-                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
-                  sizes="(max-width: 980px) 100vw, 35vw"
-                />
-                <span className="badge lime z-10 relative">⚡ THEATRE REACTION</span>
-              </div>
-              <div className="card-body">
-                <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
-                  Shraddha Kapoor Gets Teary-Eyed at Eetha Screening, Thanks Fans for Their Love
-                </h3>
-                <div className="meta-row mt-2">
-                  <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; BOX OFFICE</span>
                   <span className="dot-sep">◆</span>
                   <span>4 MIN READ</span>
                 </div>

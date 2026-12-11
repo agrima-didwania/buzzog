@@ -18,6 +18,20 @@ export interface EditorialArticle {
 
 export const editorialArticles: EditorialArticle[] = [
   {
+    id: "gauri-khan-torii-licence-suspended-fda",
+    anchorId: "gauri-khan-torii-fda-story",
+    href: "/gauri-khan-torii-licence-suspended-fda",
+    title: "Gauri Khan's restaurant Torii gets its licence suspended by Maharashtra FDA",
+    excerpt: "FDA suspended Gauri Khan's restaurant Torii in Khar on December 9. See what inspectors found, what the co-founder said earlier and what happens next.",
+    category: "Bollywood",
+    secondaryCategory: "News",
+    displayCategory: "BOLLYWOOD & NEWS",
+    badge: "FDA Crackdown",
+    badgeType: "lime",
+    readTime: "4 MIN READ",
+    image: "/images/gauri-khan-torii-licence-suspended-fda.jpg",
+  },
+  {
     id: "vicky-kaushal-love-and-war-ranbir-warning-bhansali",
     anchorId: "vicky-kaushal-love-war-story",
     href: "/vicky-kaushal-love-and-war-ranbir-warning-bhansali",
