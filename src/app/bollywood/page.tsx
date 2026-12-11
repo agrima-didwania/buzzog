@@ -6,6 +6,10 @@ export const metadata: Metadata = {
   description:
     "Bollywood coverage from Buzz Originals — raw, unfiltered, built for the group chat. Red carpets, rumours, airport looks and exclusives.",
   keywords: [
+    "Love and War trailer views",
+    "Love and War trailer reaction",
+    "Love and War YouTube views",
+    "most viewed Bollywood trailers on YouTube",
     "Gauri Khan Torii licence suspended",
     "Torii restaurant FDA action",
     "Gauri Khan restaurant Mumbai",
@@ -670,27 +674,27 @@ export const metadata: Metadata = {
     canonical: "/bollywood",
   },
   openGraph: {
-    title: "Gauri Khan's Torii Licence Suspended by FDA: What Happened | Buzz Originals",
+    title: "Love and War Trailer Views: 48 Million in 24 Hours | Buzz Originals",
     description:
-      "FDA suspended Gauri Khan's restaurant Torii in Khar on December 9. See what inspectors found, what the co-founder said earlier and what happens next.",
+      "Love and War trailer got 48.16 million YouTube views in 24 hours and ranks 8th among Bollywood trailers. Check reactions and release date.",
     url: "https://www.buzzoriginals.com/bollywood",
     siteName: "Buzz Originals",
     images: [
       {
-        url: "/images/gauri-khan-torii-licence-suspended-fda.jpg",
+        url: "/images/love-and-war-trailer-views-24-hours.jpg",
         width: 1024,
         height: 576,
-        alt: "Gauri Khan's Torii Restaurant in Khar Gets Food Licence Suspended by Maharashtra FDA",
+        alt: "Love and War Trailer Views: 48 Million in 24 Hours — Ranbir Kapoor, Alia Bhatt and Vicky Kaushal",
       },
     ],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Gauri Khan's Torii Licence Suspended by FDA: What Happened",
+    title: "Love and War Trailer Views: 48 Million in 24 Hours",
     description:
-      "FDA suspended Gauri Khan's restaurant Torii in Khar on December 9. See what inspectors found, what the co-founder said earlier and what happens next.",
-    images: ["/images/gauri-khan-torii-licence-suspended-fda.jpg"],
+      "Love and War trailer got 48.16 million YouTube views in 24 hours and ranks 8th among Bollywood trailers. Check reactions and release date.",
+    images: ["/images/love-and-war-trailer-views-24-hours.jpg"],
   },
 };
 
@@ -717,32 +721,32 @@ export default function BollywoodPage() {
         {
           "@type": "ListItem",
           position: 1,
+          name: "Love and War trailer gets 48 million views in 24 hours, but fans are split",
+          url: "https://www.buzzoriginals.com/love-and-war-trailer-views-24-hours",
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
           name: "Gauri Khan's restaurant Torii gets its licence suspended by Maharashtra FDA",
           url: "https://www.buzzoriginals.com/gauri-khan-torii-licence-suspended-fda",
         },
         {
           "@type": "ListItem",
-          position: 2,
+          position: 3,
           name: "Vicky Kaushal says Ranbir warned him about SLB's script changes on Love & War",
           url: "https://www.buzzoriginals.com/vicky-kaushal-love-and-war-ranbir-warning-bhansali",
         },
         {
           "@type": "ListItem",
-          position: 3,
+          position: 4,
           name: "Orry Says “Game Has Only Just Begun” After Sara and Ibrahim Ali Khan Speak on Koffee With Karan 9",
           url: "https://www.buzzoriginals.com/orry-reacts-sara-ali-khan-koffee-with-karan-9",
         },
         {
           "@type": "ListItem",
-          position: 4,
+          position: 5,
           name: "Stree 3 Will Be the Biggest Film in the Franchise, Promises Dinesh Vijan",
           url: "https://www.buzzoriginals.com/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters",
-        },
-        {
-          "@type": "ListItem",
-          position: 5,
-          name: "Shraddha Kapoor Gets Teary-Eyed at Eetha Screening, Thanks Fans for Their Love",
-          url: "https://www.buzzoriginals.com/shraddha-kapoor-teary-eetha-theatre-visit-fans",
         },
         {
           "@type": "ListItem",

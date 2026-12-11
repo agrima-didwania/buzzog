@@ -20,6 +20,16 @@ interface MovieArticle {
 
 const movieArticles: MovieArticle[] = [
   {
+    id: "love-and-war-trailer-views-24-hours",
+    category: "Bollywood & Movies",
+    title: "Love and War trailer gets 48 million views in 24 hours, but fans are split",
+    badge: "⚡ 48.16M in 24H",
+    badgeType: "lime",
+    image: "/images/love-and-war-trailer-views-24-hours.jpg",
+    href: "/love-and-war-trailer-views-24-hours",
+    readOrTime: "5 MIN READ",
+  },
+  {
     id: "vicky-kaushal-love-and-war-ranbir-warning-bhansali",
     category: "Bollywood & Movies",
     title: "Vicky Kaushal says Ranbir warned him about SLB's script changes on Love & War",
@@ -296,16 +306,16 @@ export default function MoviesView() {
 
         {/* Lead Section: Latest Movie Published Article (Cover Story) + The Last 2 Blogs Uploaded Before It */}
         <section className="lead">
-          {/* Featured Card: Vicky Kaushal Love & War */}
+          {/* Featured Card: Love and War Trailer Views */}
           <Link
-            href="/vicky-kaushal-love-and-war-ranbir-warning-bhansali"
+            href="/love-and-war-trailer-views-24-hours"
             className="feature-card group block"
-            aria-label="Read full article: Vicky Kaushal says Ranbir warned him about SLB's script changes on Love & War"
+            aria-label="Read full article: Love and War trailer gets 48 million views in 24 hours, but fans are split"
           >
             <div className="feature-media relative overflow-hidden">
               <Image
-                src="/images/vicky-kaushal-love-and-war-ranbir-warning-bhansali.jpg"
-                alt="Vicky Kaushal on Love & War: What Ranbir Kapoor Warned Him About Sanjay Leela Bhansali"
+                src="/images/love-and-war-trailer-views-24-hours.jpg"
+                alt="Love and War Trailer Views: 48 Million in 24 Hours — Ranbir Kapoor, Alia Bhatt and Vicky Kaushal"
                 fill
                 priority
                 className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
@@ -313,15 +323,15 @@ export default function MoviesView() {
               />
               <div className="noise" />
               <span className="badge lime feature-tag z-10">
-                ⚡ Trailer Launch
+                ⚡ 48.16M in 24H
               </span>
             </div>
             <div className="feature-body">
               <h2 className="disp text-white group-hover:text-[var(--lime)] transition-colors">
-                Vicky Kaushal says Ranbir warned him about SLB&apos;s script changes on Love &amp; War
+                Love and War trailer gets 48 million views in 24 hours, but fans are split
               </h2>
               <p>
-                Vicky Kaushal says Ranbir warned him about Bhansali&apos;s script changes. Here&apos;s what he said at the Love &amp; War trailer launch, plus plot and release date.
+                Love and War trailer got 48.16 million YouTube views in 24 hours and ranks 8th among Bollywood trailers. Check reactions and release date.
               </p>
               <div className="meta-row mt-3">
                 <span className="text-[var(--lime)] font-bold">BOLLYWOOD &amp; MOVIES</span>
@@ -335,7 +345,34 @@ export default function MoviesView() {
 
           {/* Right Stack: The last movie blogs uploaded before this one */}
           <div className="stack">
-            {/* Card 1: Stree 3 Update */}
+            {/* Card 1: Vicky Kaushal Love & War */}
+            <Link
+              href="/vicky-kaushal-love-and-war-ranbir-warning-bhansali"
+              className="card m1 group block"
+            >
+              <div className="card-media relative overflow-hidden">
+                <Image
+                  src="/images/vicky-kaushal-love-and-war-ranbir-warning-bhansali.jpg"
+                  alt="Vicky Kaushal on Love & War: What Ranbir Kapoor Warned Him About Sanjay Leela Bhansali"
+                  fill
+                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                  sizes="(max-width: 980px) 100vw, 35vw"
+                />
+                <span className="badge lime z-10 relative">⚡ Trailer Launch</span>
+              </div>
+              <div className="card-body">
+                <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
+                  Vicky Kaushal says Ranbir warned him about SLB&apos;s script changes on Love &amp; War
+                </h3>
+                <div className="meta-row mt-2">
+                  <span className="text-[var(--lime)] font-bold">BOLLYWOOD &amp; MOVIES</span>
+                  <span className="dot-sep">◆</span>
+                  <span>5 MIN READ</span>
+                </div>
+              </div>
+            </Link>
+
+            {/* Card 2: Stree 3 Update */}
             <Link
               href="/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters"
               className="card m1 group block"
@@ -362,7 +399,7 @@ export default function MoviesView() {
               </div>
             </Link>
 
-            {/* Card 2: Maatrubhumi Review */}
+            {/* Card 3: Maatrubhumi Review */}
             <Link
               href="/maatrubhumi-review-cast-plot-release-details"
               className="card m1 group block"
@@ -389,7 +426,7 @@ export default function MoviesView() {
               </div>
             </Link>
 
-            {/* Card 3: Eetha Movie Review */}
+            {/* Card 4: Eetha Movie Review */}
             <Link
               href="/eetha-movie-review-shraddha-kapoor"
               className="card m1 group block"
@@ -412,33 +449,6 @@ export default function MoviesView() {
                   <span className="text-[var(--lime)] font-bold">BOLLYWOOD &amp; MOVIE REVIEW</span>
                   <span className="dot-sep">◆</span>
                   <span>4 MIN READ</span>
-                </div>
-              </div>
-            </Link>
-
-            {/* Card 4: K3G 25th Anniversary Re-Release */}
-            <Link
-              href="/kabhi-khushi-kabhie-gham-re-release-date"
-              className="card m1 group block"
-            >
-              <div className="card-media relative overflow-hidden">
-                <Image
-                  src="/images/kabhi-khushi-kabhie-gham-re-release-date.jpg"
-                  alt="K3G Re-Release on December 11 — Kabhi Khushi Kabhie Gham 25th Anniversary"
-                  fill
-                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
-                  sizes="(max-width: 980px) 100vw, 35vw"
-                />
-                <span className="badge lime z-10 relative">⚡ Re-Release: Dec 11</span>
-              </div>
-              <div className="card-body">
-                <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
-                  Kabhi Khushi Kabhie Gham Returns to Theatres on December 11 for Its 25th Anniversary
-                </h3>
-                <div className="meta-row mt-2">
-                  <span className="text-[var(--lime)] font-bold">BOLLYWOOD &amp; MOVIES</span>
-                  <span className="dot-sep">◆</span>
-                  <span>3 MIN READ</span>
                 </div>
               </div>
             </Link>

@@ -18,6 +18,20 @@ export interface EditorialArticle {
 
 export const editorialArticles: EditorialArticle[] = [
   {
+    id: "love-and-war-trailer-views-24-hours",
+    anchorId: "love-and-war-trailer-views-story",
+    href: "/love-and-war-trailer-views-24-hours",
+    title: "Love and War trailer gets 48 million views in 24 hours, but fans are split",
+    excerpt: "Love and War trailer got 48.16 million YouTube views in 24 hours and ranks 8th among Bollywood trailers. Check reactions and release date.",
+    category: "Bollywood",
+    secondaryCategory: "Latest",
+    displayCategory: "BOLLYWOOD & MOVIES",
+    badge: "48.16M in 24H",
+    badgeType: "lime",
+    readTime: "5 MIN READ",
+    image: "/images/love-and-war-trailer-views-24-hours.jpg",
+  },
+  {
     id: "gauri-khan-torii-licence-suspended-fda",
     anchorId: "gauri-khan-torii-fda-story",
     href: "/gauri-khan-torii-licence-suspended-fda",

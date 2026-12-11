@@ -6,6 +6,10 @@ export const metadata: Metadata = {
   description:
     "Movies coverage from Buzz Originals — raw, unfiltered, built for the group chat. Box office numbers, trailer breakdowns, clashes and spoiler-free verdicts.",
   keywords: [
+    "Love and War trailer views",
+    "Love and War trailer reaction",
+    "Love and War YouTube views",
+    "most viewed Bollywood trailers on YouTube",
     "Vicky Kaushal Love & War",
     "Love & War trailer",
     "Love & War release date",
@@ -141,29 +145,27 @@ export const metadata: Metadata = {
     canonical: "/movies",
   },
   openGraph: {
-    title: "Vicky Kaushal on Love & War: What Ranbir Warned Him | Buzz Originals",
+    title: "Love and War Trailer Views: 48 Million in 24 Hours | Buzz Originals",
     description:
-      "Vicky Kaushal says Ranbir warned him about Bhansali's script changes. Here's what he said at the Love & War trailer launch, plus plot and release date.",
+      "Love and War trailer got 48.16 million YouTube views in 24 hours and ranks 8th among Bollywood trailers. Check reactions and release date.",
     url: "https://www.buzzoriginals.com/movies",
     siteName: "Buzz Originals",
     images: [
       {
-        url: "/images/vicky-kaushal-love-and-war-ranbir-warning-bhansali.jpg",
+        url: "/images/love-and-war-trailer-views-24-hours.jpg",
         width: 1024,
         height: 576,
-        alt: "Vicky Kaushal on Love & War: What Ranbir Kapoor Warned Him About Sanjay Leela Bhansali",
+        alt: "Love and War Trailer Views: 48 Million in 24 Hours — Ranbir Kapoor, Alia Bhatt and Vicky Kaushal",
       },
     ],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Vicky Kaushal on Love & War: What Ranbir Warned Him",
+    title: "Love and War Trailer Views: 48 Million in 24 Hours",
     description:
-      "Vicky Kaushal says Ranbir warned him about Bhansali's script changes. Here's what he said at the Love & War trailer launch, plus plot and release date.",
-    images: [
-      "/images/vicky-kaushal-love-and-war-ranbir-warning-bhansali.jpg",
-    ],
+      "Love and War trailer got 48.16 million YouTube views in 24 hours and ranks 8th among Bollywood trailers. Check reactions and release date.",
+    images: ["/images/love-and-war-trailer-views-24-hours.jpg"],
   },
 };
 
@@ -190,32 +192,32 @@ export default function MoviesPage() {
         {
           "@type": "ListItem",
           position: 1,
+          name: "Love and War trailer gets 48 million views in 24 hours, but fans are split",
+          url: "https://www.buzzoriginals.com/love-and-war-trailer-views-24-hours",
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
           name: "Vicky Kaushal says Ranbir warned him about SLB's script changes on Love & War",
           url: "https://www.buzzoriginals.com/vicky-kaushal-love-and-war-ranbir-warning-bhansali",
         },
         {
           "@type": "ListItem",
-          position: 2,
+          position: 3,
           name: "Stree 3 Will Be the Biggest Film in the Franchise, Promises Dinesh Vijan",
           url: "https://www.buzzoriginals.com/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters",
         },
         {
           "@type": "ListItem",
-          position: 3,
+          position: 4,
           name: "Maatrubhumi Review: Cast, Plot, Budget, Release Details and Early Reactions",
           url: "https://www.buzzoriginals.com/maatrubhumi-review-cast-plot-release-details",
         },
         {
           "@type": "ListItem",
-          position: 4,
+          position: 5,
           name: "Eetha Movie Review: Shraddha Kapoor Impresses, But Critics Say the Film Is Too Loud",
           url: "https://www.buzzoriginals.com/eetha-movie-review-shraddha-kapoor",
-        },
-        {
-          "@type": "ListItem",
-          position: 5,
-          name: "Kabhi Khushi Kabhie Gham Returns to Theatres on December 11 for Its 25th Anniversary",
-          url: "https://www.buzzoriginals.com/kabhi-khushi-kabhie-gham-re-release-date",
         },
         {
           "@type": "ListItem",

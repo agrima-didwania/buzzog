@@ -216,15 +216,15 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
         <section className="hero" id="featured">
           {/* 1. Main Featured Story (Commanding Top Story Presentation) */}
           <Link
-            href="/gauri-khan-torii-licence-suspended-fda"
+            href="/love-and-war-trailer-views-24-hours"
             className="feature-card flex flex-col transition-all hover:border-[var(--lime)] focus-visible:ring-2 focus-visible:ring-[var(--lime)] group"
             style={{ textDecoration: "none", color: "inherit" }}
-            aria-label="Read full article: Gauri Khan's restaurant Torii gets its licence suspended by Maharashtra FDA"
+            aria-label="Read full article: Love and War trailer gets 48 million views in 24 hours, but fans are split"
           >
             <div className="feature-media" style={{ overflow: "hidden", position: "relative" }}>
               <Image
-                src="/images/gauri-khan-torii-licence-suspended-fda.jpg"
-                alt="Gauri Khan's Torii Restaurant in Khar Gets Food Licence Suspended by Maharashtra FDA"
+                src="/images/love-and-war-trailer-views-24-hours.jpg"
+                alt="Love and War Trailer Views: 48 Million in 24 Hours — Ranbir Kapoor, Alia Bhatt and Vicky Kaushal"
                 fill
                 priority
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 60vw, 750px"
@@ -233,45 +233,45 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               />
               <div className="noise" style={{ pointerEvents: "none" }}></div>
               <div className="feature-tag flex items-center gap-2">
-                <span className="badge lime">⚡ BOLLYWOOD &amp; NEWS</span>
-                <span className="badge pink">FDA Crackdown</span>
-                <span className="badge">Gauri Khan · Torii</span>
+                <span className="badge lime">⚡ BOLLYWOOD &amp; MOVIES</span>
+                <span className="badge pink">48.16M in 24H</span>
+                <span className="badge">Love &amp; War · Jan 21, 2027</span>
               </div>
             </div>
             <div className="feature-body">
               <div className="flex items-center gap-2 mb-2 font-mono text-xs text-[var(--lime)] font-bold tracking-wider uppercase">
-                <span>★ TOP STORY · BOLLYWOOD &amp; NEWS</span>
+                <span>★ TOP STORY · BOLLYWOOD &amp; MOVIES</span>
               </div>
               <h1 className="disp" style={{ color: "#fff" }}>
-                Gauri Khan&apos;s restaurant Torii gets its licence suspended by Maharashtra FDA
+                Love and War trailer gets 48 million views in 24 hours, but fans are split
               </h1>
               <p>
-                FDA suspended Gauri Khan&apos;s restaurant Torii in Khar on December 9. See what inspectors found, what the co-founder said earlier and what happens next.
+                Love and War trailer got 48.16 million YouTube views in 24 hours and ranks 8th among Bollywood trailers. Check reactions and release date.
               </p>
 
               {/* Editorial Highlights Box */}
               <div className="feature-highlights">
                 <div className="feature-highlights-header">
                   <span className="w-2 h-2 rounded-full bg-[var(--lime)] animate-pulse inline-block"></span>
-                  <span>Inside Maharashtra FDA Action — Khar Inspection Findings &amp; Co-Founder Comment</span>
+                  <span>24-Hour Trailer Report — #8 All-Time Bollywood Chart, Cast Quotes &amp; VFX Debate</span>
                 </div>
                 <ul className="feature-highlights-list">
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">Suspended With Immediate Effect:</strong> Torii was among 25 Mumbai food outlets hit with suspensions on December 9 during Tukaram Mundhe&apos;s 54-site sweep.
+                      <strong className="text-white font-medium">8th Most-Viewed in a Day:</strong> Clocked 48.16M YouTube views per Koimoi, just ahead of Sikandar (48M) and behind Tu Jhoothi Main Makkaar (50.9M).
                     </span>
                   </li>
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">What Inspectors Reported:</strong> Ants and pests, raw/cooked and veg/non-veg stored together, uncovered food, faulty fridge temps, and missing records.
+                      <strong className="text-white font-medium">Mixed Reactions Online:</strong> Viewers praised the 1971 retro look, score, and Ranbir–Vicky performances, while aerial VFX drew criticism.
                     </span>
                   </li>
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">What Happens Next:</strong> Torii cannot serve or sell food until an FDA re-inspection confirms every violation has been fixed.
+                      <strong className="text-white font-medium">Mumbai Launch Highlights:</strong> Bhansali compared his trio to Andaz&apos;s Raj Kapoor, Dilip Kumar, and Nargis; releases January 21, 2027.
                     </span>
                   </li>
                 </ul>
@@ -279,9 +279,9 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
 
               <div className="meta-row mt-auto pt-3 border-t border-white/[0.06] flex items-center justify-between">
                 <div className="flex items-center gap-3">
-                  <span>BOLLYWOOD &amp; NEWS</span>
+                  <span>BOLLYWOOD &amp; MOVIES</span>
                   <span className="dot-sep">◆</span>
-                  <span>4 MIN READ</span>
+                  <span>5 MIN READ</span>
                   <span className="dot-sep">◆</span>
                   <span style={{ color: "var(--lime)" }}>TOP STORY</span>
                 </div>
@@ -302,6 +302,18 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               <span className="trend-rank">01</span>
               <div className="trend-text">
                 <Link
+                  href="/love-and-war-trailer-views-24-hours"
+                  style={{ color: "inherit" }}
+                >
+                  <h3>Love and War trailer hits 48.16M views in 24 hours (#8 Bollywood): Sikandar comparison &amp; split fan reactions</h3>
+                  <span>BOLLYWOOD &amp; MOVIES</span>
+                </Link>
+              </div>
+            </div>
+            <div className="trend-item">
+              <span className="trend-rank">02</span>
+              <div className="trend-text">
+                <Link
                   href="/gauri-khan-torii-licence-suspended-fda"
                   style={{ color: "inherit" }}
                 >
@@ -311,7 +323,7 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">02</span>
+              <span className="trend-rank">03</span>
               <div className="trend-text">
                 <Link
                   href="/vicky-kaushal-love-and-war-ranbir-warning-bhansali"
@@ -323,7 +335,7 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">03</span>
+              <span className="trend-rank">04</span>
               <div className="trend-text">
                 <Link
                   href="/orry-reacts-sara-ali-khan-koffee-with-karan-9"
@@ -335,7 +347,7 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">04</span>
+              <span className="trend-rank">05</span>
               <div className="trend-text">
                 <Link
                   href="/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters"
@@ -347,7 +359,7 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">05</span>
+              <span className="trend-rank">06</span>
               <div className="trend-text">
                 <Link
                   href="/top-5-indian-web-series-2026-ranked"
@@ -359,7 +371,7 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">06</span>
+              <span className="trend-rank">07</span>
               <div className="trend-text">
                 <Link
                   href="/shraddha-kapoor-teary-eetha-theatre-visit-fans"
@@ -371,7 +383,7 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">07</span>
+              <span className="trend-rank">08</span>
               <div className="trend-text">
                 <Link
                   href="/3-idiots-2-not-shelved-source-denies-reports"
@@ -383,7 +395,7 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">08</span>
+              <span className="trend-rank">09</span>
               <div className="trend-text">
                 <Link
                   href="/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo"
@@ -395,25 +407,13 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">09</span>
+              <span className="trend-rank">10</span>
               <div className="trend-text">
                 <Link
                   href="/maatrubhumi-review-cast-plot-release-details"
                   style={{ color: "inherit" }}
                 >
                   <h3>Maatrubhumi Review: Salman Khan &amp; Chitrangda Singh&apos;s Rs 125 Cr Galwan war drama, early reactions &amp; Eetha clash</h3>
-                  <span>BOLLYWOOD &amp; MOVIES</span>
-                </Link>
-              </div>
-            </div>
-            <div className="trend-item">
-              <span className="trend-rank">10</span>
-              <div className="trend-text">
-                <Link
-                  href="/eetha-movie-review-shraddha-kapoor"
-                  style={{ color: "inherit" }}
-                >
-                  <h3>Eetha Review: Shraddha Kapoor&apos;s Lavani drama divides critics (up to 4.5★), family legal row &amp; Maatrubhumi clash</h3>
                   <span>BOLLYWOOD &amp; MOVIES</span>
                 </Link>
               </div>

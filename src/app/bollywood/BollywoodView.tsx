@@ -20,6 +20,16 @@ interface BollywoodArticle {
 
 const bollywoodArticles: BollywoodArticle[] = [
   {
+    id: "love-and-war-trailer-views-24-hours",
+    category: "Bollywood & Movies",
+    title: "Love and War trailer gets 48 million views in 24 hours, but fans are split",
+    badge: "⚡ 48.16M in 24H",
+    badgeType: "lime",
+    image: "/images/love-and-war-trailer-views-24-hours.jpg",
+    href: "/love-and-war-trailer-views-24-hours",
+    readOrTime: "5 MIN READ",
+  },
+  {
     id: "gauri-khan-torii-licence-suspended-fda",
     category: "Bollywood & News",
     title: "Gauri Khan's restaurant Torii gets its licence suspended by Maharashtra FDA",
@@ -916,16 +926,16 @@ export default function BollywoodView() {
 
         {/* Lead Section: Latest Bollywood Published Article (Cover Story) + The Last 2-3 Blogs Uploaded Before It */}
         <section className="lead">
-          {/* Cover Story: Latest Published Bollywood Story (Gauri Khan Torii FDA Action) */}
+          {/* Cover Story: Latest Published Bollywood Story (Love & War Trailer Views) */}
           <Link
-            href="/gauri-khan-torii-licence-suspended-fda"
+            href="/love-and-war-trailer-views-24-hours"
             className="feature-card group block"
-            aria-label="Read full cover story: Gauri Khan's restaurant Torii gets its licence suspended by Maharashtra FDA"
+            aria-label="Read full cover story: Love and War trailer gets 48 million views in 24 hours, but fans are split"
           >
             <div className="feature-media relative overflow-hidden">
               <Image
-                src="/images/gauri-khan-torii-licence-suspended-fda.jpg"
-                alt="Gauri Khan's Torii Restaurant in Khar Gets Food Licence Suspended by Maharashtra FDA"
+                src="/images/love-and-war-trailer-views-24-hours.jpg"
+                alt="Love and War Trailer Views: 48 Million in 24 Hours — Ranbir Kapoor, Alia Bhatt and Vicky Kaushal"
                 fill
                 priority
                 className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
@@ -933,20 +943,20 @@ export default function BollywoodView() {
               />
               <div className="noise" />
               <span className="badge lime feature-tag z-10">
-                ⚡ FDA CRACKDOWN
+                ⚡ 48.16M IN 24H
               </span>
             </div>
             <div className="feature-body">
               <h2 className="disp text-white group-hover:text-[var(--lime)] transition-colors">
-                Gauri Khan&apos;s restaurant Torii gets its licence suspended by Maharashtra FDA
+                Love and War trailer gets 48 million views in 24 hours, but fans are split
               </h2>
               <p>
-                FDA suspended Gauri Khan&apos;s restaurant Torii in Khar on December 9. See what inspectors found, what the co-founder said earlier and what happens next.
+                Love and War trailer got 48.16 million YouTube views in 24 hours and ranks 8th among Bollywood trailers. Check reactions and release date.
               </p>
               <div className="meta-row mt-3">
-                <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; NEWS</span>
+                <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; MOVIES</span>
                 <span className="dot-sep">◆</span>
-                <span>4 MIN READ</span>
+                <span>5 MIN READ</span>
                 <span className="dot-sep">◆</span>
                 <span className="text-[var(--lime)] font-bold">JUST IN</span>
               </div>
@@ -955,7 +965,34 @@ export default function BollywoodView() {
 
           {/* Right Stack: The last 2-3 blogs uploaded before the latest one */}
           <div className="stack">
-            {/* Card 1: Love & War Trailer Launch */}
+            {/* Card 1: Gauri Khan Torii FDA Action */}
+            <Link
+              href="/gauri-khan-torii-licence-suspended-fda"
+              className="card m1 group block"
+            >
+              <div className="card-media relative overflow-hidden">
+                <Image
+                  src="/images/gauri-khan-torii-licence-suspended-fda.jpg"
+                  alt="Gauri Khan's Torii Restaurant in Khar Gets Food Licence Suspended by Maharashtra FDA"
+                  fill
+                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                  sizes="(max-width: 980px) 100vw, 35vw"
+                />
+                <span className="badge lime z-10 relative">⚡ FDA CRACKDOWN</span>
+              </div>
+              <div className="card-body">
+                <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
+                  Gauri Khan&apos;s restaurant Torii gets its licence suspended by Maharashtra FDA
+                </h3>
+                <div className="meta-row mt-2">
+                  <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; NEWS</span>
+                  <span className="dot-sep">◆</span>
+                  <span>4 MIN READ</span>
+                </div>
+              </div>
+            </Link>
+
+            {/* Card 2: Love & War Trailer Launch */}
             <Link
               href="/vicky-kaushal-love-and-war-ranbir-warning-bhansali"
               className="card m1 group block"
@@ -982,7 +1019,7 @@ export default function BollywoodView() {
               </div>
             </Link>
 
-            {/* Card 2: Orry KWK 9 Fallout */}
+            {/* Card 3: Orry KWK 9 Fallout */}
             <Link
               href="/orry-reacts-sara-ali-khan-koffee-with-karan-9"
               className="card m1 group block"
@@ -1005,33 +1042,6 @@ export default function BollywoodView() {
                   <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; GOSSIP</span>
                   <span className="dot-sep">◆</span>
                   <span>5 MIN READ</span>
-                </div>
-              </div>
-            </Link>
-
-            {/* Card 3: Stree 3 Update */}
-            <Link
-              href="/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters"
-              className="card m1 group block"
-            >
-              <div className="card-media relative overflow-hidden">
-                <Image
-                  src="/images/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters.jpg"
-                  alt="Stree 3 Will Be the Biggest Film Yet, Says Dinesh Vijan"
-                  fill
-                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
-                  sizes="(max-width: 980px) 100vw, 35vw"
-                />
-                <span className="badge lime z-10 relative">⚡ MHCU CROSSOVER</span>
-              </div>
-              <div className="card-body">
-                <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
-                  Stree 3 Will Be the Biggest Film in the Franchise, Promises Dinesh Vijan
-                </h3>
-                <div className="meta-row mt-2">
-                  <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; MOVIES</span>
-                  <span className="dot-sep">◆</span>
-                  <span>4 MIN READ</span>
                 </div>
               </div>
             </Link>
