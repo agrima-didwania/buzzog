@@ -6,6 +6,12 @@ export const metadata: Metadata = {
   description:
     "Bollywood coverage from Buzz Originals — raw, unfiltered, built for the group chat. Red carpets, rumours, airport looks and exclusives.",
   keywords: [
+    "Orry Sara Ali Khan",
+    "Orry Sara Ali Khan fight",
+    "Sara Ali Khan Orry fallout",
+    "Koffee With Karan 9",
+    "Ibrahim Ali Khan Orry",
+    "Orry game has only just begun",
     "Stree 3",
     "Stree 3 release date",
     "Dinesh Vijan",
@@ -652,29 +658,27 @@ export const metadata: Metadata = {
     canonical: "/bollywood",
   },
   openGraph: {
-    title: "Stree 3 Will Be the Biggest Film Yet, Says Dinesh Vijan | Buzz Originals",
+    title: "Orry Reacts to Sara Ali Khan on Koffee With Karan 9 | Buzz Originals",
     description:
-      "Dinesh Vijan says Stree 3 will be the franchise's biggest film, with Maddock universe characters uniting. Script is ready. Here's what we know so far.",
+      "Sara Ali Khan said she regrets introducing Orry to her family on Koffee With Karan 9. Orry replied, “Game has only just begun.” Here is the full story.",
     url: "https://www.buzzoriginals.com/bollywood",
     siteName: "Buzz Originals",
     images: [
       {
-        url: "/images/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters.jpg",
+        url: "/images/orry-reacts-sara-ali-khan-koffee-with-karan-9.jpg",
         width: 1024,
         height: 576,
-        alt: "Stree 3 Will Be the Biggest Film Yet, Says Dinesh Vijan",
+        alt: "Orry Reacts to Sara Ali Khan and Ibrahim Ali Khan on Koffee With Karan 9",
       },
     ],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Stree 3 Will Be the Biggest Film Yet, Says Dinesh Vijan",
+    title: "Orry Reacts to Sara Ali Khan on Koffee With Karan 9",
     description:
-      "Dinesh Vijan says Stree 3 will be the franchise's biggest film, with Maddock universe characters uniting. Script is ready. Here's what we know so far.",
-    images: [
-      "/images/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters.jpg",
-    ],
+      "Sara Ali Khan said she regrets introducing Orry to her family on Koffee With Karan 9. Orry replied, “Game has only just begun.” Here is the full story.",
+    images: ["/images/orry-reacts-sara-ali-khan-koffee-with-karan-9.jpg"],
   },
 };
 
@@ -701,32 +705,32 @@ export default function BollywoodPage() {
         {
           "@type": "ListItem",
           position: 1,
+          name: "Orry Says “Game Has Only Just Begun” After Sara and Ibrahim Ali Khan Speak on Koffee With Karan 9",
+          url: "https://www.buzzoriginals.com/orry-reacts-sara-ali-khan-koffee-with-karan-9",
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
           name: "Stree 3 Will Be the Biggest Film in the Franchise, Promises Dinesh Vijan",
           url: "https://www.buzzoriginals.com/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters",
         },
         {
           "@type": "ListItem",
-          position: 2,
+          position: 3,
           name: "Shraddha Kapoor Gets Teary-Eyed at Eetha Screening, Thanks Fans for Their Love",
           url: "https://www.buzzoriginals.com/shraddha-kapoor-teary-eetha-theatre-visit-fans",
         },
         {
           "@type": "ListItem",
-          position: 3,
+          position: 4,
           name: "Is 3 Idiots 2 Really Shelved? Here Is What We Know",
           url: "https://www.buzzoriginals.com/3-idiots-2-not-shelved-source-denies-reports",
         },
         {
           "@type": "ListItem",
-          position: 4,
+          position: 5,
           name: "Koffee With Karan 9: Ibrahim Ali Khan Shows His Hearing Aid, Sara Ali Khan Gets Candid on Dating",
           url: "https://www.buzzoriginals.com/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo",
-        },
-        {
-          "@type": "ListItem",
-          position: 5,
-          name: "Maatrubhumi Review: Cast, Plot, Budget, Release Details and Early Reactions",
-          url: "https://www.buzzoriginals.com/maatrubhumi-review-cast-plot-release-details",
         },
         {
           "@type": "ListItem",

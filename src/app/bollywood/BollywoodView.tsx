@@ -20,6 +20,16 @@ interface BollywoodArticle {
 
 const bollywoodArticles: BollywoodArticle[] = [
   {
+    id: "orry-reacts-sara-ali-khan-koffee-with-karan-9",
+    category: "Bollywood & Gossip",
+    title: "Orry Says “Game Has Only Just Begun” After Sara and Ibrahim Ali Khan Speak on Koffee With Karan 9",
+    badge: "⚡ KWK 9 Fallout",
+    badgeType: "lime",
+    image: "/images/orry-reacts-sara-ali-khan-koffee-with-karan-9.jpg",
+    href: "/orry-reacts-sara-ali-khan-koffee-with-karan-9",
+    readOrTime: "5 MIN READ",
+  },
+  {
     id: "stree-3-biggest-film-dinesh-vijan-maddock-universe-characters",
     category: "Bollywood & Movies",
     title: "Stree 3 Will Be the Biggest Film in the Franchise, Promises Dinesh Vijan",
@@ -886,16 +896,16 @@ export default function BollywoodView() {
 
         {/* Lead Section: Latest Bollywood Published Article (Cover Story) + The Last 2-3 Blogs Uploaded Before It */}
         <section className="lead">
-          {/* Cover Story: Latest Published Bollywood Story (Stree 3 Update) */}
+          {/* Cover Story: Latest Published Bollywood Story (Orry KWK 9 Fallout) */}
           <Link
-            href="/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters"
+            href="/orry-reacts-sara-ali-khan-koffee-with-karan-9"
             className="feature-card group block"
-            aria-label="Read full cover story: Stree 3 Will Be the Biggest Film in the Franchise, Promises Dinesh Vijan"
+            aria-label="Read full cover story: Orry Says “Game Has Only Just Begun” After Sara and Ibrahim Ali Khan Speak on Koffee With Karan 9"
           >
             <div className="feature-media relative overflow-hidden">
               <Image
-                src="/images/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters.jpg"
-                alt="Stree 3 Will Be the Biggest Film Yet, Says Dinesh Vijan — Rajkummar Rao, Shraddha Kapoor, Pankaj Tripathi, Aparshakti Khurana and Abhishek Banerjee"
+                src="/images/orry-reacts-sara-ali-khan-koffee-with-karan-9.jpg"
+                alt="Orry Reacts to Sara Ali Khan and Ibrahim Ali Khan on Koffee With Karan 9"
                 fill
                 priority
                 className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
@@ -903,20 +913,20 @@ export default function BollywoodView() {
               />
               <div className="noise" />
               <span className="badge lime feature-tag z-10">
-                ⚡ MHCU CROSSOVER
+                ⚡ KWK 9 FALLOUT
               </span>
             </div>
             <div className="feature-body">
               <h2 className="disp text-white group-hover:text-[var(--lime)] transition-colors">
-                Stree 3 Will Be the Biggest Film in the Franchise, Promises Dinesh Vijan
+                Orry Says &ldquo;Game Has Only Just Begun&rdquo; After Sara and Ibrahim Ali Khan Speak on Koffee With Karan 9
               </h2>
               <p>
-                Dinesh Vijan says Stree 3 will be the franchise&apos;s biggest film, with Maddock universe characters uniting. Script is ready. Here&apos;s what we know so far.
+                Sara Ali Khan said she regrets introducing Orry to her family on Koffee With Karan 9. Orry replied, &ldquo;Game has only just begun.&rdquo; Here is the full story.
               </p>
               <div className="meta-row mt-3">
-                <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; MOVIES</span>
+                <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; GOSSIP</span>
                 <span className="dot-sep">◆</span>
-                <span>4 MIN READ</span>
+                <span>5 MIN READ</span>
                 <span className="dot-sep">◆</span>
                 <span className="text-[var(--lime)] font-bold">JUST IN</span>
               </div>
@@ -925,7 +935,34 @@ export default function BollywoodView() {
 
           {/* Right Stack: The last 2-3 blogs uploaded before the latest one */}
           <div className="stack">
-            {/* Card 1: Shraddha Kapoor Eetha Theatre Visit */}
+            {/* Card 1: Stree 3 Update */}
+            <Link
+              href="/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters"
+              className="card m1 group block"
+            >
+              <div className="card-media relative overflow-hidden">
+                <Image
+                  src="/images/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters.jpg"
+                  alt="Stree 3 Will Be the Biggest Film Yet, Says Dinesh Vijan"
+                  fill
+                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                  sizes="(max-width: 980px) 100vw, 35vw"
+                />
+                <span className="badge lime z-10 relative">⚡ MHCU CROSSOVER</span>
+              </div>
+              <div className="card-body">
+                <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
+                  Stree 3 Will Be the Biggest Film in the Franchise, Promises Dinesh Vijan
+                </h3>
+                <div className="meta-row mt-2">
+                  <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; MOVIES</span>
+                  <span className="dot-sep">◆</span>
+                  <span>4 MIN READ</span>
+                </div>
+              </div>
+            </Link>
+
+            {/* Card 2: Shraddha Kapoor Eetha Theatre Visit */}
             <Link
               href="/shraddha-kapoor-teary-eetha-theatre-visit-fans"
               className="card m1 group block"
@@ -952,7 +989,7 @@ export default function BollywoodView() {
               </div>
             </Link>
 
-            {/* Card 2: 3 Idiots 2 Update */}
+            {/* Card 3: 3 Idiots 2 Update */}
             <Link
               href="/3-idiots-2-not-shelved-source-denies-reports"
               className="card m1 group block"
@@ -973,33 +1010,6 @@ export default function BollywoodView() {
                 </h3>
                 <div className="meta-row mt-2">
                   <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; SEQUELS</span>
-                  <span className="dot-sep">◆</span>
-                  <span>4 MIN READ</span>
-                </div>
-              </div>
-            </Link>
-
-            {/* Card 3: KWK 9 Sara & Ibrahim */}
-            <Link
-              href="/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo"
-              className="card m1 group block"
-            >
-              <div className="card-media relative overflow-hidden">
-                <Image
-                  src="/images/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo.jpg"
-                  alt="KWK 9: Ibrahim Ali Khan Shows Hearing Aid and Sara Ali Khan Gets Candid on Dating"
-                  fill
-                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
-                  sizes="(max-width: 980px) 100vw, 35vw"
-                />
-                <span className="badge lime z-10 relative">⚡ KWK 9 EPISODE 9</span>
-              </div>
-              <div className="card-body">
-                <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
-                  Koffee With Karan 9: Ibrahim Ali Khan Shows His Hearing Aid, Sara Ali Khan Gets Candid on Dating
-                </h3>
-                <div className="meta-row mt-2">
-                  <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; REALITY SHOWS</span>
                   <span className="dot-sep">◆</span>
                   <span>4 MIN READ</span>
                 </div>

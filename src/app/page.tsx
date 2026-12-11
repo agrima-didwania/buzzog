@@ -185,6 +185,20 @@ export default function Home() {
 
   const editorialArticles: EditorialArticle[] = [
     {
+      id: "orry-reacts-sara-ali-khan-koffee-with-karan-9",
+      anchorId: "orry-kwk9-reaction-story",
+      href: "/orry-reacts-sara-ali-khan-koffee-with-karan-9",
+      title: "Orry Says “Game Has Only Just Begun” After Sara and Ibrahim Ali Khan Speak on Koffee With Karan 9",
+      excerpt: "Sara Ali Khan said she regrets introducing Orry to her family on Koffee With Karan 9. Orry replied, “Game has only just begun.” Here is the full story.",
+      category: "Bollywood",
+      secondaryCategory: "Latest",
+      displayCategory: "BOLLYWOOD & GOSSIP",
+      badge: "KWK 9 Fallout",
+      badgeType: "lime",
+      readTime: "5 MIN READ",
+      image: "/images/orry-reacts-sara-ali-khan-koffee-with-karan-9.jpg",
+    },
+    {
       id: "stree-3-biggest-film-dinesh-vijan-maddock-universe-characters",
       anchorId: "stree-3-dinesh-vijan-story",
       href: "/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters",
@@ -1687,15 +1701,15 @@ export default function Home() {
         <section className="hero" id="featured">
           {/* 1. Main Featured Story (Commanding Top Story Presentation) */}
           <Link
-            href="/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters"
+            href="/orry-reacts-sara-ali-khan-koffee-with-karan-9"
             className="feature-card flex flex-col transition-all hover:border-[var(--lime)] focus-visible:ring-2 focus-visible:ring-[var(--lime)] group"
             style={{ textDecoration: "none", color: "inherit" }}
-            aria-label="Read full article: Stree 3 Will Be the Biggest Film in the Franchise, Promises Dinesh Vijan"
+            aria-label="Read full article: Orry Says “Game Has Only Just Begun” After Sara and Ibrahim Ali Khan Speak on Koffee With Karan 9"
           >
             <div className="feature-media" style={{ overflow: "hidden", position: "relative" }}>
               <Image
-                src="/images/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters.jpg"
-                alt="Stree 3 Will Be the Biggest Film Yet, Says Dinesh Vijan — Rajkummar Rao, Shraddha Kapoor, Pankaj Tripathi, Aparshakti Khurana and Abhishek Banerjee"
+                src="/images/orry-reacts-sara-ali-khan-koffee-with-karan-9.jpg"
+                alt="Orry Reacts to Sara Ali Khan and Ibrahim Ali Khan on Koffee With Karan 9"
                 fill
                 priority
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 60vw, 750px"
@@ -1704,45 +1718,45 @@ export default function Home() {
               />
               <div className="noise" style={{ pointerEvents: "none" }}></div>
               <div className="feature-tag flex items-center gap-2">
-                <span className="badge lime">⚡ BOLLYWOOD &amp; MOVIES</span>
-                <span className="badge pink">MHCU Crossover</span>
-                <span className="badge">Stree 3 · Dinesh Vijan</span>
+                <span className="badge lime">⚡ BOLLYWOOD &amp; GOSSIP</span>
+                <span className="badge pink">KWK 9 Fallout</span>
+                <span className="badge">Orry · Sara · Ibrahim</span>
               </div>
             </div>
             <div className="feature-body">
               <div className="flex items-center gap-2 mb-2 font-mono text-xs text-[var(--lime)] font-bold tracking-wider uppercase">
-                <span>★ TOP STORY · BOLLYWOOD &amp; MOVIES</span>
+                <span>★ TOP STORY · BOLLYWOOD &amp; GOSSIP</span>
               </div>
               <h1 className="disp" style={{ color: "#fff" }}>
-                Stree 3 Will Be the Biggest Film in the Franchise, Promises Dinesh Vijan
+                Orry Says &ldquo;Game Has Only Just Begun&rdquo; After Sara and Ibrahim Ali Khan Speak on Koffee With Karan 9
               </h1>
               <p>
-                Dinesh Vijan says Stree 3 will be the franchise&apos;s biggest film, with Maddock universe characters uniting. Script is ready. Here&apos;s what we know so far.
+                Sara Ali Khan said she regrets introducing Orry to her family on Koffee With Karan 9. Orry replied, &ldquo;Game has only just begun.&rdquo; Here is the full story.
               </p>
 
               {/* Editorial Highlights Box */}
               <div className="feature-highlights">
                 <div className="feature-highlights-header">
                   <span className="w-2 h-2 rounded-full bg-[var(--lime)] animate-pulse inline-block"></span>
-                  <span>Inside Stree 3 Update — Script Status, MHCU Crossover &amp; 2027–2028 Release Window</span>
+                  <span>Inside the KWK 9 Fallout — Sara&apos;s Apology, Ibrahim&apos;s One Word &amp; Orry&apos;s Reply</span>
                 </div>
                 <ul className="feature-highlights-list">
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">Script Ready &amp; Universe Reunion:</strong> At Agenda AajTak 2026, Vijan confirmed writing is complete and teased &ldquo;Iss bar Stree 3 mein sab milege.&rdquo;
+                      <strong className="text-white font-medium">Sara&apos;s Regret:</strong> Sara said she feels sorry for &ldquo;inflicting him on my family&rdquo; and wished him peace and distance from her.
                     </span>
                   </li>
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">Why the Wait:</strong> Makers want Amar Kaushik to finish his current film first so audiences miss the characters before the biggest instalment yet.
+                      <strong className="text-white font-medium">Ibrahim Calls Him &ldquo;Irrelevant&rdquo;:</strong> After initially saying &ldquo;no comment,&rdquo; Ibrahim picked one word for Orry in the rapid-fire round.
                     </span>
                   </li>
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">Release Window:</strong> August 13, 2027 no longer looks likely; recent reports differ between December 2027 and 2028.
+                      <strong className="text-white font-medium">Orry Responds on Instagram:</strong> Replying to a fan telling him to leave them alone, Orry wrote: &ldquo;Game has only just begun and they have opened the door to it (sic).&rdquo;
                     </span>
                   </li>
                 </ul>
@@ -1750,9 +1764,9 @@ export default function Home() {
 
               <div className="meta-row mt-auto pt-3 border-t border-white/[0.06] flex items-center justify-between">
                 <div className="flex items-center gap-3">
-                  <span>BOLLYWOOD &amp; MOVIES</span>
+                  <span>BOLLYWOOD &amp; GOSSIP</span>
                   <span className="dot-sep">◆</span>
-                  <span>4 MIN READ</span>
+                  <span>5 MIN READ</span>
                   <span className="dot-sep">◆</span>
                   <span style={{ color: "var(--lime)" }}>TOP STORY</span>
                 </div>
@@ -1773,6 +1787,18 @@ export default function Home() {
               <span className="trend-rank">01</span>
               <div className="trend-text">
                 <Link
+                  href="/orry-reacts-sara-ali-khan-koffee-with-karan-9"
+                  style={{ color: "inherit" }}
+                >
+                  <h3>Orry fires back after Sara &amp; Ibrahim Ali Khan speak on KWK 9: &ldquo;Game has only just begun&rdquo;</h3>
+                  <span>BOLLYWOOD &amp; GOSSIP</span>
+                </Link>
+              </div>
+            </div>
+            <div className="trend-item">
+              <span className="trend-rank">02</span>
+              <div className="trend-text">
+                <Link
                   href="/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters"
                   style={{ color: "inherit" }}
                 >
@@ -1782,7 +1808,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">02</span>
+              <span className="trend-rank">03</span>
               <div className="trend-text">
                 <Link
                   href="/top-5-indian-web-series-2026-ranked"
@@ -1794,7 +1820,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">03</span>
+              <span className="trend-rank">04</span>
               <div className="trend-text">
                 <Link
                   href="/shraddha-kapoor-teary-eetha-theatre-visit-fans"
@@ -1806,7 +1832,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">04</span>
+              <span className="trend-rank">05</span>
               <div className="trend-text">
                 <Link
                   href="/3-idiots-2-not-shelved-source-denies-reports"
@@ -1818,7 +1844,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">05</span>
+              <span className="trend-rank">06</span>
               <div className="trend-text">
                 <Link
                   href="/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo"
@@ -1830,7 +1856,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">06</span>
+              <span className="trend-rank">07</span>
               <div className="trend-text">
                 <Link
                   href="/maatrubhumi-review-cast-plot-release-details"
@@ -1842,7 +1868,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">07</span>
+              <span className="trend-rank">08</span>
               <div className="trend-text">
                 <Link
                   href="/eetha-movie-review-shraddha-kapoor"
@@ -1854,7 +1880,7 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">08</span>
+              <span className="trend-rank">09</span>
               <div className="trend-text">
                 <Link
                   href="/shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding"
@@ -1866,25 +1892,13 @@ export default function Home() {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">09</span>
+              <span className="trend-rank">10</span>
               <div className="trend-text">
                 <Link
                   href="/kabhi-khushi-kabhie-gham-re-release-date"
                   style={{ color: "inherit" }}
                 >
                   <h3>K3G re-releases on December 11 for 25th anniversary: Karan Johar&apos;s note, cast &amp; Hrithik–Kareena reunion</h3>
-                  <span>BOLLYWOOD &amp; MOVIES</span>
-                </Link>
-              </div>
-            </div>
-            <div className="trend-item">
-              <span className="trend-rank">10</span>
-              <div className="trend-text">
-                <Link
-                  href="/tedhi-hain-par-meri-hain-shooting-wrap"
-                  style={{ color: "inherit" }}
-                >
-                  <h3>Tedhi Hain Par Meri Hain wraps shoot in Rajasthan: Jitendra Kumar, Mahvash, story, crew &amp; mid-2027 plan</h3>
                   <span>BOLLYWOOD &amp; MOVIES</span>
                 </Link>
               </div>
