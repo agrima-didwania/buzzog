@@ -14,7 +14,7 @@ const STATIC_PAGES: StaticPageConfig[] = [
   { path: "/reality-shows", priority: 0.95, changeFrequency: "daily", defaultDate: "2026-12-07T06:23:00Z" },
   { path: "/bollywood", priority: 0.95, changeFrequency: "daily", defaultDate: "2026-12-14T06:37:00Z" },
   { path: "/movies", priority: 0.95, changeFrequency: "daily", defaultDate: "2026-12-11T10:42:00Z" },
-  { path: "/web-series", priority: 0.95, changeFrequency: "daily", defaultDate: "2026-12-07T10:30:00Z" },
+  { path: "/web-series", priority: 0.95, changeFrequency: "daily", defaultDate: "2026-12-14T07:31:00Z" },
   { path: "/news", priority: 0.95, changeFrequency: "daily", defaultDate: "2026-12-14T06:55:00Z" },
   { path: "/about", priority: 0.7, changeFrequency: "monthly", defaultDate: "2026-10-28T12:00:00Z" },
   { path: "/contact", priority: 0.7, changeFrequency: "monthly", defaultDate: "2026-10-28T12:00:00Z" },

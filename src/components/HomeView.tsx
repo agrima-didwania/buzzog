@@ -216,15 +216,15 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
         <section className="hero" id="featured">
           {/* 1. Main Featured Story (Commanding Top Story Presentation) */}
           <Link
-            href="/shraddha-kapoor-rahul-mody-secret-ingredient-ads"
+            href="/panchayat-season-5-most-binge-watched-prime-video"
             className="feature-card flex flex-col transition-all hover:border-[var(--lime)] focus-visible:ring-2 focus-visible:ring-[var(--lime)] group"
             style={{ textDecoration: "none", color: "inherit" }}
-            aria-label='Read full article: Shraddha Kapoor says Rahul Mody is the "secret ingredient" behind her ads and videos'
+            aria-label="Read full article: Panchayat Season 5 becomes the most binge-watched season on Prime Video India in five years"
           >
             <div className="feature-media" style={{ overflow: "hidden", position: "relative" }}>
               <Image
-                src="/images/shraddha-kapoor-rahul-mody-secret-ingredient-ads.jpg"
-                alt="Shraddha Kapoor Says Rahul Mody Writes Her Ads and Videos"
+                src="/images/panchayat-season-5-most-binge-watched-prime-video.jpg"
+                alt="Panchayat Season 5 Breaks Prime Video Records Worldwide"
                 fill
                 priority
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 60vw, 750px"
@@ -233,45 +233,45 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               />
               <div className="noise" style={{ pointerEvents: "none" }}></div>
               <div className="feature-tag flex items-center gap-2">
-                <span className="badge lime">⚡ BOLLYWOOD &amp; GOSSIP</span>
-                <span className="badge pink">Secret Ingredient</span>
-                <span className="badge">Shraddha · Rahul Mody</span>
+                <span className="badge lime">📺 WEB SERIES &amp; OTT</span>
+                <span className="badge pink">Global #1</span>
+                <span className="badge">Prime Video · TVF</span>
               </div>
             </div>
             <div className="feature-body">
               <div className="flex items-center gap-2 mb-2 font-mono text-xs text-[var(--lime)] font-bold tracking-wider uppercase">
-                <span>★ TOP STORY · BOLLYWOOD</span>
+                <span>★ TOP STORY · WEB SERIES</span>
               </div>
               <h1 className="disp" style={{ color: "#fff" }}>
-                Shraddha Kapoor says Rahul Mody is the &ldquo;secret ingredient&rdquo; behind her ads and videos
+                Panchayat Season 5 becomes the most binge-watched season on Prime Video India in five years
               </h1>
               <p>
-                Shraddha Kapoor called rumoured boyfriend Rahul Mody her secret ingredient and said he writes her ads and selfie videos. Here is what she said.
+                Panchayat Season 5 is the #1 non-English Original on Prime Video worldwide. Here are the numbers, the cast, the plot and what the makers said.
               </p>
 
               {/* Editorial Highlights Box */}
               <div className="feature-highlights">
                 <div className="feature-highlights-header">
                   <span className="w-2 h-2 rounded-full bg-[var(--lime)] animate-pulse inline-block"></span>
-                  <span>IANS Interaction — Scripts, Palmonas Mangalsutra Ad &amp; Dating Buzz</span>
+                  <span>Opening Weekend Record — Global #1 Non-English Original &amp; 8.8M Views</span>
                 </div>
                 <ul className="feature-highlights-list">
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">Creative Force Named:</strong> Said Rahul Mody writes her selfie video scripts, branding ideas, and all her recent ads.
+                      <strong className="text-white font-medium">Worldwide No. 1:</strong> Topped Prime Video&apos;s global non-English Original chart, trending #1 in 19 countries and Top 10 in 56 markets.
                     </span>
                   </li>
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">Palmonas &amp; Amrita Rao:</strong> Highlighted their mangalsutra ad starring Vivah fame Amrita Rao for the brand Shraddha co-founded.
+                      <strong className="text-white font-medium">India Reach &amp; Ormax:</strong> Streamed in 96% of India&apos;s pin codes with 8.8 million opening weekend views per Ormax Media.
                     </span>
                   </li>
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">Close to Her Heart:</strong> Called him close to her heart amid dating rumours since 2024, without adding any official label.
+                      <strong className="text-white font-medium">Phulera Shakeup:</strong> Banrakas takes charge as Pradhanpati while Sachiv Ji navigates Rinki, his office, and MBA plans.
                     </span>
                   </li>
                 </ul>
@@ -279,7 +279,7 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
 
               <div className="meta-row mt-auto pt-3 border-t border-white/[0.06] flex items-center justify-between">
                 <div className="flex items-center gap-3">
-                  <span>BOLLYWOOD &amp; GOSSIP</span>
+                  <span>WEB SERIES &amp; OTT</span>
                   <span className="dot-sep">◆</span>
                   <span>4 MIN READ</span>
                   <span className="dot-sep">◆</span>
@@ -302,6 +302,18 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               <span className="trend-rank">01</span>
               <div className="trend-text">
                 <Link
+                  href="/panchayat-season-5-most-binge-watched-prime-video"
+                  style={{ color: "inherit" }}
+                >
+                  <h3>Panchayat Season 5 breaks Prime Video records: #1 non-English Original worldwide, 8.8M Ormax views &amp; 19 countries</h3>
+                  <span>WEB SERIES &amp; OTT</span>
+                </Link>
+              </div>
+            </div>
+            <div className="trend-item">
+              <span className="trend-rank">02</span>
+              <div className="trend-text">
+                <Link
                   href="/shraddha-kapoor-rahul-mody-secret-ingredient-ads"
                   style={{ color: "inherit" }}
                 >
@@ -311,7 +323,7 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">02</span>
+              <span className="trend-rank">03</span>
               <div className="trend-text">
                 <Link
                   href="/love-and-war-trailer-views-24-hours"
@@ -323,7 +335,7 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">03</span>
+              <span className="trend-rank">04</span>
               <div className="trend-text">
                 <Link
                   href="/gauri-khan-torii-licence-suspended-fda"
@@ -335,7 +347,7 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">04</span>
+              <span className="trend-rank">05</span>
               <div className="trend-text">
                 <Link
                   href="/vicky-kaushal-love-and-war-ranbir-warning-bhansali"
@@ -347,7 +359,7 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">05</span>
+              <span className="trend-rank">06</span>
               <div className="trend-text">
                 <Link
                   href="/orry-reacts-sara-ali-khan-koffee-with-karan-9"
@@ -359,7 +371,7 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">06</span>
+              <span className="trend-rank">07</span>
               <div className="trend-text">
                 <Link
                   href="/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters"
@@ -371,7 +383,7 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">07</span>
+              <span className="trend-rank">08</span>
               <div className="trend-text">
                 <Link
                   href="/top-5-indian-web-series-2026-ranked"
@@ -383,7 +395,7 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">08</span>
+              <span className="trend-rank">09</span>
               <div className="trend-text">
                 <Link
                   href="/shraddha-kapoor-teary-eetha-theatre-visit-fans"
@@ -395,7 +407,7 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">09</span>
+              <span className="trend-rank">10</span>
               <div className="trend-text">
                 <Link
                   href="/3-idiots-2-not-shelved-source-denies-reports"
@@ -403,18 +415,6 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
                 >
                   <h3>3 Idiots 2 Not Shelved? Source calls reports baseless after Mid-Day claim on Rajkumar Hirani &amp; Akshay Kumar</h3>
                   <span>BOLLYWOOD &amp; SEQUELS</span>
-                </Link>
-              </div>
-            </div>
-            <div className="trend-item">
-              <span className="trend-rank">10</span>
-              <div className="trend-text">
-                <Link
-                  href="/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo"
-                  style={{ color: "inherit" }}
-                >
-                  <h3>KWK 9 Promo: Ibrahim Ali Khan shows his hearing aid, Sara talks dating &amp; Dec 9 JioHotstar streaming details</h3>
-                  <span>BOLLYWOOD &amp; REALITY TV</span>
                 </Link>
               </div>
             </div>

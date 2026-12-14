@@ -18,6 +18,20 @@ export interface EditorialArticle {
 
 export const editorialArticles: EditorialArticle[] = [
   {
+    id: "panchayat-season-5-most-binge-watched-prime-video",
+    anchorId: "panchayat-season-5-records-story",
+    href: "/panchayat-season-5-most-binge-watched-prime-video",
+    title: "Panchayat Season 5 becomes the most binge-watched season on Prime Video India in five years",
+    excerpt: "Panchayat Season 5 is the #1 non-English Original on Prime Video worldwide. Here are the numbers, the cast, the plot and what the makers said.",
+    category: "Web Series",
+    secondaryCategory: "Latest",
+    displayCategory: "WEB SERIES & OTT",
+    badge: "Global #1",
+    badgeType: "lime",
+    readTime: "4 MIN READ",
+    image: "/images/panchayat-season-5-most-binge-watched-prime-video.jpg",
+  },
+  {
     id: "shraddha-kapoor-rahul-mody-secret-ingredient-ads",
     anchorId: "shraddha-kapoor-rahul-mody-story",
     href: "/shraddha-kapoor-rahul-mody-secret-ingredient-ads",

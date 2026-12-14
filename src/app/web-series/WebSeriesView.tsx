@@ -22,6 +22,18 @@ interface WebSeriesArticle {
 // All verified web series and OTT articles in reverse chronological order
 const webSeriesArticles: WebSeriesArticle[] = [
   {
+    id: "panchayat-season-5-most-binge-watched-prime-video",
+    category: "Prime Video Original",
+    title: "Panchayat Season 5 becomes the most binge-watched season on Prime Video India in five years",
+    badge: "Global #1",
+    badgeType: "lime",
+    image: "/images/panchayat-season-5-most-binge-watched-prime-video.jpg",
+    href: "/panchayat-season-5-most-binge-watched-prime-video",
+    readOrTime: "4 MIN READ",
+    excerpt:
+      "Panchayat Season 5 is the #1 non-English Original on Prime Video worldwide. Here are the numbers, the cast, the plot and what the makers said.",
+  },
+  {
     id: "top-5-indian-web-series-2026-ranked",
     category: "OTT Rankings 2026",
     title: "Top 5 Indian Web Series of 2026: We Compared the Lists and Ranked Them",
