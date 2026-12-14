@@ -18,6 +18,20 @@ export interface EditorialArticle {
 
 export const editorialArticles: EditorialArticle[] = [
   {
+    id: "shraddha-kapoor-rahul-mody-secret-ingredient-ads",
+    anchorId: "shraddha-kapoor-rahul-mody-story",
+    href: "/shraddha-kapoor-rahul-mody-secret-ingredient-ads",
+    title: 'Shraddha Kapoor says Rahul Mody is the "secret ingredient" behind her ads and videos',
+    excerpt: "Shraddha Kapoor called rumoured boyfriend Rahul Mody her secret ingredient and said he writes her ads and selfie videos. Here is what she said.",
+    category: "Bollywood",
+    secondaryCategory: "Latest",
+    displayCategory: "BOLLYWOOD & GOSSIP",
+    badge: "Secret Ingredient",
+    badgeType: "lime",
+    readTime: "4 MIN READ",
+    image: "/images/shraddha-kapoor-rahul-mody-secret-ingredient-ads.jpg",
+  },
+  {
     id: "love-and-war-trailer-views-24-hours",
     anchorId: "love-and-war-trailer-views-story",
     href: "/love-and-war-trailer-views-24-hours",

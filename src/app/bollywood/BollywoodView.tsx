@@ -20,6 +20,16 @@ interface BollywoodArticle {
 
 const bollywoodArticles: BollywoodArticle[] = [
   {
+    id: "shraddha-kapoor-rahul-mody-secret-ingredient-ads",
+    category: "Bollywood & Gossip",
+    title: 'Shraddha Kapoor says Rahul Mody is the "secret ingredient" behind her ads and videos',
+    badge: "⚡ Secret Ingredient",
+    badgeType: "lime",
+    image: "/images/shraddha-kapoor-rahul-mody-secret-ingredient-ads.jpg",
+    href: "/shraddha-kapoor-rahul-mody-secret-ingredient-ads",
+    readOrTime: "4 MIN READ",
+  },
+  {
     id: "love-and-war-trailer-views-24-hours",
     category: "Bollywood & Movies",
     title: "Love and War trailer gets 48 million views in 24 hours, but fans are split",
@@ -926,16 +936,16 @@ export default function BollywoodView() {
 
         {/* Lead Section: Latest Bollywood Published Article (Cover Story) + The Last 2-3 Blogs Uploaded Before It */}
         <section className="lead">
-          {/* Cover Story: Latest Published Bollywood Story (Love & War Trailer Views) */}
+          {/* Cover Story: Latest Published Bollywood Story (Shraddha Kapoor & Rahul Mody) */}
           <Link
-            href="/love-and-war-trailer-views-24-hours"
+            href="/shraddha-kapoor-rahul-mody-secret-ingredient-ads"
             className="feature-card group block"
-            aria-label="Read full cover story: Love and War trailer gets 48 million views in 24 hours, but fans are split"
+            aria-label='Read full cover story: Shraddha Kapoor says Rahul Mody is the "secret ingredient" behind her ads and videos'
           >
             <div className="feature-media relative overflow-hidden">
               <Image
-                src="/images/love-and-war-trailer-views-24-hours.jpg"
-                alt="Love and War Trailer Views: 48 Million in 24 Hours — Ranbir Kapoor, Alia Bhatt and Vicky Kaushal"
+                src="/images/shraddha-kapoor-rahul-mody-secret-ingredient-ads.jpg"
+                alt="Shraddha Kapoor Says Rahul Mody Writes Her Ads and Videos"
                 fill
                 priority
                 className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
@@ -943,20 +953,20 @@ export default function BollywoodView() {
               />
               <div className="noise" />
               <span className="badge lime feature-tag z-10">
-                ⚡ 48.16M IN 24H
+                ⚡ SECRET INGREDIENT
               </span>
             </div>
             <div className="feature-body">
               <h2 className="disp text-white group-hover:text-[var(--lime)] transition-colors">
-                Love and War trailer gets 48 million views in 24 hours, but fans are split
+                Shraddha Kapoor says Rahul Mody is the &ldquo;secret ingredient&rdquo; behind her ads and videos
               </h2>
               <p>
-                Love and War trailer got 48.16 million YouTube views in 24 hours and ranks 8th among Bollywood trailers. Check reactions and release date.
+                Shraddha Kapoor called rumoured boyfriend Rahul Mody her secret ingredient and said he writes her ads and selfie videos. Here is what she said.
               </p>
               <div className="meta-row mt-3">
-                <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; MOVIES</span>
+                <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; GOSSIP</span>
                 <span className="dot-sep">◆</span>
-                <span>5 MIN READ</span>
+                <span>4 MIN READ</span>
                 <span className="dot-sep">◆</span>
                 <span className="text-[var(--lime)] font-bold">JUST IN</span>
               </div>
@@ -965,7 +975,34 @@ export default function BollywoodView() {
 
           {/* Right Stack: The last 2-3 blogs uploaded before the latest one */}
           <div className="stack">
-            {/* Card 1: Gauri Khan Torii FDA Action */}
+            {/* Card 1: Love and War Trailer Views */}
+            <Link
+              href="/love-and-war-trailer-views-24-hours"
+              className="card m1 group block"
+            >
+              <div className="card-media relative overflow-hidden">
+                <Image
+                  src="/images/love-and-war-trailer-views-24-hours.jpg"
+                  alt="Love and War Trailer Views: 48 Million in 24 Hours — Ranbir Kapoor, Alia Bhatt and Vicky Kaushal"
+                  fill
+                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                  sizes="(max-width: 980px) 100vw, 35vw"
+                />
+                <span className="badge lime z-10 relative">⚡ 48.16M IN 24H</span>
+              </div>
+              <div className="card-body">
+                <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
+                  Love and War trailer gets 48 million views in 24 hours, but fans are split
+                </h3>
+                <div className="meta-row mt-2">
+                  <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; MOVIES</span>
+                  <span className="dot-sep">◆</span>
+                  <span>5 MIN READ</span>
+                </div>
+              </div>
+            </Link>
+
+            {/* Card 2: Gauri Khan Torii FDA Action */}
             <Link
               href="/gauri-khan-torii-licence-suspended-fda"
               className="card m1 group block"
@@ -992,7 +1029,7 @@ export default function BollywoodView() {
               </div>
             </Link>
 
-            {/* Card 2: Love & War Trailer Launch */}
+            {/* Card 3: Love & War Trailer Launch */}
             <Link
               href="/vicky-kaushal-love-and-war-ranbir-warning-bhansali"
               className="card m1 group block"
@@ -1013,33 +1050,6 @@ export default function BollywoodView() {
                 </h3>
                 <div className="meta-row mt-2">
                   <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; MOVIES</span>
-                  <span className="dot-sep">◆</span>
-                  <span>5 MIN READ</span>
-                </div>
-              </div>
-            </Link>
-
-            {/* Card 3: Orry KWK 9 Fallout */}
-            <Link
-              href="/orry-reacts-sara-ali-khan-koffee-with-karan-9"
-              className="card m1 group block"
-            >
-              <div className="card-media relative overflow-hidden">
-                <Image
-                  src="/images/orry-reacts-sara-ali-khan-koffee-with-karan-9.jpg"
-                  alt="Orry Reacts to Sara Ali Khan and Ibrahim Ali Khan on Koffee With Karan 9"
-                  fill
-                  className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
-                  sizes="(max-width: 980px) 100vw, 35vw"
-                />
-                <span className="badge lime z-10 relative">⚡ KWK 9 FALLOUT</span>
-              </div>
-              <div className="card-body">
-                <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
-                  Orry Says &ldquo;Game Has Only Just Begun&rdquo; After Sara and Ibrahim Ali Khan Speak on Koffee With Karan 9
-                </h3>
-                <div className="meta-row mt-2">
-                  <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; GOSSIP</span>
                   <span className="dot-sep">◆</span>
                   <span>5 MIN READ</span>
                 </div>

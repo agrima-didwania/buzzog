@@ -6,6 +6,10 @@ export const metadata: Metadata = {
   description:
     "Bollywood coverage from Buzz Originals — raw, unfiltered, built for the group chat. Red carpets, rumours, airport looks and exclusives.",
   keywords: [
+    "Shraddha Kapoor Rahul Mody",
+    "Shraddha Kapoor secret ingredient",
+    "Shraddha Kapoor Palmonas ad",
+    "Rahul Mody writer",
     "Love and War trailer views",
     "Love and War trailer reaction",
     "Love and War YouTube views",
@@ -674,27 +678,27 @@ export const metadata: Metadata = {
     canonical: "/bollywood",
   },
   openGraph: {
-    title: "Love and War Trailer Views: 48 Million in 24 Hours | Buzz Originals",
+    title: "Shraddha Kapoor Says Rahul Mody Writes Her Ads and Videos | Buzz Originals",
     description:
-      "Love and War trailer got 48.16 million YouTube views in 24 hours and ranks 8th among Bollywood trailers. Check reactions and release date.",
+      "Shraddha Kapoor called rumoured boyfriend Rahul Mody her secret ingredient and said he writes her ads and selfie videos. Here is what she said.",
     url: "https://www.buzzoriginals.com/bollywood",
     siteName: "Buzz Originals",
     images: [
       {
-        url: "/images/love-and-war-trailer-views-24-hours.jpg",
+        url: "/images/shraddha-kapoor-rahul-mody-secret-ingredient-ads.jpg",
         width: 1024,
         height: 576,
-        alt: "Love and War Trailer Views: 48 Million in 24 Hours — Ranbir Kapoor, Alia Bhatt and Vicky Kaushal",
+        alt: "Shraddha Kapoor Says Rahul Mody Writes Her Ads and Videos",
       },
     ],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Love and War Trailer Views: 48 Million in 24 Hours",
+    title: "Shraddha Kapoor Says Rahul Mody Writes Her Ads and Videos",
     description:
-      "Love and War trailer got 48.16 million YouTube views in 24 hours and ranks 8th among Bollywood trailers. Check reactions and release date.",
-    images: ["/images/love-and-war-trailer-views-24-hours.jpg"],
+      "Shraddha Kapoor called rumoured boyfriend Rahul Mody her secret ingredient and said he writes her ads and selfie videos. Here is what she said.",
+    images: ["/images/shraddha-kapoor-rahul-mody-secret-ingredient-ads.jpg"],
   },
 };
 
@@ -721,32 +725,32 @@ export default function BollywoodPage() {
         {
           "@type": "ListItem",
           position: 1,
+          name: 'Shraddha Kapoor says Rahul Mody is the "secret ingredient" behind her ads and videos',
+          url: "https://www.buzzoriginals.com/shraddha-kapoor-rahul-mody-secret-ingredient-ads",
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
           name: "Love and War trailer gets 48 million views in 24 hours, but fans are split",
           url: "https://www.buzzoriginals.com/love-and-war-trailer-views-24-hours",
         },
         {
           "@type": "ListItem",
-          position: 2,
+          position: 3,
           name: "Gauri Khan's restaurant Torii gets its licence suspended by Maharashtra FDA",
           url: "https://www.buzzoriginals.com/gauri-khan-torii-licence-suspended-fda",
         },
         {
           "@type": "ListItem",
-          position: 3,
+          position: 4,
           name: "Vicky Kaushal says Ranbir warned him about SLB's script changes on Love & War",
           url: "https://www.buzzoriginals.com/vicky-kaushal-love-and-war-ranbir-warning-bhansali",
         },
         {
           "@type": "ListItem",
-          position: 4,
+          position: 5,
           name: "Orry Says “Game Has Only Just Begun” After Sara and Ibrahim Ali Khan Speak on Koffee With Karan 9",
           url: "https://www.buzzoriginals.com/orry-reacts-sara-ali-khan-koffee-with-karan-9",
-        },
-        {
-          "@type": "ListItem",
-          position: 5,
-          name: "Stree 3 Will Be the Biggest Film in the Franchise, Promises Dinesh Vijan",
-          url: "https://www.buzzoriginals.com/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters",
         },
         {
           "@type": "ListItem",

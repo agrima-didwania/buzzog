@@ -216,15 +216,15 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
         <section className="hero" id="featured">
           {/* 1. Main Featured Story (Commanding Top Story Presentation) */}
           <Link
-            href="/love-and-war-trailer-views-24-hours"
+            href="/shraddha-kapoor-rahul-mody-secret-ingredient-ads"
             className="feature-card flex flex-col transition-all hover:border-[var(--lime)] focus-visible:ring-2 focus-visible:ring-[var(--lime)] group"
             style={{ textDecoration: "none", color: "inherit" }}
-            aria-label="Read full article: Love and War trailer gets 48 million views in 24 hours, but fans are split"
+            aria-label='Read full article: Shraddha Kapoor says Rahul Mody is the "secret ingredient" behind her ads and videos'
           >
             <div className="feature-media" style={{ overflow: "hidden", position: "relative" }}>
               <Image
-                src="/images/love-and-war-trailer-views-24-hours.jpg"
-                alt="Love and War Trailer Views: 48 Million in 24 Hours — Ranbir Kapoor, Alia Bhatt and Vicky Kaushal"
+                src="/images/shraddha-kapoor-rahul-mody-secret-ingredient-ads.jpg"
+                alt="Shraddha Kapoor Says Rahul Mody Writes Her Ads and Videos"
                 fill
                 priority
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 60vw, 750px"
@@ -233,45 +233,45 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               />
               <div className="noise" style={{ pointerEvents: "none" }}></div>
               <div className="feature-tag flex items-center gap-2">
-                <span className="badge lime">⚡ BOLLYWOOD &amp; MOVIES</span>
-                <span className="badge pink">48.16M in 24H</span>
-                <span className="badge">Love &amp; War · Jan 21, 2027</span>
+                <span className="badge lime">⚡ BOLLYWOOD &amp; GOSSIP</span>
+                <span className="badge pink">Secret Ingredient</span>
+                <span className="badge">Shraddha · Rahul Mody</span>
               </div>
             </div>
             <div className="feature-body">
               <div className="flex items-center gap-2 mb-2 font-mono text-xs text-[var(--lime)] font-bold tracking-wider uppercase">
-                <span>★ TOP STORY · BOLLYWOOD &amp; MOVIES</span>
+                <span>★ TOP STORY · BOLLYWOOD</span>
               </div>
               <h1 className="disp" style={{ color: "#fff" }}>
-                Love and War trailer gets 48 million views in 24 hours, but fans are split
+                Shraddha Kapoor says Rahul Mody is the &ldquo;secret ingredient&rdquo; behind her ads and videos
               </h1>
               <p>
-                Love and War trailer got 48.16 million YouTube views in 24 hours and ranks 8th among Bollywood trailers. Check reactions and release date.
+                Shraddha Kapoor called rumoured boyfriend Rahul Mody her secret ingredient and said he writes her ads and selfie videos. Here is what she said.
               </p>
 
               {/* Editorial Highlights Box */}
               <div className="feature-highlights">
                 <div className="feature-highlights-header">
                   <span className="w-2 h-2 rounded-full bg-[var(--lime)] animate-pulse inline-block"></span>
-                  <span>24-Hour Trailer Report — #8 All-Time Bollywood Chart, Cast Quotes &amp; VFX Debate</span>
+                  <span>IANS Interaction — Scripts, Palmonas Mangalsutra Ad &amp; Dating Buzz</span>
                 </div>
                 <ul className="feature-highlights-list">
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">8th Most-Viewed in a Day:</strong> Clocked 48.16M YouTube views per Koimoi, just ahead of Sikandar (48M) and behind Tu Jhoothi Main Makkaar (50.9M).
+                      <strong className="text-white font-medium">Creative Force Named:</strong> Said Rahul Mody writes her selfie video scripts, branding ideas, and all her recent ads.
                     </span>
                   </li>
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">Mixed Reactions Online:</strong> Viewers praised the 1971 retro look, score, and Ranbir–Vicky performances, while aerial VFX drew criticism.
+                      <strong className="text-white font-medium">Palmonas &amp; Amrita Rao:</strong> Highlighted their mangalsutra ad starring Vivah fame Amrita Rao for the brand Shraddha co-founded.
                     </span>
                   </li>
                   <li className="feature-highlights-item">
                     <span className="feature-highlights-bullet">✦</span>
                     <span>
-                      <strong className="text-white font-medium">Mumbai Launch Highlights:</strong> Bhansali compared his trio to Andaz&apos;s Raj Kapoor, Dilip Kumar, and Nargis; releases January 21, 2027.
+                      <strong className="text-white font-medium">Close to Her Heart:</strong> Called him close to her heart amid dating rumours since 2024, without adding any official label.
                     </span>
                   </li>
                 </ul>
@@ -279,9 +279,9 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
 
               <div className="meta-row mt-auto pt-3 border-t border-white/[0.06] flex items-center justify-between">
                 <div className="flex items-center gap-3">
-                  <span>BOLLYWOOD &amp; MOVIES</span>
+                  <span>BOLLYWOOD &amp; GOSSIP</span>
                   <span className="dot-sep">◆</span>
-                  <span>5 MIN READ</span>
+                  <span>4 MIN READ</span>
                   <span className="dot-sep">◆</span>
                   <span style={{ color: "var(--lime)" }}>TOP STORY</span>
                 </div>
@@ -302,6 +302,18 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               <span className="trend-rank">01</span>
               <div className="trend-text">
                 <Link
+                  href="/shraddha-kapoor-rahul-mody-secret-ingredient-ads"
+                  style={{ color: "inherit" }}
+                >
+                  <h3>Shraddha Kapoor calls Rahul Mody her &ldquo;secret ingredient&rdquo; for ads &amp; selfie videos</h3>
+                  <span>BOLLYWOOD &amp; GOSSIP</span>
+                </Link>
+              </div>
+            </div>
+            <div className="trend-item">
+              <span className="trend-rank">02</span>
+              <div className="trend-text">
+                <Link
                   href="/love-and-war-trailer-views-24-hours"
                   style={{ color: "inherit" }}
                 >
@@ -311,7 +323,7 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">02</span>
+              <span className="trend-rank">03</span>
               <div className="trend-text">
                 <Link
                   href="/gauri-khan-torii-licence-suspended-fda"
@@ -323,7 +335,7 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">03</span>
+              <span className="trend-rank">04</span>
               <div className="trend-text">
                 <Link
                   href="/vicky-kaushal-love-and-war-ranbir-warning-bhansali"
@@ -335,7 +347,7 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">04</span>
+              <span className="trend-rank">05</span>
               <div className="trend-text">
                 <Link
                   href="/orry-reacts-sara-ali-khan-koffee-with-karan-9"
@@ -347,7 +359,7 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">05</span>
+              <span className="trend-rank">06</span>
               <div className="trend-text">
                 <Link
                   href="/stree-3-biggest-film-dinesh-vijan-maddock-universe-characters"
@@ -359,7 +371,7 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">06</span>
+              <span className="trend-rank">07</span>
               <div className="trend-text">
                 <Link
                   href="/top-5-indian-web-series-2026-ranked"
@@ -371,7 +383,7 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">07</span>
+              <span className="trend-rank">08</span>
               <div className="trend-text">
                 <Link
                   href="/shraddha-kapoor-teary-eetha-theatre-visit-fans"
@@ -383,7 +395,7 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">08</span>
+              <span className="trend-rank">09</span>
               <div className="trend-text">
                 <Link
                   href="/3-idiots-2-not-shelved-source-denies-reports"
@@ -395,7 +407,7 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
               </div>
             </div>
             <div className="trend-item">
-              <span className="trend-rank">09</span>
+              <span className="trend-rank">10</span>
               <div className="trend-text">
                 <Link
                   href="/koffee-with-karan-9-ibrahim-ali-khan-sara-ali-khan-promo"
@@ -403,18 +415,6 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
                 >
                   <h3>KWK 9 Promo: Ibrahim Ali Khan shows his hearing aid, Sara talks dating &amp; Dec 9 JioHotstar streaming details</h3>
                   <span>BOLLYWOOD &amp; REALITY TV</span>
-                </Link>
-              </div>
-            </div>
-            <div className="trend-item">
-              <span className="trend-rank">10</span>
-              <div className="trend-text">
-                <Link
-                  href="/maatrubhumi-review-cast-plot-release-details"
-                  style={{ color: "inherit" }}
-                >
-                  <h3>Maatrubhumi Review: Salman Khan &amp; Chitrangda Singh&apos;s Rs 125 Cr Galwan war drama, early reactions &amp; Eetha clash</h3>
-                  <span>BOLLYWOOD &amp; MOVIES</span>
                 </Link>
               </div>
             </div>
