@@ -42,12 +42,12 @@ const bollywoodArticles: BollywoodArticle[] = [
   {
     id: "gauri-khan-torii-licence-suspended-fda",
     category: "Bollywood & News",
-    title: "Gauri Khan's restaurant Torii gets its licence suspended by Maharashtra FDA",
-    badge: "⚡ FDA Crackdown",
+    title: "Gauri Khan's Torii moves Bombay High Court after FDA licence suspension",
+    badge: "⚡ Bombay HC Plea",
     badgeType: "lime",
     image: "/images/gauri-khan-torii-licence-suspended-fda.jpg",
     href: "/gauri-khan-torii-licence-suspended-fda",
-    readOrTime: "4 MIN READ",
+    readOrTime: "5 MIN READ",
   },
   {
     id: "vicky-kaushal-love-and-war-ranbir-warning-bhansali",
@@ -1002,7 +1002,7 @@ export default function BollywoodView() {
               </div>
             </Link>
 
-            {/* Card 2: Gauri Khan Torii FDA Action */}
+            {/* Card 2: Gauri Khan Torii Bombay HC Plea */}
             <Link
               href="/gauri-khan-torii-licence-suspended-fda"
               className="card m1 group block"
@@ -1010,21 +1010,21 @@ export default function BollywoodView() {
               <div className="card-media relative overflow-hidden">
                 <Image
                   src="/images/gauri-khan-torii-licence-suspended-fda.jpg"
-                  alt="Gauri Khan's Torii Restaurant in Khar Gets Food Licence Suspended by Maharashtra FDA"
+                  alt="Gauri Khan's Torii Restaurant in Khar Moves Bombay High Court Against Maharashtra FDA Suspension"
                   fill
                   className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
                   sizes="(max-width: 980px) 100vw, 35vw"
                 />
-                <span className="badge lime z-10 relative">⚡ FDA CRACKDOWN</span>
+                <span className="badge lime z-10 relative">⚡ BOMBAY HC PLEA</span>
               </div>
               <div className="card-body">
                 <h3 className="group-hover:text-[var(--lime)] transition-colors font-bold text-white text-[16px] leading-snug">
-                  Gauri Khan&apos;s restaurant Torii gets its licence suspended by Maharashtra FDA
+                  Gauri Khan&apos;s Torii moves Bombay High Court after FDA licence suspension
                 </h3>
                 <div className="meta-row mt-2">
                   <span className="text-[var(--magenta)] font-bold">BOLLYWOOD &amp; NEWS</span>
                   <span className="dot-sep">◆</span>
-                  <span>4 MIN READ</span>
+                  <span>5 MIN READ</span>
                 </div>
               </div>
             </Link>

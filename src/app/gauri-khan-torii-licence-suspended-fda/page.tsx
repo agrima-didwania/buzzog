@@ -5,24 +5,29 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Gauri Khan's Torii Licence Suspended by FDA: What Happened",
+  title: "Gauri Khan's Torii Moves Bombay HC Against FDA Suspension",
   description:
-    "FDA suspended Gauri Khan's restaurant Torii in Khar on December 9. See what inspectors found, what the co-founder said earlier and what happens next.",
+    "Torii moved the Bombay High Court on Dec 11 against its FDA licence suspension. See what the plea says, what Tukaram Mundhe replied and what's next.",
   keywords: [
     "Gauri Khan Torii licence suspended",
+    "Torii Bombay High Court",
+    "Torii FDA petition",
     "Torii restaurant FDA action",
     "Gauri Khan restaurant Mumbai",
     "Torii Khar licence suspended",
-    "Tukaram Mundhe FDA Mumbai",
+    "Tukaram Mundhe Torii",
+    "Safe Food Safe Maharashtra",
     "Maharashtra FDA crackdown",
     "Mumbai restaurants licence suspended",
-    "Torii food safety violations",
+    "NEUMA licence suspended",
+    "Scarlett House Cafe licence suspended",
     "Abhayraj Kohli Torii",
+    "Shah Rukh Khan",
     "Gauri Khan",
     "Torii",
-    "Shah Rukh Khan",
     "Maharashtra FDA",
     "Tukaram Mundhe",
+    "Bombay High Court",
     "Mumbai Restaurants",
     "Food Safety",
     "Bollywood News",
@@ -31,9 +36,9 @@ export const metadata: Metadata = {
     canonical: "/gauri-khan-torii-licence-suspended-fda",
   },
   openGraph: {
-    title: "Gauri Khan's Torii Licence Suspended by FDA: What Happened | Buzz Originals",
+    title: "Gauri Khan's Torii Moves Bombay HC Against FDA Suspension | Buzz Originals",
     description:
-      "FDA suspended Gauri Khan's restaurant Torii in Khar on December 9. See what inspectors found, what the co-founder said earlier and what happens next.",
+      "Torii moved the Bombay High Court on Dec 11 against its FDA licence suspension. See what the plea says, what Tukaram Mundhe replied and what's next.",
     url: "https://www.buzzoriginals.com/gauri-khan-torii-licence-suspended-fda",
     siteName: "Buzz Originals",
     images: [
@@ -41,7 +46,7 @@ export const metadata: Metadata = {
         url: "/images/gauri-khan-torii-licence-suspended-fda.jpg",
         width: 1024,
         height: 576,
-        alt: "Gauri Khan's Torii Restaurant in Khar Gets Food Licence Suspended by Maharashtra FDA",
+        alt: "Gauri Khan's Torii Restaurant in Khar Moves Bombay High Court Against Maharashtra FDA Suspension",
       },
     ],
     locale: "en_US",
@@ -49,9 +54,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Gauri Khan's Torii Licence Suspended by FDA: What Happened",
+    title: "Gauri Khan's Torii Moves Bombay HC Against FDA Suspension",
     description:
-      "FDA suspended Gauri Khan's restaurant Torii in Khar on December 9. See what inspectors found, what the co-founder said earlier and what happens next.",
+      "Torii moved the Bombay High Court on Dec 11 against its FDA licence suspension. See what the plea says, what Tukaram Mundhe replied and what's next.",
     images: ["/images/gauri-khan-torii-licence-suspended-fda.jpg"],
   },
 };
@@ -61,14 +66,14 @@ export default function GauriKhanToriiLicenceSuspendedPage() {
     "@context": "https://schema.org",
     "@type": "NewsArticle",
     headline:
-      "Gauri Khan's restaurant Torii gets its licence suspended by Maharashtra FDA",
+      "Gauri Khan's Torii moves Bombay High Court after FDA licence suspension",
     description:
-      "FDA suspended Gauri Khan's restaurant Torii in Khar on December 9. See what inspectors found, what the co-founder said earlier and what happens next.",
+      "Torii moved the Bombay High Court on Dec 11 against its FDA licence suspension. See what the plea says, what Tukaram Mundhe replied and what's next.",
     image: [
       "https://www.buzzoriginals.com/images/gauri-khan-torii-licence-suspended-fda.jpg",
     ],
     datePublished: "2026-12-11T09:20:00Z",
-    dateModified: "2026-12-11T09:20:00Z",
+    dateModified: "2026-12-14T06:55:00Z",
     author: {
       "@type": "Organization",
       name: "Buzz Originals Entertainment Desk",
@@ -79,7 +84,7 @@ export default function GauriKhanToriiLicenceSuspendedPage() {
       name: "Buzz Originals",
       logo: {
         "@type": "ImageObject",
-        url: "https://www.buzzoriginals.com/images/logo.png",
+        url: "https://www.buzzoriginals.com/assets/buzzog-logo.png",
       },
     },
     mainEntityOfPage: {
@@ -88,14 +93,19 @@ export default function GauriKhanToriiLicenceSuspendedPage() {
     },
     keywords: [
       "Gauri Khan Torii licence suspended",
+      "Torii Bombay High Court",
+      "Torii FDA petition",
       "Torii restaurant FDA action",
       "Gauri Khan restaurant Mumbai",
       "Torii Khar licence suspended",
-      "Tukaram Mundhe FDA Mumbai",
+      "Tukaram Mundhe Torii",
+      "Safe Food Safe Maharashtra",
       "Maharashtra FDA crackdown",
       "Mumbai restaurants licence suspended",
-      "Torii food safety violations",
+      "NEUMA licence suspended",
+      "Scarlett House Cafe licence suspended",
       "Abhayraj Kohli Torii",
+      "Shah Rukh Khan",
     ],
   };
 
@@ -118,7 +128,7 @@ export default function GauriKhanToriiLicenceSuspendedPage() {
       {
         "@type": "ListItem",
         position: 3,
-        name: "Gauri Khan's Torii Licence Suspended",
+        name: "Torii Moves Bombay High Court",
         item: "https://www.buzzoriginals.com/gauri-khan-torii-licence-suspended-fda",
       },
     ],
@@ -138,7 +148,7 @@ export default function GauriKhanToriiLicenceSuspendedPage() {
 
       <Header activeNav="News" />
 
-      <main className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 pb-16">
+      <main id="main-content" className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 pb-16">
         {/* Breadcrumb Navigation */}
         <nav
           aria-label="Breadcrumb"
@@ -156,13 +166,13 @@ export default function GauriKhanToriiLicenceSuspendedPage() {
             News
           </Link>
           <span>/</span>
-          <span className="text-[var(--lime)]">Torii FDA Action</span>
+          <span className="text-[var(--lime)]">Torii Moves Bombay HC</span>
         </nav>
 
         {/* Category Badges */}
         <div className="flex flex-wrap items-center gap-2 mb-4">
           <span className="badge lime">⚡ BOLLYWOOD &amp; NEWS</span>
-          <span className="badge pink">FDA Crackdown</span>
+          <span className="badge pink">Bombay HC Plea</span>
           <span className="badge">Gauri Khan · Torii</span>
           <span className="badge">Khar West, Mumbai</span>
         </div>
@@ -172,16 +182,16 @@ export default function GauriKhanToriiLicenceSuspendedPage() {
           className="disp text-3xl sm:text-5xl lg:text-6xl font-black uppercase tracking-tight text-white mb-4"
           style={{ fontFamily: "var(--font-anton)" }}
         >
-          Gauri Khan&apos;s restaurant Torii gets its licence suspended by Maharashtra FDA
+          Gauri Khan&apos;s Torii moves Bombay High Court after FDA licence suspension
         </h1>
 
         {/* Byline & Metadata */}
         <div className="flex flex-wrap items-center gap-4 text-xs font-mono text-[var(--mist)] pb-6 mb-8 border-b border-white/[0.08]">
           <span>By Buzz Originals Entertainment Desk</span>
           <span>◆</span>
-          <time dateTime="2026-12-11">December 11, 2026</time>
+          <time dateTime="2026-12-14">Updated December 14, 2026</time>
           <span>◆</span>
-          <span>4 MIN READ</span>
+          <span>5 MIN READ</span>
           <span>◆</span>
           <span className="text-[var(--lime)]">BOLLYWOOD &amp; NEWS</span>
         </div>
@@ -190,7 +200,7 @@ export default function GauriKhanToriiLicenceSuspendedPage() {
         <div className="relative aspect-[16/9] w-full rounded-2xl overflow-hidden mb-4 border border-white/[0.08] shadow-2xl">
           <Image
             src="/images/gauri-khan-torii-licence-suspended-fda.jpg"
-            alt="Gauri Khan's Torii Restaurant in Khar Gets Food Licence Suspended by Maharashtra FDA"
+            alt="Gauri Khan's Torii Restaurant in Khar Moves Bombay High Court Against Maharashtra FDA Suspension"
             fill
             priority
             sizes="(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 900px"
@@ -198,7 +208,7 @@ export default function GauriKhanToriiLicenceSuspendedPage() {
           />
         </div>
         <p className="text-xs font-mono text-[var(--mist)] text-center mb-8">
-          Gauri Khan&apos;s restaurant Torii in Khar West, Mumbai, had its food licence suspended on December 9 during a Maharashtra FDA inspection drive. (Photo: Buzz Originals)
+          Gauri Khan&apos;s Khar restaurant Torii has moved the Bombay High Court challenging the Maharashtra FDA&apos;s December 9 licence suspension order. (Photo: Buzz Originals)
         </p>
 
         {/* Social Share Bar */}
@@ -207,7 +217,7 @@ export default function GauriKhanToriiLicenceSuspendedPage() {
             Share Story:
           </span>
           <a
-            href="https://api.whatsapp.com/send?text=Gauri%20Khan%27s%20Torii%20Licence%20Suspended%20by%20FDA%3A%20What%20Happened%20-%20https://www.buzzoriginals.com/gauri-khan-torii-licence-suspended-fda"
+            href="https://api.whatsapp.com/send?text=Gauri%20Khan%27s%20Torii%20Moves%20Bombay%20HC%20Against%20FDA%20Suspension%20-%20https://www.buzzoriginals.com/gauri-khan-torii-licence-suspended-fda"
             target="_blank"
             rel="noopener noreferrer"
             className="px-3 py-1 text-xs font-mono rounded-md bg-white/[0.06] hover:bg-white/[0.12] transition-colors"
@@ -215,7 +225,7 @@ export default function GauriKhanToriiLicenceSuspendedPage() {
             WhatsApp
           </a>
           <a
-            href="https://twitter.com/intent/tweet?text=Gauri%20Khan%27s%20restaurant%20Torii%20gets%20its%20licence%20suspended%20by%20Maharashtra%20FDA&url=https://www.buzzoriginals.com/gauri-khan-torii-licence-suspended-fda"
+            href="https://twitter.com/intent/tweet?text=Gauri%20Khan%27s%20Torii%20moves%20Bombay%20High%20Court%20after%20FDA%20licence%20suspension&url=https://www.buzzoriginals.com/gauri-khan-torii-licence-suspended-fda"
             target="_blank"
             rel="noopener noreferrer"
             className="px-3 py-1 text-xs font-mono rounded-md bg-white/[0.06] hover:bg-white/[0.12] transition-colors"
@@ -264,19 +274,25 @@ export default function GauriKhanToriiLicenceSuspendedPage() {
             }}
           >
             <li>
-              <strong>Immediate Suspension:</strong> The FDA suspended Torii&apos;s licence on December 9, 2026, with immediate effect.
+              <strong>Licence suspended:</strong> The Maharashtra FDA suspended Torii&apos;s licence on December 9, 2026, with immediate effect. The inspection took place a day earlier.
             </li>
             <li>
-              <strong>Inspection Findings:</strong> Inspectors reported pests, poor food storage, missing paperwork and hygiene lapses among staff.
+              <strong>Torii went to court:</strong> On December 11, licence-holder Ishwar Kundandas Jashnani filed a plea in the Bombay High Court to set the suspension aside.
             </li>
             <li>
-              <strong>Citywide Crackdown:</strong> Torii was part of a bigger drive led by Maharashtra Food Safety Commissioner <strong>Tukaram Mundhe</strong>. Across Mumbai, 54 places were inspected in one day.
+              <strong>The 84 percent claim:</strong> Torii says the inspecting officer scored it 84 percent and recommended an improvement notice, not a shutdown.
             </li>
             <li>
-              <strong>No Food Operations Until Re-Inspection:</strong> Suspended outlets cannot make, sell or distribute food until the FDA re-inspects and confirms the problems are fixed.
+              <strong>FDA&apos;s reply:</strong> Commissioner <strong>Tukaram Mundhe</strong> says the action is part of a statewide drive and that the FDA does not act on names.
             </li>
             <li>
-              <strong>Old Interview Resurfaces:</strong> Torii&apos;s co-founder made a comment about hair and insects in food in an interview last year. It has come up again in coverage of this news.
+              <strong>Hearing:</strong> The case was listed for December 14 before a division bench led by Chief Justice Mahesh Tripathi.
+            </li>
+            <li>
+              <strong>Citywide crackdown:</strong> Torii was one of 25 Mumbai businesses suspended in the drive. In Maharashtra, 34 lost their licences.
+            </li>
+            <li>
+              <strong>Old interview resurfaces:</strong> A comment by Torii&apos;s co-founder about hair and insects in food, made last year, is back in the news.
             </li>
           </ul>
         </div>
@@ -284,7 +300,7 @@ export default function GauriKhanToriiLicenceSuspendedPage() {
         {/* Article Body Content */}
         <div className="article-content">
           <p className="article-lead">
-            <strong>Gauri Khan</strong>&apos;s Mumbai restaurant <strong>Torii</strong> has lost its food licence for now. The <strong>Maharashtra Food and Drug Administration (FDA)</strong> suspended it on December 9 after an inspection at the Khar outlet. Torii was one of 25 food businesses in Mumbai hit by licence suspensions that day.
+            <strong>Gauri Khan</strong>&apos;s <strong>Torii</strong> is now fighting its licence suspension in court. Two days after the <strong>Maharashtra Food and Drug Administration (FDA)</strong> shut the Khar restaurant, its licence-holder moved the <strong>Bombay High Court</strong> on December 11. Torii says it scored 84 percent in the inspection and should have got a warning first. The FDA says it acts on hygiene, not on who owns a place.
           </p>
 
           <h2>What the FDA found at Torii</h2>
@@ -304,9 +320,45 @@ export default function GauriKhanToriiLicenceSuspendedPage() {
             Most of this comes from the FDA&apos;s findings as reported by the news agency IANS and the Free Press Journal. Several of these points are described as what inspectors &ldquo;reportedly&rdquo; found, so the full inspection report is not public.
           </p>
 
+          <h2>What Torii told the High Court</h2>
+          <p>
+            The plea was filed by <strong>Ishwar Kundandas Jashnani</strong>, the person whose name the licence is in. Senior advocate <strong>Venkatesh Dhond</strong> mentioned it for an urgent hearing on Friday, December 11. Some outlets simply say Gauri Khan moved the court, but the petition itself is in Jashnani&apos;s name.
+          </p>
+          <p>
+            According to Bar and Bench, the petition says:
+          </p>
+          <ul>
+            <li>The inspecting officer scored Torii 84 percent and recommended an improvement notice.</li>
+            <li>The senior officer who signed the suspension was not present at the inspection.</li>
+            <li>No food or water samples were sent for lab testing, and no customer reported falling ill.</li>
+            <li>For small lapses, food safety law usually means an improvement notice with at least 14 days to fix things.</li>
+            <li>Routine kitchen notes, like moving ice bags off a chiller floor or labelling open jars, were used as grounds to shut the restaurant.</li>
+            <li>The closure is costing the restaurant money every day and puts its staff&apos;s jobs at risk.</li>
+          </ul>
+          <p>
+            Torii wants the suspension order cancelled. Until the case is decided, it also wants a stay on the order and wants the FDA stopped from publicising the inspection. The plea calls the FDA&apos;s drive a &ldquo;misplaced mission&rdquo;.
+          </p>
+          <p>
+            These are Torii&apos;s claims. The court has not ruled on any of them.
+          </p>
+
+          <h2>What the FDA chief said</h2>
+          <p>
+            Mundhe spoke to reporters in Nagpur on Friday. He said the action against Torii is part of the &ldquo;Safe Food, Safe Maharashtra&rdquo; drive, which covers restaurants across the state. Asked about court challenges, he said, &ldquo;Let anyone approach the court.&rdquo; He added that the FDA will answer there.
+          </p>
+          <p>
+            He also pushed back on the idea that celebrity places are being picked out.
+          </p>
+          <blockquote>
+            &ldquo;We never take action based on someone&apos;s name or address.&rdquo;
+          </blockquote>
+          <p>
+            In another remark reported by Inshorts, he said a licence can be suspended even at a 99 percent score if the FDA sees a risk to public health.
+          </p>
+
           <h2>Torii was not the only one</h2>
           <p>
-            The Torii action was part of a much wider sweep. On December 9, FDA teams inspected 54 food businesses in Mumbai. They suspended 25 licences and gave 29 improvement notices. Four more restaurants had their licences suspended through separate orders, which is why some outlets report a total of 29.
+            The Torii action was part of a much wider sweep. The FDA&apos;s Mumbai drive covered 54 food businesses. By December 9, the FDA had suspended 25 licences and given 29 improvement notices. Four more restaurants had their licences suspended through separate orders, which is why some outlets report a total of 29.
           </p>
           <p>
             Across Maharashtra, 34 food businesses lost their licences. The FDA also seized unsafe food stock reportedly worth Rs 35.77 lakh. Two FIRs were registered and two people were arrested.
@@ -351,18 +403,21 @@ export default function GauriKhanToriiLicenceSuspendedPage() {
             Where is it? Torii is at Union Park in Khar West, Mumbai.
           </p>
           <p>
-            Torii has been in the news for food before. In 2025, an influencer accused the restaurant of serving fake paneer. The restaurant denied it, and the team said the post was later taken down.
+            Has Torii been in the news for food before? Yes. In 2025, an influencer accused the restaurant of serving fake paneer. The restaurant denied it, and the team said the post was later taken down.
           </p>
           <p>
-            This is not the FDA&apos;s first big name. The same FDA team led by Mundhe suspended the licence of the well-known Cafe Mondegar in Colaba in September this year over storage and drainage issues.
+            Is this the FDA&apos;s first big name? No. The same FDA team led by Mundhe suspended the licence of the well-known Cafe Mondegar in Colaba in September this year over storage and drainage issues. Days before Torii, Business Standard reports, the FDA also suspended <strong>NEUMA</strong>, co-founded by Karan Johar, and <strong>Scarlett House Cafe</strong>, co-founded by Malaika Arora.
           </p>
 
           <h2>What happens next</h2>
           <p>
-            A suspension is not a permanent closure. The FDA has said all suspended places must stay off food business until a re-inspection shows the issues have been corrected. If Torii fixes everything and passes, it can apply to start again. There is no date for that yet.
+            The case was listed for hearing on December 14. The High Court can stay the suspension, ask the FDA to file its reply, or leave the order as it is until a fuller hearing.
           </p>
           <p>
-            Torii&apos;s side of the story is yet not available. We will update this post if the restaurant or Gauri Khan responds.
+            A suspension is still not a permanent closure. Suspended places must stay off food business until the court gives relief or an FDA re-inspection shows the issues are fixed. If Torii gets either, it can reopen. There is no date for that yet.
+          </p>
+          <p>
+            We will update this post once there is a ruling or a statement from Torii or Gauri Khan.
           </p>
           <p>
             Stay tuned to <strong>Buzz OG</strong> for more Bollywood news, Mumbai updates and breaking entertainment scoops.
@@ -417,7 +472,7 @@ export default function GauriKhanToriiLicenceSuspendedPage() {
                   style={{ color: "var(--paper)", textDecoration: "none" }}
                   className="hover:text-[var(--lime)] transition-colors"
                 >
-                  → Amitabh Bachchan’s Jalsa Property Dispute: What Is Going On?
+                  → Amitabh Bachchan&apos;s Jalsa Property Dispute: What Is Going On?
                 </Link>
               </li>
               <li>
@@ -426,7 +481,7 @@ export default function GauriKhanToriiLicenceSuspendedPage() {
                   style={{ color: "var(--paper)", textDecoration: "none" }}
                   className="hover:text-[var(--lime)] transition-colors"
                 >
-                  → Farah Khan Reacts to Fake House Fire Videos: “Clickbait Can’t Be Everything”
+                  → Farah Khan Reacts to Fake House Fire Videos: &ldquo;Clickbait Can&apos;t Be Everything&rdquo;
                 </Link>
               </li>
               <li>
@@ -435,7 +490,7 @@ export default function GauriKhanToriiLicenceSuspendedPage() {
                   style={{ color: "var(--paper)", textDecoration: "none" }}
                   className="hover:text-[var(--lime)] transition-colors"
                 >
-                  → Dia Mirza Diwali Video Row: Court Says Put It Back, BMC Still Hasn’t
+                  → Dia Mirza Diwali Video Row: Court Says Put It Back, BMC Still Hasn&apos;t
                 </Link>
               </li>
             </ul>
@@ -453,6 +508,8 @@ export default function GauriKhanToriiLicenceSuspendedPage() {
             "Shah Rukh Khan",
             "Maharashtra FDA",
             "Tukaram Mundhe",
+            "Bombay High Court",
+            "Safe Food Safe Maharashtra",
             "Mumbai Restaurants",
             "Food Safety",
             "Bollywood News",

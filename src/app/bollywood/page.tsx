@@ -737,7 +737,7 @@ export default function BollywoodPage() {
         {
           "@type": "ListItem",
           position: 3,
-          name: "Gauri Khan's restaurant Torii gets its licence suspended by Maharashtra FDA",
+          name: "Gauri Khan's Torii moves Bombay High Court after FDA licence suspension",
           url: "https://www.buzzoriginals.com/gauri-khan-torii-licence-suspended-fda",
         },
         {

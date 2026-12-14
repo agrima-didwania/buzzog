@@ -7,10 +7,13 @@ export const metadata: Metadata = {
     "News coverage from Buzz Originals — raw, unfiltered, built for the group chat. Everything breaking across reality TV, Bollywood, movies and OTT — newest first, updated hourly.",
   keywords: [
     "Gauri Khan Torii licence suspended",
+    "Torii Bombay High Court",
+    "Torii FDA petition",
     "Torii restaurant FDA action",
     "Gauri Khan restaurant Mumbai",
     "Torii Khar licence suspended",
-    "Tukaram Mundhe FDA Mumbai",
+    "Tukaram Mundhe Torii",
+    "Safe Food Safe Maharashtra",
     "Maharashtra FDA crackdown",
     "Shah Rukh Khan Rinku Singh wedding",
     "Shah Rukh Khan missed Rinku Singh wedding",
@@ -212,9 +215,9 @@ export const metadata: Metadata = {
     canonical: "/news",
   },
   openGraph: {
-    title: "Gauri Khan's Torii Licence Suspended by FDA: What Happened | Buzz Originals News",
+    title: "Gauri Khan's Torii Moves Bombay HC Against FDA Suspension | Buzz Originals News",
     description:
-      "FDA suspended Gauri Khan's restaurant Torii in Khar on December 9. See what inspectors found, what the co-founder said earlier and what happens next.",
+      "Torii moved the Bombay High Court on Dec 11 against its FDA licence suspension. See what the plea says, what Tukaram Mundhe replied and what's next.",
     url: "https://www.buzzoriginals.com/news",
     siteName: "Buzz Originals",
     images: [
@@ -222,16 +225,16 @@ export const metadata: Metadata = {
         url: "/images/gauri-khan-torii-licence-suspended-fda.jpg",
         width: 1024,
         height: 576,
-        alt: "Gauri Khan's Torii Restaurant in Khar Gets Food Licence Suspended by Maharashtra FDA",
+        alt: "Gauri Khan's Torii Restaurant in Khar Moves Bombay High Court Against Maharashtra FDA Suspension",
       },
     ],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Gauri Khan's Torii Licence Suspended by FDA: What Happened",
+    title: "Gauri Khan's Torii Moves Bombay HC Against FDA Suspension",
     description:
-      "FDA suspended Gauri Khan's restaurant Torii in Khar on December 9. See what inspectors found, what the co-founder said earlier and what happens next.",
+      "Torii moved the Bombay High Court on Dec 11 against its FDA licence suspension. See what the plea says, what Tukaram Mundhe replied and what's next.",
     images: ["/images/gauri-khan-torii-licence-suspended-fda.jpg"],
   },
 };

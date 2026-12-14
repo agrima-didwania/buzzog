@@ -24,14 +24,14 @@ const newsArticles: NewsArticle[] = [
   {
     id: "gauri-khan-torii-licence-suspended-fda",
     category: "Bollywood",
-    title: "Gauri Khan's restaurant Torii gets its licence suspended by Maharashtra FDA",
-    badge: "FDA Crackdown",
+    title: "Gauri Khan's Torii moves Bombay High Court after FDA licence suspension",
+    badge: "Bombay HC Plea",
     badgeType: "lime",
     image: "/images/gauri-khan-torii-licence-suspended-fda.jpg",
     href: "/gauri-khan-torii-licence-suspended-fda",
-    readOrTime: "4 MIN READ",
+    readOrTime: "5 MIN READ",
     excerpt:
-      "FDA suspended Gauri Khan's restaurant Torii in Khar on December 9. See what inspectors found, what the co-founder said earlier and what happens next.",
+      "Torii moved the Bombay High Court on Dec 11 against its FDA licence suspension. See what the plea says, what Tukaram Mundhe replied and what's next.",
   },
   {
     id: "shah-rukh-khan-gauri-khan-lucknow-rinku-singh-wedding",

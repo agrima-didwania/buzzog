@@ -329,7 +329,7 @@ export default function HomeView({ initialPage = 1 }: HomeViewProps) {
                   href="/gauri-khan-torii-licence-suspended-fda"
                   style={{ color: "inherit" }}
                 >
-                  <h3>Gauri Khan&apos;s restaurant Torii suspended by Maharashtra FDA: inspection findings, 25 Mumbai actions &amp; co-founder quote</h3>
+                  <h3>Gauri Khan&apos;s Torii moves Bombay High Court against FDA suspension: 84% score claim &amp; Tukaram Mundhe&apos;s reply</h3>
                   <span>BOLLYWOOD &amp; NEWS</span>
                 </Link>
               </div>
